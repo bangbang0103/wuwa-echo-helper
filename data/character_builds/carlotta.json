@@ -1,0 +1,74 @@
+{
+  "id": "carlotta",
+  "name": "珂莱塔",
+  "recommended_sonata_sets": [
+    "凌冽决断之心"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "glacio_dmg",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.7,
+    "liberation_dmg": 0.1,
+    "energy_regen": 0.35,
+    "atk_flat": 0.25,
+    "basic_dmg": 0.0,
+    "heavy_dmg": 0.1,
+    "skill_dmg": 0.5,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "crit_rate": 0.9,
+      "crit_dmg": 1.05
+    },
+    "2": {
+      "liberation_dmg": 0.2
+    },
+    "3": {
+      "skill_dmg": 0.6
+    },
+    "4": {
+      "skill_dmg": 0.65
+    },
+    "5": {
+      "heavy_dmg": 0.15
+    },
+    "6": {
+      "crit_dmg": 1.1
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "crit_rate",
+      "value_pct": 12.5,
+      "description": "对拥有【解离】效果的目标造成伤害时，该次伤害的暴击提升12.5%"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "skill_dmg",
+      "value_pct": 25.0,
+      "description": "施放重击、重击限制性策略、重击末路见行时，队伍中的角色共鸣技能伤害加成提升25%，持续30秒"
+    }
+  ]
+}

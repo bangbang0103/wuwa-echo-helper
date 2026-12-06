@@ -1,0 +1,85 @@
+{
+  "id": "shorekeeper",
+  "name": "守岸人",
+  "recommended_sonata_sets": [
+    "隐世回光"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "healing_bonus",
+      "hp_pct",
+      "crit_dmg"
+    ],
+    "3": [
+      "energy_regen",
+      "hp_pct"
+    ],
+    "1": [
+      "hp_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 0.2,
+    "crit_dmg": 0.2,
+    "atk_pct": 0.0,
+    "liberation_dmg": 0.0,
+    "energy_regen": 1.0,
+    "atk_flat": 0.0,
+    "basic_dmg": 0.0,
+    "heavy_dmg": 0.0,
+    "skill_dmg": 0.0,
+    "hp_pct": 0.9,
+    "def_pct": 0.0,
+    "hp_flat": 0.3,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {},
+    "2": {},
+    "3": {
+      "energy_regen": 0.9
+    },
+    "4": {
+      "hp_pct": 0.95
+    },
+    "5": {},
+    "6": {
+      "crit_dmg": 0.1,
+      "crit_rate": 0.25
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "team",
+      "stat": "all_dmg_deepen",
+      "value_pct": 15.0,
+      "description": "召唤耀星·蝶与黯星·蝶环绕队伍中登场角色，最多持续30秒，队伍中的角色全伤害加深15%"
+    },
+    {
+      "source": "sequence_2",
+      "min_sequence": 2,
+      "target": "team",
+      "stat": "atk_pct",
+      "value_pct": 40.0,
+      "description": "浅析星域新增额外效果：附近队伍中的角色攻击提升40%"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "self",
+      "stat": "healing_bonus",
+      "value_pct": 70.0,
+      "description": "施放共鸣技能混沌理论时，守岸人的治疗效果加成提升70%"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "self",
+      "stat": "crit_dmg",
+      "value_pct": 500.0,
+      "description": "施放变奏技能洞悉时，守岸人的暴击伤害提升500%（仅作用于变奏技能倍率，非全局暴伤）"
+    }
+  ]
+}

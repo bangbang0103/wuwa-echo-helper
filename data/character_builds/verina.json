@@ -1,0 +1,100 @@
+{
+  "id": "verina",
+  "name": "维里奈",
+  "recommended_sonata_sets": [
+    "隐世回光",
+    "高天共奏之曲"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "healing_bonus",
+      "atk_pct",
+      "crit_dmg"
+    ],
+    "3": [
+      "energy_regen",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 0.2,
+    "crit_dmg": 0.2,
+    "atk_pct": 0.9,
+    "liberation_dmg": 0.0,
+    "energy_regen": 1.0,
+    "atk_flat": 0.3,
+    "basic_dmg": 0.0,
+    "heavy_dmg": 0.0,
+    "skill_dmg": 0.0,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {},
+    "2": {
+      "energy_regen": 0.9
+    },
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {
+      "atk_pct": 0.85,
+      "basic_dmg": 0.1
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "team",
+      "stat": "all_dmg_deepen",
+      "value_pct": 15.0,
+      "description": "附近队伍中所有角色全伤害加深15%，持续30秒；同时持续为下一位登场角色回复维里奈19%攻击的生命值，每秒1次，持续6秒"
+    },
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "next_character",
+      "stat": "healing_bonus",
+      "value_pct": 20.0,
+      "description": "施放延奏技能盛放时，队伍中登场角色每5秒回复维里奈20%攻击的生命值，持续30秒"
+    },
+    {
+      "source": "sequence_3",
+      "min_sequence": 3,
+      "target": "self",
+      "stat": "healing_bonus",
+      "value_pct": 12.0,
+      "description": "共鸣解放光合标记的治疗效果加成提升12%"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "spectro_dmg",
+      "value_pct": 15.0,
+      "description": "施放重击星星花绽放、空中攻击星星花绽放、共鸣解放草木生长或延奏技能盛放时，队伍中的角色衍射伤害加成提升15%，持续24秒"
+    },
+    {
+      "source": "sequence_5",
+      "min_sequence": 5,
+      "target": "self",
+      "stat": "healing_bonus",
+      "value_pct": 20.0,
+      "description": "治疗生命值低于50%的角色时，维里奈的治疗效果加成提升20%"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "self",
+      "stat": "heavy_dmg",
+      "value_pct": 20.0,
+      "description": "重击星星花绽放及空中攻击星星花绽放的伤害提升20%，命中目标时触发1次等量于共鸣解放光合标记的协同攻击与治疗"
+    }
+  ]
+}

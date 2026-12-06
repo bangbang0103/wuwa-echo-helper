@@ -1,0 +1,99 @@
+{
+  "id": "feixue",
+  "name": "绯雪",
+  "recommended_sonata_sets": [
+    "雪落无声之愿",
+    "凝夜白霜"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "glacio_dmg",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.7,
+    "liberation_dmg": 0.6,
+    "energy_regen": 0.4,
+    "atk_flat": 0.25,
+    "basic_dmg": 0.15,
+    "heavy_dmg": 0.1,
+    "skill_dmg": 0.1,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "basic_dmg": 0.2,
+      "heavy_dmg": 0.15
+    },
+    "2": {
+      "basic_dmg": 0.25
+    },
+    "3": {
+      "heavy_dmg": 0.2
+    },
+    "4": {},
+    "5": {
+      "skill_dmg": 0.2
+    },
+    "6": {
+      "crit_dmg": 0.85,
+      "crit_rate": 1.1,
+      "liberation_dmg": 0.65
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "team",
+      "stat": "冷凝伤害加深",
+      "value_pct": 20.0,
+      "description": "附近队伍中除绯雪以外的角色对拥有【霜渐效应】的敌人造成的冷凝伤害加深20%，持续20秒"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "all_dmg_bonus",
+      "value_pct": 20.0,
+      "description": "施放共鸣技能·常世身、霜罚·白玉切、霜罚·落华时，使附近队伍中所有角色造成的伤害提升20%，持续30秒"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "self",
+      "stat": "crit_dmg",
+      "value_pct": 40.0,
+      "description": "持有2层【雪锈】时，绯雪自身的暴击伤害提升40%"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "self",
+      "stat": "crit_dmg",
+      "value_pct": 500.0,
+      "description": "预求我身·见心、预求我身·归刃的暴击伤害提升500%（仅作用于该技能倍率，非全局暴伤），因此满命绯雪的暴伤副词条边际收益显著下降"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "team",
+      "stat": "all_dmg_deepen",
+      "value_pct": 25.0,
+      "description": "持有3层【雪锈】时，队伍中登场角色一定范围内的目标受到【霜冻效应】的最终伤害提升25%"
+    }
+  ]
+}

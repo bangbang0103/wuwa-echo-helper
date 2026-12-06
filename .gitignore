@@ -1,0 +1,24 @@
+# 构建产物
+/target/
+target/
+**/target/
+
+# macOS / OS
+.DS_Store
+**/.DS_Store
+
+# 多 Agent 交接目录（本地协作状态，不入库）
+.agent-handoff/
+
+# 运行时产物（OCR 调试裁剪图 / 导出练度长图 / 本地 SQLite 数据库）
+debug_crops/
+exports/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Python 缓存
+__pycache__/
+*.pyc
+.venv/

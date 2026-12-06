@@ -1,0 +1,114 @@
+{
+  "id": "changli",
+  "name": "长离",
+  "recommended_sonata_sets": [
+    "熔山裂谷"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "fusion_dmg",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.7,
+    "liberation_dmg": 0.1,
+    "energy_regen": 0.35,
+    "atk_flat": 0.25,
+    "basic_dmg": 0.0,
+    "heavy_dmg": 0.1,
+    "skill_dmg": 0.5,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "skill_dmg": 0.55
+    },
+    "2": {
+      "crit_rate": 0.9,
+      "crit_dmg": 1.05
+    },
+    "3": {
+      "liberation_dmg": 0.2
+    },
+    "4": {
+      "atk_pct": 0.65
+    },
+    "5": {
+      "heavy_dmg": 0.2
+    },
+    "6": {
+      "crit_dmg": 1.1
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "next_character",
+      "stat": "热熔伤害加深",
+      "value_pct": 20.0,
+      "description": "下一位登场角色热熔伤害加深20%，持续10秒，切换至其他角色则效果提前结束"
+    },
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "next_character",
+      "stat": "共鸣解放伤害加深",
+      "value_pct": 25.0,
+      "description": "下一位登场角色共鸣解放伤害加深25%，持续10秒，切换至其他角色则效果提前结束"
+    },
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "all_dmg_bonus",
+      "value_pct": 10.0,
+      "description": "施放共鸣技能赫羽三相或重击焚身以火时，长离造成的伤害提升10%"
+    },
+    {
+      "source": "sequence_2",
+      "min_sequence": 2,
+      "target": "self",
+      "stat": "crit_rate",
+      "value_pct": 25.0,
+      "description": "获得【离火】时，长离的暴击提升25%，持续8秒"
+    },
+    {
+      "source": "sequence_3",
+      "min_sequence": 3,
+      "target": "self",
+      "stat": "liberation_dmg",
+      "value_pct": 80.0,
+      "description": "共鸣解放离火照丹心造成的伤害提升80%"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "atk_pct",
+      "value_pct": 20.0,
+      "description": "施放变奏技能后，队伍中的角色攻击提升20%，持续30秒"
+    },
+    {
+      "source": "sequence_5",
+      "min_sequence": 5,
+      "target": "self",
+      "stat": "heavy_dmg",
+      "value_pct": 50.0,
+      "description": "重击焚身以火倍率提升50%，且造成的伤害提升50%"
+    }
+  ]
+}

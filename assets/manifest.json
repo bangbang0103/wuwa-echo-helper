@@ -1,0 +1,2810 @@
+{
+  "source": "https://api-v2.encore.moe/api/zh-Hans",
+  "characters": {
+    "1402": {
+      "game_id": 1402,
+      "name": "秧秧",
+      "avatar": "assets/characters/avatar/1402.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1402.webp",
+      "portrait": "assets/characters/portrait/1402.webp"
+    },
+    "1202": {
+      "game_id": 1202,
+      "name": "炽霞",
+      "avatar": "assets/characters/avatar/1202.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1202.webp",
+      "portrait": "assets/characters/portrait/1202.webp"
+    },
+    "1503": {
+      "game_id": 1503,
+      "name": "维里奈",
+      "avatar": "assets/characters/avatar/1503.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1503.webp",
+      "portrait": "assets/characters/portrait/1503.webp"
+    },
+    "1501": {
+      "game_id": 1501,
+      "name": "漂泊者·衍射",
+      "avatar": "assets/characters/avatar/1501.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1501.webp",
+      "portrait": "assets/characters/portrait/1501.webp"
+    },
+    "1102": {
+      "game_id": 1102,
+      "name": "散华",
+      "avatar": "assets/characters/avatar/1102.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1102.webp",
+      "portrait": "assets/characters/portrait/1102.webp"
+    },
+    "1601": {
+      "game_id": 1601,
+      "name": "桃祈",
+      "avatar": "assets/characters/avatar/1601.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1601.webp",
+      "portrait": "assets/characters/portrait/1601.webp"
+    },
+    "1502": {
+      "game_id": 1502,
+      "name": "漂泊者·衍射",
+      "avatar": "assets/characters/avatar/1502.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1502.webp",
+      "portrait": "assets/characters/portrait/1502.webp"
+    },
+    "1103": {
+      "game_id": 1103,
+      "name": "白芷",
+      "avatar": "assets/characters/avatar/1103.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1103.webp",
+      "portrait": "assets/characters/portrait/1103.webp"
+    },
+    "1203": {
+      "game_id": 1203,
+      "name": "安可",
+      "avatar": "assets/characters/avatar/1203.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1203.webp",
+      "portrait": "assets/characters/portrait/1203.webp"
+    },
+    "1602": {
+      "game_id": 1602,
+      "name": "丹瑾",
+      "avatar": "assets/characters/avatar/1602.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1602.webp",
+      "portrait": "assets/characters/portrait/1602.webp"
+    },
+    "1403": {
+      "game_id": 1403,
+      "name": "秋水",
+      "avatar": "assets/characters/avatar/1403.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1403.webp",
+      "portrait": "assets/characters/portrait/1403.webp"
+    },
+    "1404": {
+      "game_id": 1404,
+      "name": "忌炎",
+      "avatar": "assets/characters/avatar/1404.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1404.webp",
+      "portrait": "assets/characters/portrait/1404.webp"
+    },
+    "1204": {
+      "game_id": 1204,
+      "name": "莫特斐",
+      "avatar": "assets/characters/avatar/1204.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1204.webp",
+      "portrait": "assets/characters/portrait/1204.webp"
+    },
+    "1603": {
+      "game_id": 1603,
+      "name": "椿",
+      "avatar": "assets/characters/avatar/1603.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1603.webp",
+      "portrait": "assets/characters/portrait/1603.webp"
+    },
+    "1301": {
+      "game_id": 1301,
+      "name": "卡卡罗",
+      "avatar": "assets/characters/avatar/1301.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1301.webp",
+      "portrait": "assets/characters/portrait/1301.webp"
+    },
+    "1302": {
+      "game_id": 1302,
+      "name": "吟霖",
+      "avatar": "assets/characters/avatar/1302.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1302.webp",
+      "portrait": "assets/characters/portrait/1302.webp"
+    },
+    "1104": {
+      "game_id": 1104,
+      "name": "凌阳",
+      "avatar": "assets/characters/avatar/1104.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1104.webp",
+      "portrait": "assets/characters/portrait/1104.webp"
+    },
+    "1303": {
+      "game_id": 1303,
+      "name": "渊武",
+      "avatar": "assets/characters/avatar/1303.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1303.webp",
+      "portrait": "assets/characters/portrait/1303.webp"
+    },
+    "1604": {
+      "game_id": 1604,
+      "name": "漂泊者·湮灭",
+      "avatar": "assets/characters/avatar/1604.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1604.webp",
+      "portrait": "assets/characters/portrait/1604.webp"
+    },
+    "1605": {
+      "game_id": 1605,
+      "name": "漂泊者·湮灭",
+      "avatar": "assets/characters/avatar/1605.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1605.webp",
+      "portrait": "assets/characters/portrait/1605.webp"
+    },
+    "1405": {
+      "game_id": 1405,
+      "name": "鉴心",
+      "avatar": "assets/characters/avatar/1405.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1405.webp",
+      "portrait": "assets/characters/portrait/1405.webp"
+    },
+    "1304": {
+      "game_id": 1304,
+      "name": "今汐",
+      "avatar": "assets/characters/avatar/1304.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1304.webp",
+      "portrait": "assets/characters/portrait/1304.webp"
+    },
+    "1305": {
+      "game_id": 1305,
+      "name": "相里要",
+      "avatar": "assets/characters/avatar/1305.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1305.webp",
+      "portrait": "assets/characters/portrait/1305.webp"
+    },
+    "1205": {
+      "game_id": 1205,
+      "name": "长离",
+      "avatar": "assets/characters/avatar/1205.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1205.webp",
+      "portrait": "assets/characters/portrait/1205.webp"
+    },
+    "1105": {
+      "game_id": 1105,
+      "name": "折枝",
+      "avatar": "assets/characters/avatar/1105.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1105.webp",
+      "portrait": "assets/characters/portrait/1105.webp"
+    },
+    "1504": {
+      "game_id": 1504,
+      "name": "灯灯",
+      "avatar": "assets/characters/avatar/1504.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1504.webp",
+      "portrait": "assets/characters/portrait/1504.webp"
+    },
+    "1106": {
+      "game_id": 1106,
+      "name": "釉瑚",
+      "avatar": "assets/characters/avatar/1106.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1106.webp",
+      "portrait": "assets/characters/portrait/1106.webp"
+    },
+    "1505": {
+      "game_id": 1505,
+      "name": "守岸人",
+      "avatar": "assets/characters/avatar/1505.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1505.webp",
+      "portrait": "assets/characters/portrait/1505.webp"
+    },
+    "1606": {
+      "game_id": 1606,
+      "name": "洛可可",
+      "avatar": "assets/characters/avatar/1606.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1606.webp",
+      "portrait": "assets/characters/portrait/1606.webp"
+    },
+    "1107": {
+      "game_id": 1107,
+      "name": "珂莱塔",
+      "avatar": "assets/characters/avatar/1107.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1107.webp",
+      "portrait": "assets/characters/portrait/1107.webp"
+    },
+    "1206": {
+      "game_id": 1206,
+      "name": "布兰特",
+      "avatar": "assets/characters/avatar/1206.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1206.webp",
+      "portrait": "assets/characters/portrait/1206.webp"
+    },
+    "1506": {
+      "game_id": 1506,
+      "name": "菲比",
+      "avatar": "assets/characters/avatar/1506.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1506.webp",
+      "portrait": "assets/characters/portrait/1506.webp"
+    },
+    "1406": {
+      "game_id": 1406,
+      "name": "漂泊者·气动",
+      "avatar": "assets/characters/avatar/1406.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1406.webp",
+      "portrait": "assets/characters/portrait/1406.webp"
+    },
+    "1607": {
+      "game_id": 1607,
+      "name": "坎特蕾拉",
+      "avatar": "assets/characters/avatar/1607.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1607.webp",
+      "portrait": "assets/characters/portrait/1607.webp"
+    },
+    "1407": {
+      "game_id": 1407,
+      "name": "夏空",
+      "avatar": "assets/characters/avatar/1407.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1407.webp",
+      "portrait": "assets/characters/portrait/1407.webp"
+    },
+    "1507": {
+      "game_id": 1507,
+      "name": "赞妮",
+      "avatar": "assets/characters/avatar/1507.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1507.webp",
+      "portrait": "assets/characters/portrait/1507.webp"
+    },
+    "1408": {
+      "game_id": 1408,
+      "name": "漂泊者·气动",
+      "avatar": "assets/characters/avatar/1408.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1408.webp",
+      "portrait": "assets/characters/portrait/1408.webp"
+    },
+    "1207": {
+      "game_id": 1207,
+      "name": "露帕",
+      "avatar": "assets/characters/avatar/1207.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1207.webp",
+      "portrait": "assets/characters/portrait/1207.webp"
+    },
+    "1608": {
+      "game_id": 1608,
+      "name": "弗洛洛",
+      "avatar": "assets/characters/avatar/1608.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1608.webp",
+      "portrait": "assets/characters/portrait/1608.webp"
+    },
+    "1409": {
+      "game_id": 1409,
+      "name": "卡提希娅",
+      "avatar": "assets/characters/avatar/1409.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1409.webp",
+      "portrait": "assets/characters/portrait/1409.webp"
+    },
+    "1306": {
+      "game_id": 1306,
+      "name": "奥古斯塔",
+      "avatar": "assets/characters/avatar/1306.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1306.webp",
+      "portrait": "assets/characters/portrait/1306.webp"
+    },
+    "1410": {
+      "game_id": 1410,
+      "name": "尤诺",
+      "avatar": "assets/characters/avatar/1410.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1410.webp",
+      "portrait": "assets/characters/portrait/1410.webp"
+    },
+    "1307": {
+      "game_id": 1307,
+      "name": "卜灵",
+      "avatar": "assets/characters/avatar/1307.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1307.webp",
+      "portrait": "assets/characters/portrait/1307.webp"
+    },
+    "1208": {
+      "game_id": 1208,
+      "name": "嘉贝莉娜",
+      "avatar": "assets/characters/avatar/1208.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1208.webp",
+      "portrait": "assets/characters/portrait/1208.webp"
+    },
+    "1508": {
+      "game_id": 1508,
+      "name": "千咲",
+      "avatar": "assets/characters/avatar/1508.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1508.webp",
+      "portrait": "assets/characters/portrait/1508.webp"
+    },
+    "1411": {
+      "game_id": 1411,
+      "name": "仇远",
+      "avatar": "assets/characters/avatar/1411.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1411.webp",
+      "portrait": "assets/characters/portrait/1411.webp"
+    },
+    "1509": {
+      "game_id": 1509,
+      "name": "琳奈",
+      "avatar": "assets/characters/avatar/1509.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1509.webp",
+      "portrait": "assets/characters/portrait/1509.webp"
+    },
+    "1209": {
+      "game_id": 1209,
+      "name": "莫宁",
+      "avatar": "assets/characters/avatar/1209.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1209.webp",
+      "portrait": "assets/characters/portrait/1209.webp"
+    },
+    "1510": {
+      "game_id": 1510,
+      "name": "陆·赫斯",
+      "avatar": "assets/characters/avatar/1510.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1510.webp",
+      "portrait": "assets/characters/portrait/1510.webp"
+    },
+    "1210": {
+      "game_id": 1210,
+      "name": "爱弥斯",
+      "avatar": "assets/characters/avatar/1210.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1210.webp",
+      "portrait": "assets/characters/portrait/1210.webp"
+    },
+    "1412": {
+      "game_id": 1412,
+      "name": "西格莉卡",
+      "avatar": "assets/characters/avatar/1412.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1412.webp",
+      "portrait": "assets/characters/portrait/1412.webp"
+    },
+    "1211": {
+      "game_id": 1211,
+      "name": "达妮娅",
+      "avatar": "assets/characters/avatar/1211.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1211.webp",
+      "portrait": "assets/characters/portrait/1211.webp"
+    },
+    "1308": {
+      "game_id": 1308,
+      "name": "丽贝卡",
+      "avatar": "assets/characters/avatar/1308.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1308.webp",
+      "portrait": "assets/characters/portrait/1308.webp"
+    },
+    "1109": {
+      "game_id": 1109,
+      "name": "洛瑟菈",
+      "avatar": "assets/characters/avatar/1109.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1109.webp",
+      "portrait": "assets/characters/portrait/1109.webp"
+    },
+    "1511": {
+      "game_id": 1511,
+      "name": "露西",
+      "avatar": "assets/characters/avatar/1511.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1511.webp",
+      "portrait": "assets/characters/portrait/1511.webp"
+    },
+    "1108": {
+      "game_id": 1108,
+      "name": "绯雪",
+      "avatar": "assets/characters/avatar/1108.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1108.webp",
+      "portrait": "assets/characters/portrait/1108.webp"
+    },
+    "1309": {
+      "game_id": 1309,
+      "name": "漂泊者·导电",
+      "avatar": "assets/characters/avatar/1309.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1309.webp",
+      "portrait": "assets/characters/portrait/1309.webp"
+    },
+    "1310": {
+      "game_id": 1310,
+      "name": "漂泊者·导电",
+      "avatar": "assets/characters/avatar/1310.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1310.webp",
+      "portrait": "assets/characters/portrait/1310.webp"
+    },
+    "1610": {
+      "game_id": 1610,
+      "name": "秧秧·玄翎",
+      "avatar": "assets/characters/avatar/1610.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1610.webp",
+      "portrait": "assets/characters/portrait/1610.webp"
+    },
+    "1110": {
+      "game_id": 1110,
+      "name": "穗穗",
+      "avatar": "assets/characters/avatar/1110.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1110.webp",
+      "portrait": "assets/characters/portrait/1110.webp"
+    },
+    "1413": {
+      "game_id": 1413,
+      "name": "清宵",
+      "avatar": "assets/characters/avatar/1413.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1413.webp",
+      "portrait": "assets/characters/portrait/1413.webp"
+    },
+    "1311": {
+      "game_id": 1311,
+      "name": "心",
+      "avatar": "assets/characters/avatar/1311.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1311.webp",
+      "portrait": "assets/characters/portrait/1311.webp"
+    },
+    "1212": {
+      "game_id": 1212,
+      "name": "景燃",
+      "avatar": "assets/characters/avatar/1212.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1212.webp",
+      "portrait": "assets/characters/portrait/1212.webp"
+    },
+    "1312": {
+      "game_id": 1312,
+      "name": "锁暝",
+      "avatar": "assets/characters/avatar/1312.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1312.webp",
+      "portrait": "assets/characters/portrait/1312.webp"
+    },
+    "1512": {
+      "game_id": 1512,
+      "name": "莉莉",
+      "avatar": "assets/characters/avatar/1512.webp",
+      "avatar_circle": "assets/characters/avatar_circle/1512.webp",
+      "portrait": "assets/characters/portrait/1512.webp"
+    }
+  },
+  "weapons": {
+    "21010074": {
+      "id": "21010074",
+      "name": "纹秋",
+      "icon": "assets/weapons/icon/21010074.webp",
+      "art": "assets/weapons/art/21010074.webp"
+    },
+    "21020074": {
+      "id": "21020074",
+      "name": "飞景",
+      "icon": "assets/weapons/icon/21020074.webp",
+      "art": "assets/weapons/art/21020074.webp"
+    },
+    "21030074": {
+      "id": "21030074",
+      "name": "奔雷",
+      "icon": "assets/weapons/icon/21030074.webp",
+      "art": "assets/weapons/art/21030074.webp"
+    },
+    "21040074": {
+      "id": "21040074",
+      "name": "金掌",
+      "icon": "assets/weapons/icon/21040074.webp",
+      "art": "assets/weapons/art/21040074.webp"
+    },
+    "21050074": {
+      "id": "21050074",
+      "name": "清音",
+      "icon": "assets/weapons/icon/21050074.webp",
+      "art": "assets/weapons/art/21050074.webp"
+    },
+    "21010024": {
+      "id": "21010024",
+      "name": "异响空灵",
+      "icon": "assets/weapons/icon/21010024.webp",
+      "art": "assets/weapons/art/21010024.webp"
+    },
+    "21020024": {
+      "id": "21020024",
+      "name": "行进序曲",
+      "icon": "assets/weapons/icon/21020024.webp",
+      "art": "assets/weapons/art/21020024.webp"
+    },
+    "21030024": {
+      "id": "21030024",
+      "name": "华彩乐段",
+      "icon": "assets/weapons/icon/21030024.webp",
+      "art": "assets/weapons/art/21030024.webp"
+    },
+    "21040024": {
+      "id": "21040024",
+      "name": "呼啸重音",
+      "icon": "assets/weapons/icon/21040024.webp",
+      "art": "assets/weapons/art/21040024.webp"
+    },
+    "21050024": {
+      "id": "21050024",
+      "name": "奇幻变奏",
+      "icon": "assets/weapons/icon/21050024.webp",
+      "art": "assets/weapons/art/21050024.webp"
+    },
+    "21010013": {
+      "id": "21010013",
+      "name": "暗夜长刃·玄明",
+      "icon": "assets/weapons/icon/21010013.webp",
+      "art": "assets/weapons/art/21010013.webp"
+    },
+    "21020013": {
+      "id": "21020013",
+      "name": "暗夜迅刀·黑闪",
+      "icon": "assets/weapons/icon/21020013.webp",
+      "art": "assets/weapons/art/21020013.webp"
+    },
+    "21030013": {
+      "id": "21030013",
+      "name": "暗夜佩枪·暗星",
+      "icon": "assets/weapons/icon/21030013.webp",
+      "art": "assets/weapons/art/21030013.webp"
+    },
+    "21040013": {
+      "id": "21040013",
+      "name": "暗夜臂铠·夜芒",
+      "icon": "assets/weapons/icon/21040013.webp",
+      "art": "assets/weapons/art/21040013.webp"
+    },
+    "21050013": {
+      "id": "21050013",
+      "name": "暗夜矩阵·暝光",
+      "icon": "assets/weapons/icon/21050013.webp",
+      "art": "assets/weapons/art/21050013.webp"
+    },
+    "21010012": {
+      "id": "21010012",
+      "name": "原初长刃·朴石",
+      "icon": "assets/weapons/icon/21010012.webp",
+      "art": "assets/weapons/art/21010012.webp"
+    },
+    "21020012": {
+      "id": "21020012",
+      "name": "原初迅刀·鸣雨",
+      "icon": "assets/weapons/icon/21020012.webp",
+      "art": "assets/weapons/art/21020012.webp"
+    },
+    "21030012": {
+      "id": "21030012",
+      "name": "原初佩枪·穿林",
+      "icon": "assets/weapons/icon/21030012.webp",
+      "art": "assets/weapons/art/21030012.webp"
+    },
+    "21040012": {
+      "id": "21040012",
+      "name": "原初臂铠·磐岩",
+      "icon": "assets/weapons/icon/21040012.webp",
+      "art": "assets/weapons/art/21040012.webp"
+    },
+    "21050012": {
+      "id": "21050012",
+      "name": "原初音感仪·听浪",
+      "icon": "assets/weapons/icon/21050012.webp",
+      "art": "assets/weapons/art/21050012.webp"
+    },
+    "21010011": {
+      "id": "21010011",
+      "name": "教学长刃",
+      "icon": "assets/weapons/icon/21010011.webp",
+      "art": "assets/weapons/art/21010011.webp"
+    },
+    "21020011": {
+      "id": "21020011",
+      "name": "教学迅刀",
+      "icon": "assets/weapons/icon/21020011.webp",
+      "art": "assets/weapons/art/21020011.webp"
+    },
+    "21030011": {
+      "id": "21030011",
+      "name": "教学佩枪",
+      "icon": "assets/weapons/icon/21030011.webp",
+      "art": "assets/weapons/art/21030011.webp"
+    },
+    "21040011": {
+      "id": "21040011",
+      "name": "教学臂铠",
+      "icon": "assets/weapons/icon/21040011.webp",
+      "art": "assets/weapons/art/21040011.webp"
+    },
+    "21050011": {
+      "id": "21050011",
+      "name": "教学音感仪",
+      "icon": "assets/weapons/icon/21050011.webp",
+      "art": "assets/weapons/art/21050011.webp"
+    },
+    "21010023": {
+      "id": "21010023",
+      "name": "源能长刃·测壹",
+      "icon": "assets/weapons/icon/21010023.webp",
+      "art": "assets/weapons/art/21010023.webp"
+    },
+    "21020023": {
+      "id": "21020023",
+      "name": "源能迅刀·测贰",
+      "icon": "assets/weapons/icon/21020023.webp",
+      "art": "assets/weapons/art/21020023.webp"
+    },
+    "21030023": {
+      "id": "21030023",
+      "name": "源能佩枪·测叁",
+      "icon": "assets/weapons/icon/21030023.webp",
+      "art": "assets/weapons/art/21030023.webp"
+    },
+    "21040023": {
+      "id": "21040023",
+      "name": "源能臂铠·测肆",
+      "icon": "assets/weapons/icon/21040023.webp",
+      "art": "assets/weapons/art/21040023.webp"
+    },
+    "21050023": {
+      "id": "21050023",
+      "name": "源能音感仪·测五",
+      "icon": "assets/weapons/icon/21050023.webp",
+      "art": "assets/weapons/art/21050023.webp"
+    },
+    "21010034": {
+      "id": "21010034",
+      "name": "重破刃-41型",
+      "icon": "assets/weapons/icon/21010034.webp",
+      "art": "assets/weapons/art/21010034.webp"
+    },
+    "21020034": {
+      "id": "21020034",
+      "name": "瞬斩刀-18型",
+      "icon": "assets/weapons/icon/21020034.webp",
+      "art": "assets/weapons/art/21020034.webp"
+    },
+    "21030034": {
+      "id": "21030034",
+      "name": "穿击枪-26型",
+      "icon": "assets/weapons/icon/21030034.webp",
+      "art": "assets/weapons/art/21030034.webp"
+    },
+    "21040034": {
+      "id": "21040034",
+      "name": "钢影拳-21丁型",
+      "icon": "assets/weapons/icon/21040034.webp",
+      "art": "assets/weapons/art/21040034.webp"
+    },
+    "21050034": {
+      "id": "21050034",
+      "name": "鸣动仪-25型",
+      "icon": "assets/weapons/icon/21050034.webp",
+      "art": "assets/weapons/art/21050034.webp"
+    },
+    "21010044": {
+      "id": "21010044",
+      "name": "永夜长明",
+      "icon": "assets/weapons/icon/21010044.webp",
+      "art": "assets/weapons/art/21010044.webp"
+    },
+    "21020044": {
+      "id": "21020044",
+      "name": "不归孤军",
+      "icon": "assets/weapons/icon/21020044.webp",
+      "art": "assets/weapons/art/21020044.webp"
+    },
+    "21030044": {
+      "id": "21030044",
+      "name": "无眠烈火",
+      "icon": "assets/weapons/icon/21030044.webp",
+      "art": "assets/weapons/art/21030044.webp"
+    },
+    "21040044": {
+      "id": "21040044",
+      "name": "袍泽之固",
+      "icon": "assets/weapons/icon/21040044.webp",
+      "art": "assets/weapons/art/21040044.webp"
+    },
+    "21050044": {
+      "id": "21050044",
+      "name": "今州守望",
+      "icon": "assets/weapons/icon/21050044.webp",
+      "art": "assets/weapons/art/21050044.webp"
+    },
+    "21010043": {
+      "id": "21010043",
+      "name": "远行者长刃·辟路",
+      "icon": "assets/weapons/icon/21010043.webp",
+      "art": "assets/weapons/art/21010043.webp"
+    },
+    "21020043": {
+      "id": "21020043",
+      "name": "远行者迅刀·旅迹",
+      "icon": "assets/weapons/icon/21020043.webp",
+      "art": "assets/weapons/art/21020043.webp"
+    },
+    "21030043": {
+      "id": "21030043",
+      "name": "远行者佩枪·洞察",
+      "icon": "assets/weapons/icon/21030043.webp",
+      "art": "assets/weapons/art/21030043.webp"
+    },
+    "21040043": {
+      "id": "21040043",
+      "name": "远行者臂铠·破障",
+      "icon": "assets/weapons/icon/21040043.webp",
+      "art": "assets/weapons/art/21040043.webp"
+    },
+    "21050043": {
+      "id": "21050043",
+      "name": "远行者矩阵·探幽",
+      "icon": "assets/weapons/icon/21050043.webp",
+      "art": "assets/weapons/art/21050043.webp"
+    },
+    "21010053": {
+      "id": "21010053",
+      "name": "戍关长刃·定军",
+      "icon": "assets/weapons/icon/21010053.webp",
+      "art": "assets/weapons/art/21010053.webp"
+    },
+    "21020053": {
+      "id": "21020053",
+      "name": "戍关迅刀·镇海",
+      "icon": "assets/weapons/icon/21020053.webp",
+      "art": "assets/weapons/art/21020053.webp"
+    },
+    "21030053": {
+      "id": "21030053",
+      "name": "戍关佩枪·平云",
+      "icon": "assets/weapons/icon/21030053.webp",
+      "art": "assets/weapons/art/21030053.webp"
+    },
+    "21040053": {
+      "id": "21040053",
+      "name": "戍关臂铠·拔山",
+      "icon": "assets/weapons/icon/21040053.webp",
+      "art": "assets/weapons/art/21040053.webp"
+    },
+    "21050053": {
+      "id": "21050053",
+      "name": "戍关音感仪·留光",
+      "icon": "assets/weapons/icon/21050053.webp",
+      "art": "assets/weapons/art/21050053.webp"
+    },
+    "21010064": {
+      "id": "21010064",
+      "name": "东落",
+      "icon": "assets/weapons/icon/21010064.webp",
+      "art": "assets/weapons/art/21010064.webp"
+    },
+    "21020064": {
+      "id": "21020064",
+      "name": "西升",
+      "icon": "assets/weapons/icon/21020064.webp",
+      "art": "assets/weapons/art/21020064.webp"
+    },
+    "21030064": {
+      "id": "21030064",
+      "name": "飞逝",
+      "icon": "assets/weapons/icon/21030064.webp",
+      "art": "assets/weapons/art/21030064.webp"
+    },
+    "21040064": {
+      "id": "21040064",
+      "name": "骇行",
+      "icon": "assets/weapons/icon/21040064.webp",
+      "art": "assets/weapons/art/21040064.webp"
+    },
+    "21050064": {
+      "id": "21050064",
+      "name": "异度",
+      "icon": "assets/weapons/icon/21050064.webp",
+      "art": "assets/weapons/art/21050064.webp"
+    },
+    "21010015": {
+      "id": "21010015",
+      "name": "浩境粼光",
+      "icon": "assets/weapons/icon/21010015.webp",
+      "art": "assets/weapons/art/21010015.webp"
+    },
+    "21020015": {
+      "id": "21020015",
+      "name": "千古洑流",
+      "icon": "assets/weapons/icon/21020015.webp",
+      "art": "assets/weapons/art/21020015.webp"
+    },
+    "21030015": {
+      "id": "21030015",
+      "name": "停驻之烟",
+      "icon": "assets/weapons/icon/21030015.webp",
+      "art": "assets/weapons/art/21030015.webp"
+    },
+    "21040015": {
+      "id": "21040015",
+      "name": "擎渊怒涛",
+      "icon": "assets/weapons/icon/21040015.webp",
+      "art": "assets/weapons/art/21040015.webp"
+    },
+    "21050015": {
+      "id": "21050015",
+      "name": "漪澜浮录",
+      "icon": "assets/weapons/icon/21050015.webp",
+      "art": "assets/weapons/art/21050015.webp"
+    },
+    "21010016": {
+      "id": "21010016",
+      "name": "苍鳞千嶂",
+      "icon": "assets/weapons/icon/21010016.webp",
+      "art": "assets/weapons/art/21010016.webp"
+    },
+    "21050016": {
+      "id": "21050016",
+      "name": "掣傀之手",
+      "icon": "assets/weapons/icon/21050016.webp",
+      "art": "assets/weapons/art/21050016.webp"
+    },
+    "21010026": {
+      "id": "21010026",
+      "name": "时和岁稔",
+      "icon": "assets/weapons/icon/21010026.webp",
+      "art": "assets/weapons/art/21010026.webp"
+    },
+    "21020016": {
+      "id": "21020016",
+      "name": "赫奕流明",
+      "icon": "assets/weapons/icon/21020016.webp",
+      "art": "assets/weapons/art/21020016.webp"
+    },
+    "21010063": {
+      "id": "21010063",
+      "name": "钧天正音",
+      "icon": "assets/weapons/icon/21010063.webp",
+      "art": "assets/weapons/art/21010063.webp"
+    },
+    "21050026": {
+      "id": "21050026",
+      "name": "琼枝冰绡",
+      "icon": "assets/weapons/icon/21050026.webp",
+      "art": "assets/weapons/art/21050026.webp"
+    },
+    "21040016": {
+      "id": "21040016",
+      "name": "诸方玄枢",
+      "icon": "assets/weapons/icon/21040016.webp",
+      "art": "assets/weapons/art/21040016.webp"
+    },
+    "21050036": {
+      "id": "21050036",
+      "name": "星序协响",
+      "icon": "assets/weapons/icon/21050036.webp",
+      "art": "assets/weapons/art/21050036.webp"
+    },
+    "21010084": {
+      "id": "21010084",
+      "name": "凋亡频移",
+      "icon": "assets/weapons/icon/21010084.webp",
+      "art": "assets/weapons/art/21010084.webp"
+    },
+    "21020084": {
+      "id": "21020084",
+      "name": "永续坍缩",
+      "icon": "assets/weapons/icon/21020084.webp",
+      "art": "assets/weapons/art/21020084.webp"
+    },
+    "21030084": {
+      "id": "21030084",
+      "name": "悖论喷流",
+      "icon": "assets/weapons/icon/21030084.webp",
+      "art": "assets/weapons/art/21030084.webp"
+    },
+    "21040084": {
+      "id": "21040084",
+      "name": "尘云旋臂",
+      "icon": "assets/weapons/icon/21040084.webp",
+      "art": "assets/weapons/art/21040084.webp"
+    },
+    "21050084": {
+      "id": "21050084",
+      "name": "核熔星盘",
+      "icon": "assets/weapons/icon/21050084.webp",
+      "art": "assets/weapons/art/21050084.webp"
+    },
+    "21020017": {
+      "id": "21020017",
+      "name": "心之锚",
+      "icon": "assets/weapons/icon/21020017.webp",
+      "art": "assets/weapons/art/21020017.webp"
+    },
+    "21020026": {
+      "id": "21020026",
+      "name": "裁春",
+      "icon": "assets/weapons/icon/21020026.webp",
+      "art": "assets/weapons/art/21020026.webp"
+    },
+    "21050017": {
+      "id": "21050017",
+      "name": "渊海回声",
+      "icon": "assets/weapons/icon/21050017.webp",
+      "art": "assets/weapons/art/21050017.webp"
+    },
+    "21010094": {
+      "id": "21010094",
+      "name": "容赦的沉思录",
+      "icon": "assets/weapons/icon/21010094.webp",
+      "art": "assets/weapons/art/21010094.webp"
+    },
+    "21020094": {
+      "id": "21020094",
+      "name": "风流的寓言诗",
+      "icon": "assets/weapons/icon/21020094.webp",
+      "art": "assets/weapons/art/21020094.webp"
+    },
+    "21030094": {
+      "id": "21030094",
+      "name": "叙别的罗曼史",
+      "icon": "assets/weapons/icon/21030094.webp",
+      "art": "assets/weapons/art/21030094.webp"
+    },
+    "21040094": {
+      "id": "21040094",
+      "name": "酩酊的英雄志",
+      "icon": "assets/weapons/icon/21040094.webp",
+      "art": "assets/weapons/art/21040094.webp"
+    },
+    "21050094": {
+      "id": "21050094",
+      "name": "虚饰的华尔兹",
+      "icon": "assets/weapons/icon/21050094.webp",
+      "art": "assets/weapons/art/21050094.webp"
+    },
+    "21040026": {
+      "id": "21040026",
+      "name": "悲喜剧",
+      "icon": "assets/weapons/icon/21040026.webp"
+    },
+    "21030016": {
+      "id": "21030016",
+      "name": "死与舞",
+      "icon": "assets/weapons/icon/21030016.webp"
+    },
+    "21020036": {
+      "id": "21020036",
+      "name": "不灭航路",
+      "icon": "assets/weapons/icon/21020036.webp"
+    },
+    "21050046": {
+      "id": "21050046",
+      "name": "和光回唱",
+      "icon": "assets/weapons/icon/21050046.webp"
+    },
+    "21050027": {
+      "id": "21050027",
+      "name": "大海的馈赠",
+      "icon": "assets/weapons/icon/21050027.webp",
+      "art": "assets/weapons/art/21050027.webp"
+    },
+    "21050056": {
+      "id": "21050056",
+      "name": "海的呢喃",
+      "icon": "assets/weapons/icon/21050056.webp"
+    },
+    "21020046": {
+      "id": "21020046",
+      "name": "血誓盟约",
+      "icon": "assets/weapons/icon/21020046.webp"
+    },
+    "21040036": {
+      "id": "21040036",
+      "name": "焰光裁定",
+      "icon": "assets/weapons/icon/21040036.webp"
+    },
+    "21030026": {
+      "id": "21030026",
+      "name": "林间的咏叹调",
+      "icon": "assets/weapons/icon/21030026.webp",
+      "art": "assets/weapons/art/21030026.webp"
+    },
+    "21020056": {
+      "id": "21020056",
+      "name": "不屈命定之冠",
+      "icon": "assets/weapons/icon/21020056.webp",
+      "art": "assets/weapons/art/21020056.webp"
+    },
+    "21010036": {
+      "id": "21010036",
+      "name": "焰痕",
+      "icon": "assets/weapons/icon/21010036.webp",
+      "art": "assets/weapons/art/21010036.webp"
+    },
+    "21050066": {
+      "id": "21050066",
+      "name": "幽冥的忘忧章",
+      "icon": "assets/weapons/icon/21050066.webp",
+      "art": "assets/weapons/art/21050066.webp"
+    },
+    "21040046": {
+      "id": "21040046",
+      "name": "万物持存的注释",
+      "icon": "assets/weapons/icon/21040046.webp",
+      "art": "assets/weapons/art/21040046.webp"
+    },
+    "21010046": {
+      "id": "21010046",
+      "name": "驭冕铸雷之权",
+      "icon": "assets/weapons/icon/21010046.webp",
+      "art": "assets/weapons/art/21010046.webp"
+    },
+    "21010104": {
+      "id": "21010104",
+      "name": "金穹",
+      "icon": "assets/weapons/icon/21010104.webp",
+      "art": "assets/weapons/art/21010104.webp"
+    },
+    "21020104": {
+      "id": "21020104",
+      "name": "翼锋",
+      "icon": "assets/weapons/icon/21020104.webp",
+      "art": "assets/weapons/art/21020104.webp"
+    },
+    "21030104": {
+      "id": "21030104",
+      "name": "阳焰",
+      "icon": "assets/weapons/icon/21030104.webp",
+      "art": "assets/weapons/art/21030104.webp"
+    },
+    "21040104": {
+      "id": "21040104",
+      "name": "凌空",
+      "icon": "assets/weapons/icon/21040104.webp",
+      "art": "assets/weapons/art/21040104.webp"
+    },
+    "21050104": {
+      "id": "21050104",
+      "name": "曜光",
+      "icon": "assets/weapons/icon/21050104.webp",
+      "art": "assets/weapons/art/21050104.webp"
+    },
+    "21030036": {
+      "id": "21030036",
+      "name": "光影双生",
+      "icon": "assets/weapons/icon/21030036.webp",
+      "art": "assets/weapons/art/21030036.webp"
+    },
+    "21020066": {
+      "id": "21020066",
+      "name": "裁竹",
+      "icon": "assets/weapons/icon/21020066.webp",
+      "art": "assets/weapons/art/21020066.webp"
+    },
+    "21010056": {
+      "id": "21010056",
+      "name": "昙切",
+      "icon": "assets/weapons/icon/21010056.webp",
+      "art": "assets/weapons/art/21010056.webp"
+    },
+    "21030046": {
+      "id": "21030046",
+      "name": "溢彩荧辉",
+      "icon": "assets/weapons/icon/21030046.webp",
+      "art": "assets/weapons/art/21030046.webp"
+    },
+    "21010066": {
+      "id": "21010066",
+      "name": "宙算仪轨",
+      "icon": "assets/weapons/icon/21010066.webp",
+      "art": "assets/weapons/art/21010066.webp"
+    },
+    "21010045": {
+      "id": "21010045",
+      "name": "源能机锋",
+      "icon": "assets/weapons/icon/21010045.webp",
+      "art": "assets/weapons/art/21010045.webp"
+    },
+    "21020045": {
+      "id": "21020045",
+      "name": "镭射切变",
+      "icon": "assets/weapons/icon/21020045.webp",
+      "art": "assets/weapons/art/21020045.webp"
+    },
+    "21030045": {
+      "id": "21030045",
+      "name": "相位涟漪",
+      "icon": "assets/weapons/icon/21030045.webp",
+      "art": "assets/weapons/art/21030045.webp"
+    },
+    "21040045": {
+      "id": "21040045",
+      "name": "脉冲协臂",
+      "icon": "assets/weapons/icon/21040045.webp",
+      "art": "assets/weapons/art/21040045.webp"
+    },
+    "21050045": {
+      "id": "21050045",
+      "name": "玻色星仪",
+      "icon": "assets/weapons/icon/21050045.webp",
+      "art": "assets/weapons/art/21050045.webp"
+    },
+    "21020076": {
+      "id": "21020076",
+      "name": "永远的启明星",
+      "icon": "assets/weapons/icon/21020076.webp",
+      "art": "assets/weapons/art/21020076.webp"
+    },
+    "21040056": {
+      "id": "21040056",
+      "name": "白昼之脊",
+      "icon": "assets/weapons/icon/21040056.webp",
+      "art": "assets/weapons/art/21040056.webp"
+    },
+    "21040066": {
+      "id": "21040066",
+      "name": "昭日译注",
+      "icon": "assets/weapons/icon/21040066.webp",
+      "art": "assets/weapons/art/21040066.webp"
+    },
+    "21050076": {
+      "id": "21050076",
+      "name": "赝作的矮星",
+      "icon": "assets/weapons/icon/21050076.webp",
+      "art": "assets/weapons/art/21050076.webp"
+    },
+    "21020086": {
+      "id": "21020086",
+      "name": "灼霜",
+      "icon": "assets/weapons/icon/21020086.webp",
+      "art": "assets/weapons/art/21020086.webp"
+    },
+    "21030056": {
+      "id": "21030056",
+      "name": "蜃影",
+      "icon": "assets/weapons/icon/21030056.webp",
+      "art": "assets/weapons/art/21030056.webp"
+    },
+    "21030066": {
+      "id": "21030066",
+      "name": "碎骨",
+      "icon": "assets/weapons/icon/21030066.webp",
+      "art": "assets/weapons/art/21030066.webp"
+    },
+    "21050086": {
+      "id": "21050086",
+      "name": "存帧",
+      "icon": "assets/weapons/icon/21050086.webp",
+      "art": "assets/weapons/art/21050086.webp"
+    },
+    "21020096": {
+      "id": "21020096",
+      "name": "天之苍苍",
+      "icon": "assets/weapons/icon/21020096.webp",
+      "art": "assets/weapons/art/21020096.webp"
+    },
+    "21050096": {
+      "id": "21050096",
+      "name": "栖霞饮露",
+      "icon": "assets/weapons/icon/21050096.webp",
+      "art": "assets/weapons/art/21050096.webp"
+    },
+    "21010076": {
+      "id": "21010076",
+      "name": "千般渡",
+      "icon": "assets/weapons/icon/21010076.webp",
+      "art": "assets/weapons/art/21010076.webp"
+    },
+    "21020106": {
+      "id": "21020106",
+      "name": "云琅",
+      "icon": "assets/weapons/icon/21020106.webp",
+      "art": "assets/weapons/art/21020106.webp"
+    },
+    "21020107": {
+      "id": "21020107",
+      "name": "沉冥",
+      "icon": "assets/weapons/icon/21020107.webp",
+      "art": "assets/weapons/art/21020107.webp"
+    },
+    "21050116": {
+      "id": "21050116",
+      "name": "玉阙玄华",
+      "icon": "assets/weapons/icon/21050116.webp",
+      "art": "assets/weapons/art/21050116.webp"
+    },
+    "21030076": {
+      "id": "21030076",
+      "name": "安魂",
+      "icon": "assets/weapons/icon/21030076.webp",
+      "art": "assets/weapons/art/21030076.webp"
+    }
+  },
+  "echoes": {
+    "6000038": {
+      "id": "6000038",
+      "name": "幼猿",
+      "icon": "assets/echoes/icon/6000038.webp"
+    },
+    "6000039": {
+      "id": "6000039",
+      "name": "朔雷之鳞",
+      "icon": "assets/echoes/icon/6000039.webp"
+    },
+    "6000040": {
+      "id": "6000040",
+      "name": "戏猿",
+      "icon": "assets/echoes/icon/6000040.webp"
+    },
+    "6000041": {
+      "id": "6000041",
+      "name": "晶螯蝎",
+      "icon": "assets/echoes/icon/6000041.webp"
+    },
+    "6000042": {
+      "id": "6000042",
+      "name": "无冠者",
+      "icon": "assets/echoes/icon/6000042.webp"
+    },
+    "6000043": {
+      "id": "6000043",
+      "name": "飞廉之猩",
+      "icon": "assets/echoes/icon/6000043.webp"
+    },
+    "6000044": {
+      "id": "6000044",
+      "name": "辉萤军势",
+      "icon": "assets/echoes/icon/6000044.webp"
+    },
+    "6000045": {
+      "id": "6000045",
+      "name": "哀声鸷",
+      "icon": "assets/echoes/icon/6000045.webp"
+    },
+    "6000046": {
+      "id": "6000046",
+      "name": "车刃镰",
+      "icon": "assets/echoes/icon/6000046.webp"
+    },
+    "6000047": {
+      "id": "6000047",
+      "name": "啾啾河豚",
+      "icon": "assets/echoes/icon/6000047.webp"
+    },
+    "6000048": {
+      "id": "6000048",
+      "name": "聚械机偶",
+      "icon": "assets/echoes/icon/6000048.webp"
+    },
+    "6000049": {
+      "id": "6000049",
+      "name": "巡哨机傀",
+      "icon": "assets/echoes/icon/6000049.webp"
+    },
+    "6000050": {
+      "id": "6000050",
+      "name": "通行灯偶",
+      "icon": "assets/echoes/icon/6000050.webp"
+    },
+    "6000051": {
+      "id": "6000051",
+      "name": "叮咚咚",
+      "icon": "assets/echoes/icon/6000051.webp"
+    },
+    "6000052": {
+      "id": "6000052",
+      "name": "无常凶鹭",
+      "icon": "assets/echoes/icon/6000052.webp"
+    },
+    "6000053": {
+      "id": "6000053",
+      "name": "无妄者",
+      "icon": "assets/echoes/icon/6000053.webp"
+    },
+    "6000054": {
+      "id": "6000054",
+      "name": "融火虫",
+      "icon": "assets/echoes/icon/6000054.webp"
+    },
+    "6000055": {
+      "id": "6000055",
+      "name": "侏侏鸵",
+      "icon": "assets/echoes/icon/6000055.webp"
+    },
+    "6000056": {
+      "id": "6000056",
+      "name": "雪鬃狼",
+      "icon": "assets/echoes/icon/6000056.webp"
+    },
+    "6000057": {
+      "id": "6000057",
+      "name": "游鳞机枢",
+      "icon": "assets/echoes/icon/6000057.webp"
+    },
+    "6000058": {
+      "id": "6000058",
+      "name": "踏光兽",
+      "icon": "assets/echoes/icon/6000058.webp"
+    },
+    "6000059": {
+      "id": "6000059",
+      "name": "角",
+      "icon": "assets/echoes/icon/6000059.webp"
+    },
+    "6000060": {
+      "id": "6000060",
+      "name": "无归的谬误",
+      "icon": "assets/echoes/icon/6000060.webp"
+    },
+    "6000061": {
+      "id": "6000061",
+      "name": "风鬃狼",
+      "icon": "assets/echoes/icon/6000061.webp"
+    },
+    "6000062": {
+      "id": "6000062",
+      "name": "雷鬃狼",
+      "icon": "assets/echoes/icon/6000062.webp"
+    },
+    "6000063": {
+      "id": "6000063",
+      "name": "霜鬃狼",
+      "icon": "assets/echoes/icon/6000063.webp"
+    },
+    "6000064": {
+      "id": "6000064",
+      "name": "浮灵偶·海德",
+      "icon": "assets/echoes/icon/6000064.webp"
+    },
+    "6000065": {
+      "id": "6000065",
+      "name": "浮灵偶·蕾弗",
+      "icon": "assets/echoes/icon/6000065.webp"
+    },
+    "6000066": {
+      "id": "6000066",
+      "name": "浮灵偶·莱特",
+      "icon": "assets/echoes/icon/6000066.webp"
+    },
+    "6000067": {
+      "id": "6000067",
+      "name": "幽翎火",
+      "icon": "assets/echoes/icon/6000067.webp"
+    },
+    "6000068": {
+      "id": "6000068",
+      "name": "云海妖精",
+      "icon": "assets/echoes/icon/6000068.webp"
+    },
+    "6000069": {
+      "id": "6000069",
+      "name": "魔术先生",
+      "icon": "assets/echoes/icon/6000069.webp"
+    },
+    "6000070": {
+      "id": "6000070",
+      "name": "寂寞小姐",
+      "icon": "assets/echoes/icon/6000070.webp"
+    },
+    "6000071": {
+      "id": "6000071",
+      "name": "工头布偶",
+      "icon": "assets/echoes/icon/6000071.webp"
+    },
+    "6000072": {
+      "id": "6000072",
+      "name": "欺诈奇藏",
+      "icon": "assets/echoes/icon/6000072.webp"
+    },
+    "6000073": {
+      "id": "6000073",
+      "name": "巡游骑士",
+      "icon": "assets/echoes/icon/6000073.webp"
+    },
+    "6000074": {
+      "id": "6000074",
+      "name": "幻昼骑士",
+      "icon": "assets/echoes/icon/6000074.webp"
+    },
+    "6000075": {
+      "id": "6000075",
+      "name": "暗夜骑士",
+      "icon": "assets/echoes/icon/6000075.webp"
+    },
+    "6000076": {
+      "id": "6000076",
+      "name": "毒冠贵族",
+      "icon": "assets/echoes/icon/6000076.webp"
+    },
+    "6000077": {
+      "id": "6000077",
+      "name": "持刃贵族",
+      "icon": "assets/echoes/icon/6000077.webp"
+    },
+    "6000078": {
+      "id": "6000078",
+      "name": "凝水贵族",
+      "icon": "assets/echoes/icon/6000078.webp"
+    },
+    "6000079": {
+      "id": "6000079",
+      "name": "浮灵偶",
+      "icon": "assets/echoes/icon/6000079.webp"
+    },
+    "6000080": {
+      "id": "6000080",
+      "name": "琉璃刀伶",
+      "icon": "assets/echoes/icon/6000080.webp"
+    },
+    "6000081": {
+      "id": "6000081",
+      "name": "巨布偶",
+      "icon": "assets/echoes/icon/6000081.webp"
+    },
+    "6000082": {
+      "id": "6000082",
+      "name": "罗蕾莱",
+      "icon": "assets/echoes/icon/6000082.webp"
+    },
+    "6000083": {
+      "id": "6000083",
+      "name": "异构武装",
+      "icon": "assets/echoes/icon/6000083.webp"
+    },
+    "6000084": {
+      "id": "6000084",
+      "name": "叹息古龙",
+      "icon": "assets/echoes/icon/6000084.webp"
+    },
+    "6000085": {
+      "id": "6000085",
+      "name": "赫卡忒",
+      "icon": "assets/echoes/icon/6000085.webp"
+    },
+    "6000086": {
+      "id": "6000086",
+      "name": "梦魇·飞廉之猩",
+      "icon": "assets/echoes/icon/6000086.webp"
+    },
+    "6000087": {
+      "id": "6000087",
+      "name": "梦魇·无常凶鹭",
+      "icon": "assets/echoes/icon/6000087.webp"
+    },
+    "6000088": {
+      "id": "6000088",
+      "name": "梦魇·云闪之鳞",
+      "icon": "assets/echoes/icon/6000088.webp"
+    },
+    "6000089": {
+      "id": "6000089",
+      "name": "梦魇·朔雷之鳞",
+      "icon": "assets/echoes/icon/6000089.webp"
+    },
+    "6000090": {
+      "id": "6000090",
+      "name": "梦魇·无冠者",
+      "icon": "assets/echoes/icon/6000090.webp"
+    },
+    "6000091": {
+      "id": "6000091",
+      "name": "梦魇·燎照之骑",
+      "icon": "assets/echoes/icon/6000091.webp"
+    },
+    "6000092": {
+      "id": "6000092",
+      "name": "梦魇·哀声鸷",
+      "icon": "assets/echoes/icon/6000092.webp"
+    },
+    "6000093": {
+      "id": "6000093",
+      "name": "愚金幼岩",
+      "icon": "assets/echoes/icon/6000093.webp"
+    },
+    "6000094": {
+      "id": "6000094",
+      "name": "釉变幼岩",
+      "icon": "assets/echoes/icon/6000094.webp"
+    },
+    "6000095": {
+      "id": "6000095",
+      "name": "气动棱镜",
+      "icon": "assets/echoes/icon/6000095.webp"
+    },
+    "6000096": {
+      "id": "6000096",
+      "name": "重塑雕像的拳砾",
+      "icon": "assets/echoes/icon/6000096.webp"
+    },
+    "6000097": {
+      "id": "6000097",
+      "name": "飓力熊",
+      "icon": "assets/echoes/icon/6000097.webp"
+    },
+    "6000098": {
+      "id": "6000098",
+      "name": "卫冕节使",
+      "icon": "assets/echoes/icon/6000098.webp"
+    },
+    "6000099": {
+      "id": "6000099",
+      "name": "赦罪节使",
+      "icon": "assets/echoes/icon/6000099.webp"
+    },
+    "6000100": {
+      "id": "6000100",
+      "name": "慈悲节使",
+      "icon": "assets/echoes/icon/6000100.webp"
+    },
+    "6000101": {
+      "id": "6000101",
+      "name": "小翼龙·气动",
+      "icon": "assets/echoes/icon/6000101.webp"
+    },
+    "6000102": {
+      "id": "6000102",
+      "name": "小翼龙·导电",
+      "icon": "assets/echoes/icon/6000102.webp"
+    },
+    "6000103": {
+      "id": "6000103",
+      "name": "小翼龙·冷凝",
+      "icon": "assets/echoes/icon/6000103.webp"
+    },
+    "6000104": {
+      "id": "6000104",
+      "name": "荣光节使",
+      "icon": "assets/echoes/icon/6000104.webp"
+    },
+    "6000105": {
+      "id": "6000105",
+      "name": "梦魇·辉萤军势",
+      "icon": "assets/echoes/icon/6000105.webp"
+    },
+    "6000106": {
+      "id": "6000106",
+      "name": "共鸣回响·芙露德莉斯",
+      "icon": "assets/echoes/icon/6000106.webp"
+    },
+    "6000107": {
+      "id": "6000107",
+      "name": "小翼龙·热熔",
+      "icon": "assets/echoes/icon/6000107.webp"
+    },
+    "6000108": {
+      "id": "6000108",
+      "name": "小翼龙·衍射",
+      "icon": "assets/echoes/icon/6000108.webp"
+    },
+    "6000109": {
+      "id": "6000109",
+      "name": "小翼龙·湮灭",
+      "icon": "assets/echoes/icon/6000109.webp"
+    },
+    "6000110": {
+      "id": "6000110",
+      "name": "苦信者的作俑",
+      "icon": "assets/echoes/icon/6000110.webp"
+    },
+    "6000111": {
+      "id": "6000111",
+      "name": "传道者的遗形",
+      "icon": "assets/echoes/icon/6000111.webp"
+    },
+    "6000112": {
+      "id": "6000112",
+      "name": "角鳄",
+      "icon": "assets/echoes/icon/6000112.webp"
+    },
+    "6000113": {
+      "id": "6000113",
+      "name": "梦魇·凯尔匹",
+      "icon": "assets/echoes/icon/6000113.webp"
+    },
+    "6000114": {
+      "id": "6000114",
+      "name": "荣耀狮像",
+      "icon": "assets/echoes/icon/6000114.webp"
+    },
+    "6000115": {
+      "id": "6000115",
+      "name": "梦魇·赫卡忒",
+      "icon": "assets/echoes/icon/6000115.webp"
+    },
+    "6000116": {
+      "id": "6000116",
+      "name": "共鸣回响·芬莱克",
+      "icon": "assets/echoes/icon/6000116.webp"
+    },
+    "6000117": {
+      "id": "6000117",
+      "name": "梦魇·审判战士",
+      "icon": "assets/echoes/icon/6000117.webp"
+    },
+    "6000118": {
+      "id": "6000118",
+      "name": "梦魇·破霜猎手",
+      "icon": "assets/echoes/icon/6000118.webp"
+    },
+    "6000119": {
+      "id": "6000119",
+      "name": "梦魇·振铎乐师",
+      "icon": "assets/echoes/icon/6000119.webp"
+    },
+    "6000120": {
+      "id": "6000120",
+      "name": "蚀脊龙",
+      "icon": "assets/echoes/icon/6000120.webp"
+    },
+    "6000121": {
+      "id": "6000121",
+      "name": "伪作的神王",
+      "icon": "assets/echoes/icon/6000121.webp"
+    },
+    "6000145": {
+      "id": "6000145",
+      "name": "异相·哀声鸷",
+      "icon": "assets/echoes/icon/6000145.webp"
+    },
+    "6000160": {
+      "id": "6000160",
+      "name": "海之女",
+      "icon": "assets/echoes/icon/6000160.webp"
+    },
+    "6000161": {
+      "id": "6000161",
+      "name": "梦魇·紫羽鹭",
+      "icon": "assets/echoes/icon/6000161.webp"
+    },
+    "6000162": {
+      "id": "6000162",
+      "name": "梦魇·青羽鹭",
+      "icon": "assets/echoes/icon/6000162.webp"
+    },
+    "6000163": {
+      "id": "6000163",
+      "name": "梦魇·惊蛰猎手",
+      "icon": "assets/echoes/icon/6000163.webp"
+    },
+    "6000164": {
+      "id": "6000164",
+      "name": "梦魇·巡徊猎手",
+      "icon": "assets/echoes/icon/6000164.webp"
+    },
+    "6000165": {
+      "id": "6000165",
+      "name": "梦魇·咕咕河豚",
+      "icon": "assets/echoes/icon/6000165.webp"
+    },
+    "6000166": {
+      "id": "6000166",
+      "name": "梦魇·啾啾河豚",
+      "icon": "assets/echoes/icon/6000166.webp"
+    },
+    "6000167": {
+      "id": "6000167",
+      "name": "共鸣回响·鸣式·利维亚坦",
+      "icon": "assets/echoes/icon/6000167.webp"
+    },
+    "6000168": {
+      "id": "6000168",
+      "name": "梦魇·绿熔蜥",
+      "icon": "assets/echoes/icon/6000168.webp"
+    },
+    "6000169": {
+      "id": "6000169",
+      "name": "梦魇·绿熔蜥（稚形）",
+      "icon": "assets/echoes/icon/6000169.webp"
+    },
+    "6000170": {
+      "id": "6000170",
+      "name": "梦魇·刺玫菇（稚形）",
+      "icon": "assets/echoes/icon/6000170.webp"
+    },
+    "6000171": {
+      "id": "6000171",
+      "name": "梦魇·呜咔咔",
+      "icon": "assets/echoes/icon/6000171.webp"
+    },
+    "6000172": {
+      "id": "6000172",
+      "name": "梦魇·侏侏鸵",
+      "icon": "assets/echoes/icon/6000172.webp"
+    },
+    "6000173": {
+      "id": "6000173",
+      "name": "梦魇·刺玫菇",
+      "icon": "assets/echoes/icon/6000173.webp"
+    },
+    "6000174": {
+      "id": "6000174",
+      "name": "颤栗战士",
+      "icon": "assets/echoes/icon/6000174.webp"
+    },
+    "6000175": {
+      "id": "6000175",
+      "name": "莳植熊蜂",
+      "icon": "assets/echoes/icon/6000175.webp"
+    },
+    "6000176": {
+      "id": "6000176",
+      "name": "矿岩熊蜂",
+      "icon": "assets/echoes/icon/6000176.webp"
+    },
+    "6000177": {
+      "id": "6000177",
+      "name": "岩蛛S4型",
+      "icon": "assets/echoes/icon/6000177.webp"
+    },
+    "6000178": {
+      "id": "6000178",
+      "name": "噼啪啪",
+      "icon": "assets/echoes/icon/6000178.webp"
+    },
+    "6000179": {
+      "id": "6000179",
+      "name": "双极·星升辉铳",
+      "icon": "assets/echoes/icon/6000179.webp"
+    },
+    "6000180": {
+      "id": "6000180",
+      "name": "双极·渊陨重锋",
+      "icon": "assets/echoes/icon/6000180.webp"
+    },
+    "6000181": {
+      "id": "6000181",
+      "name": "莳植机麋",
+      "icon": "assets/echoes/icon/6000181.webp"
+    },
+    "6000182": {
+      "id": "6000182",
+      "name": "矿岩机麋",
+      "icon": "assets/echoes/icon/6000182.webp"
+    },
+    "6000183": {
+      "id": "6000183",
+      "name": "重工铁蹄",
+      "icon": "assets/echoes/icon/6000183.webp"
+    },
+    "6000184": {
+      "id": "6000184",
+      "name": "探隧重机",
+      "icon": "assets/echoes/icon/6000184.webp"
+    },
+    "6000185": {
+      "id": "6000185",
+      "name": "锯袭铁影",
+      "icon": "assets/echoes/icon/6000185.webp"
+    },
+    "6000186": {
+      "id": "6000186",
+      "name": "隐迹铁影",
+      "icon": "assets/echoes/icon/6000186.webp"
+    },
+    "6000187": {
+      "id": "6000187",
+      "name": "霜鳞蜃甲",
+      "icon": "assets/echoes/icon/6000187.webp"
+    },
+    "6000188": {
+      "id": "6000188",
+      "name": "风鳞蜃甲",
+      "icon": "assets/echoes/icon/6000188.webp"
+    },
+    "6000189": {
+      "id": "6000189",
+      "name": "海维夏",
+      "icon": "assets/echoes/icon/6000189.webp"
+    },
+    "6000190": {
+      "id": "6000190",
+      "name": "炉芯机骸",
+      "icon": "assets/echoes/icon/6000190.webp"
+    },
+    "6000191": {
+      "id": "6000191",
+      "name": "辛吉勒姆",
+      "icon": "assets/echoes/icon/6000191.webp"
+    },
+    "6000192": {
+      "id": "6000192",
+      "name": "无铭探索者",
+      "icon": "assets/echoes/icon/6000192.webp"
+    },
+    "6000193": {
+      "id": "6000193",
+      "name": "冠顶械隼",
+      "icon": "assets/echoes/icon/6000193.webp"
+    },
+    "6000194": {
+      "id": "6000194",
+      "name": "共鸣回响·冠顶苍隼",
+      "icon": "assets/echoes/icon/6000194.webp"
+    },
+    "6000195": {
+      "id": "6000195",
+      "name": "格洛犸图",
+      "icon": "assets/echoes/icon/6000195.webp"
+    },
+    "6000196": {
+      "id": "6000196",
+      "name": "冰盈舞者",
+      "icon": "assets/echoes/icon/6000196.webp"
+    },
+    "6000197": {
+      "id": "6000197",
+      "name": "影烁者",
+      "icon": "assets/echoes/icon/6000197.webp"
+    },
+    "6000198": {
+      "id": "6000198",
+      "name": "迷胧幻蛾",
+      "icon": "assets/echoes/icon/6000198.webp"
+    },
+    "6000199": {
+      "id": "6000199",
+      "name": "共鸣回响·鸣式·虚造神型",
+      "icon": "assets/echoes/icon/6000199.webp"
+    },
+    "6000200": {
+      "id": "6000200",
+      "name": "共鸣回响·达妮娅",
+      "icon": "assets/echoes/icon/6000200.webp"
+    },
+    "6000201": {
+      "id": "6000201",
+      "name": "共鸣回响·梦魇亚当·重锤",
+      "icon": "assets/echoes/icon/6000201.webp"
+    },
+    "6000202": {
+      "id": "6000202",
+      "name": "融躯战士",
+      "icon": "assets/echoes/icon/6000202.webp"
+    },
+    "6000203": {
+      "id": "6000203",
+      "name": "瓷庭候",
+      "icon": "assets/echoes/icon/6000203.webp"
+    },
+    "6000204": {
+      "id": "6000204",
+      "name": "石庭候",
+      "icon": "assets/echoes/icon/6000204.webp"
+    },
+    "6000205": {
+      "id": "6000205",
+      "name": "金庭候",
+      "icon": "assets/echoes/icon/6000205.webp"
+    },
+    "6000206": {
+      "id": "6000206",
+      "name": "心傀·喜",
+      "icon": "assets/echoes/icon/6000206.webp"
+    },
+    "6000207": {
+      "id": "6000207",
+      "name": "心傀·怒",
+      "icon": "assets/echoes/icon/6000207.webp"
+    },
+    "6000208": {
+      "id": "6000208",
+      "name": "心傀·忧",
+      "icon": "assets/echoes/icon/6000208.webp"
+    },
+    "6000209": {
+      "id": "6000209",
+      "name": "心傀·思",
+      "icon": "assets/echoes/icon/6000209.webp"
+    },
+    "6000210": {
+      "id": "6000210",
+      "name": "心傀·悲",
+      "icon": "assets/echoes/icon/6000210.webp"
+    },
+    "6000211": {
+      "id": "6000211",
+      "name": "心傀·恐",
+      "icon": "assets/echoes/icon/6000211.webp"
+    },
+    "6000212": {
+      "id": "6000212",
+      "name": "霁息兽尊·身",
+      "icon": "assets/echoes/icon/6000212.webp"
+    },
+    "6000213": {
+      "id": "6000213",
+      "name": "霁息兽尊·首",
+      "icon": "assets/echoes/icon/6000213.webp"
+    },
+    "6000214": {
+      "id": "6000214",
+      "name": "不熄猎手",
+      "icon": "assets/echoes/icon/6000214.webp"
+    },
+    "6000215": {
+      "id": "6000215",
+      "name": "霁息兽尊",
+      "icon": "assets/echoes/icon/6000215.webp"
+    },
+    "6000216": {
+      "id": "6000216",
+      "name": "封庭械囿",
+      "icon": "assets/echoes/icon/6000216.webp"
+    },
+    "6000217": {
+      "id": "6000217",
+      "name": "万囮牢·朽躯",
+      "icon": "assets/echoes/icon/6000217.webp"
+    },
+    "6000218": {
+      "id": "6000218",
+      "name": "千傀重楼",
+      "icon": "assets/echoes/icon/6000218.webp"
+    },
+    "6000219": {
+      "id": "6000219",
+      "name": "玉冥蛇",
+      "icon": "assets/echoes/icon/6000219.webp"
+    },
+    "6000220": {
+      "id": "6000220",
+      "name": "巡霄枪卫",
+      "icon": "assets/echoes/icon/6000220.webp"
+    },
+    "6000221": {
+      "id": "6000221",
+      "name": "天傀劫煞",
+      "icon": "assets/echoes/icon/6000221.webp"
+    },
+    "6000222": {
+      "id": "6000222",
+      "name": "奇绽傀",
+      "icon": "assets/echoes/icon/6000222.webp"
+    },
+    "6000223": {
+      "id": "6000223",
+      "name": "解形煞",
+      "icon": "assets/echoes/icon/6000223.webp"
+    },
+    "6000224": {
+      "id": "6000224",
+      "name": "绝息魄",
+      "icon": "assets/echoes/icon/6000224.webp"
+    },
+    "6000225": {
+      "id": "6000225",
+      "name": "共鸣回响·天演溯心",
+      "icon": "assets/echoes/icon/6000225.webp"
+    },
+    "6010042": {
+      "id": "6010042",
+      "name": "异相·无冠者",
+      "icon": "assets/echoes/icon/6010042.webp"
+    },
+    "6010051": {
+      "id": "6010051",
+      "name": "异相·叮咚咚",
+      "icon": "assets/echoes/icon/6010051.webp"
+    },
+    "6010052": {
+      "id": "6010052",
+      "name": "异相·无常凶鹭",
+      "icon": "assets/echoes/icon/6010052.webp"
+    },
+    "6010053": {
+      "id": "6010053",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6010053.webp"
+    },
+    "6010057": {
+      "id": "6010057",
+      "name": "异相·游鳞机枢",
+      "icon": "assets/echoes/icon/6010057.webp"
+    },
+    "6010058": {
+      "id": "6010058",
+      "name": "异相·踏光兽",
+      "icon": "assets/echoes/icon/6010058.webp"
+    },
+    "6010060": {
+      "id": "6010060",
+      "name": "异相·无归的谬误",
+      "icon": "assets/echoes/icon/6010060.webp"
+    },
+    "6010067": {
+      "id": "6010067",
+      "name": "异相·幽翎火",
+      "icon": "assets/echoes/icon/6010067.webp"
+    },
+    "6010068": {
+      "id": "6010068",
+      "name": "异相·云海妖精",
+      "icon": "assets/echoes/icon/6010068.webp"
+    },
+    "6010071": {
+      "id": "6010071",
+      "name": "异相·工头布偶",
+      "icon": "assets/echoes/icon/6010071.webp"
+    },
+    "6010072": {
+      "id": "6010072",
+      "name": "异相·欺诈奇藏",
+      "icon": "assets/echoes/icon/6010072.webp"
+    },
+    "6010073": {
+      "id": "6010073",
+      "name": "异相·巡游骑士",
+      "icon": "assets/echoes/icon/6010073.webp"
+    },
+    "6010079": {
+      "id": "6010079",
+      "name": "异相·浮灵偶",
+      "icon": "assets/echoes/icon/6010079.webp"
+    },
+    "6010080": {
+      "id": "6010080",
+      "name": "异相·琉璃刀伶",
+      "icon": "assets/echoes/icon/6010080.webp"
+    },
+    "6010081": {
+      "id": "6010081",
+      "name": "异相·巨布偶",
+      "icon": "assets/echoes/icon/6010081.webp"
+    },
+    "6010082": {
+      "id": "6010082",
+      "name": "异相·罗蕾莱",
+      "icon": "assets/echoes/icon/6010082.webp"
+    },
+    "6010083": {
+      "id": "6010083",
+      "name": "异相·异构武装",
+      "icon": "assets/echoes/icon/6010083.webp"
+    },
+    "6010090": {
+      "id": "6010090",
+      "name": "异相·梦魇·无冠者",
+      "icon": "assets/echoes/icon/6010090.webp"
+    },
+    "6010091": {
+      "id": "6010091",
+      "name": "异相·梦魇·燎照之骑",
+      "icon": "assets/echoes/icon/6010091.webp"
+    },
+    "6010104": {
+      "id": "6010104",
+      "name": "异相·荣光节使",
+      "icon": "assets/echoes/icon/6010104.webp"
+    },
+    "6010112": {
+      "id": "6010112",
+      "name": "异相·角鳄",
+      "icon": "assets/echoes/icon/6010112.webp"
+    },
+    "6010121": {
+      "id": "6010121",
+      "name": "异相·伪作的神王",
+      "icon": "assets/echoes/icon/6010121.webp"
+    },
+    "6010178": {
+      "id": "6010178",
+      "name": "异相·噼啪啪",
+      "icon": "assets/echoes/icon/6010178.webp"
+    },
+    "6010179": {
+      "id": "6010179",
+      "name": "异相·双极·星升辉铳",
+      "icon": "assets/echoes/icon/6010179.webp"
+    },
+    "6010180": {
+      "id": "6010180",
+      "name": "异相·双极·渊陨重锋",
+      "icon": "assets/echoes/icon/6010180.webp"
+    },
+    "6010190": {
+      "id": "6010190",
+      "name": "异相·炉芯机骸",
+      "icon": "assets/echoes/icon/6010190.webp"
+    },
+    "6010191": {
+      "id": "6010191",
+      "name": "异相·辛吉勒姆",
+      "icon": "assets/echoes/icon/6010191.webp"
+    },
+    "6010194": {
+      "id": "6010194",
+      "name": "异相·冠顶苍隼",
+      "icon": "assets/echoes/icon/6010194.webp"
+    },
+    "6010195": {
+      "id": "6010195",
+      "name": "异相·格洛犸图",
+      "icon": "assets/echoes/icon/6010195.webp"
+    },
+    "6010196": {
+      "id": "6010196",
+      "name": "异相·冰盈舞者",
+      "icon": "assets/echoes/icon/6010196.webp"
+    },
+    "6010202": {
+      "id": "6010202",
+      "name": "异相·融躯战士",
+      "icon": "assets/echoes/icon/6010202.webp"
+    },
+    "6010214": {
+      "id": "6010214",
+      "name": "异相·不熄猎手",
+      "icon": "assets/echoes/icon/6010214.webp"
+    },
+    "6010216": {
+      "id": "6010216",
+      "name": "异相·封庭械囿",
+      "icon": "assets/echoes/icon/6010216.webp"
+    },
+    "6010217": {
+      "id": "6010217",
+      "name": "异相·万囮牢·朽躯",
+      "icon": "assets/echoes/icon/6010217.webp"
+    },
+    "6010220": {
+      "id": "6010220",
+      "name": "异相·巡霄枪卫",
+      "icon": "assets/echoes/icon/6010220.webp"
+    },
+    "6020001": {
+      "id": "6020001",
+      "name": "异相·寒霜陆龟",
+      "icon": "assets/echoes/icon/6020001.webp"
+    },
+    "6020002": {
+      "id": "6020002",
+      "name": "冷凝棱镜",
+      "icon": "assets/echoes/icon/6020002.webp"
+    },
+    "6020003": {
+      "id": "6020003",
+      "name": "巡哨机傀",
+      "icon": "assets/echoes/icon/6020003.webp"
+    },
+    "6020004": {
+      "id": "6020004",
+      "name": "呜咔咔",
+      "icon": "assets/echoes/icon/6020004.webp"
+    },
+    "6020005": {
+      "id": "6020005",
+      "name": "异相·磐石守卫",
+      "icon": "assets/echoes/icon/6020005.webp"
+    },
+    "6020006": {
+      "id": "6020006",
+      "name": "呼咻咻",
+      "icon": "assets/echoes/icon/6020006.webp"
+    },
+    "6020007": {
+      "id": "6020007",
+      "name": "奏谕乐师",
+      "icon": "assets/echoes/icon/6020007.webp"
+    },
+    "6020008": {
+      "id": "6020008",
+      "name": "异相·飞廉之猩",
+      "icon": "assets/echoes/icon/6020008.webp"
+    },
+    "6020009": {
+      "id": "6020009",
+      "name": "异相·无常凶鹭",
+      "icon": "assets/echoes/icon/6020009.webp"
+    },
+    "6020011": {
+      "id": "6020011",
+      "name": "异相·磐石守卫",
+      "icon": "assets/echoes/icon/6020011.webp"
+    },
+    "6020012": {
+      "id": "6020012",
+      "name": "咕咕河豚",
+      "icon": "assets/echoes/icon/6020012.webp"
+    },
+    "6020013": {
+      "id": "6020013",
+      "name": "朔雷之鳞",
+      "icon": "assets/echoes/icon/6020013.webp"
+    },
+    "6020014": {
+      "id": "6020014",
+      "name": "无妄者",
+      "icon": "assets/echoes/icon/6020014.webp"
+    },
+    "6020015": {
+      "id": "6020015",
+      "name": "异相·飞廉之猩",
+      "icon": "assets/echoes/icon/6020015.webp"
+    },
+    "6020016": {
+      "id": "6020016",
+      "name": "异相·寒霜陆龟",
+      "icon": "assets/echoes/icon/6020016.webp"
+    },
+    "6020017": {
+      "id": "6020017",
+      "name": "奏谕乐师",
+      "icon": "assets/echoes/icon/6020017.webp"
+    },
+    "6020018": {
+      "id": "6020018",
+      "name": "角",
+      "icon": "assets/echoes/icon/6020018.webp"
+    },
+    "6020019": {
+      "id": "6020019",
+      "name": "阿嗞嗞",
+      "icon": "assets/echoes/icon/6020019.webp"
+    },
+    "6020021": {
+      "id": "6020021",
+      "name": "异相·寒霜陆龟",
+      "icon": "assets/echoes/icon/6020021.webp"
+    },
+    "6020022": {
+      "id": "6020022",
+      "name": "冷凝棱镜",
+      "icon": "assets/echoes/icon/6020022.webp"
+    },
+    "6020023": {
+      "id": "6020023",
+      "name": "巡哨机傀",
+      "icon": "assets/echoes/icon/6020023.webp"
+    },
+    "6020024": {
+      "id": "6020024",
+      "name": "呜咔咔",
+      "icon": "assets/echoes/icon/6020024.webp"
+    },
+    "6020025": {
+      "id": "6020025",
+      "name": "磐石守卫",
+      "icon": "assets/echoes/icon/6020025.webp"
+    },
+    "6020026": {
+      "id": "6020026",
+      "name": "呼咻咻",
+      "icon": "assets/echoes/icon/6020026.webp"
+    },
+    "6020027": {
+      "id": "6020027",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6020027.webp"
+    },
+    "6020028": {
+      "id": "6020028",
+      "name": "异相·飞廉之猩",
+      "icon": "assets/echoes/icon/6020028.webp"
+    },
+    "6020029": {
+      "id": "6020029",
+      "name": "异相·无常凶鹭",
+      "icon": "assets/echoes/icon/6020029.webp"
+    },
+    "6020041": {
+      "id": "6020041",
+      "name": "角鳄",
+      "icon": "assets/echoes/icon/6020041.webp"
+    },
+    "6020054": {
+      "id": "6020054",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6020054.webp"
+    },
+    "6020055": {
+      "id": "6020055",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6020055.webp"
+    },
+    "6020056": {
+      "id": "6020056",
+      "name": "异构武装",
+      "icon": "assets/echoes/icon/6020056.webp"
+    },
+    "6020057": {
+      "id": "6020057",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6020057.webp"
+    },
+    "6020058": {
+      "id": "6020058",
+      "name": "异相·无妄者",
+      "icon": "assets/echoes/icon/6020058.webp"
+    },
+    "6020059": {
+      "id": "6020059",
+      "name": "异相·云闪之鳞",
+      "icon": "assets/echoes/icon/6020059.webp"
+    },
+    "6020060": {
+      "id": "6020060",
+      "name": "异相·磐石守卫",
+      "icon": "assets/echoes/icon/6020060.webp"
+    },
+    "6020061": {
+      "id": "6020061",
+      "name": "咕咕河豚",
+      "icon": "assets/echoes/icon/6020061.webp"
+    },
+    "6020062": {
+      "id": "6020062",
+      "name": "朔雷之鳞",
+      "icon": "assets/echoes/icon/6020062.webp"
+    },
+    "6020063": {
+      "id": "6020063",
+      "name": "无妄者",
+      "icon": "assets/echoes/icon/6020063.webp"
+    },
+    "6020064": {
+      "id": "6020064",
+      "name": "异相·飞廉之猩",
+      "icon": "assets/echoes/icon/6020064.webp"
+    },
+    "6020065": {
+      "id": "6020065",
+      "name": "异相·寒霜陆龟",
+      "icon": "assets/echoes/icon/6020065.webp"
+    },
+    "6020066": {
+      "id": "6020066",
+      "name": "奏谕乐师",
+      "icon": "assets/echoes/icon/6020066.webp"
+    },
+    "6020067": {
+      "id": "6020067",
+      "name": "角",
+      "icon": "assets/echoes/icon/6020067.webp"
+    },
+    "6020068": {
+      "id": "6020068",
+      "name": "阿嗞嗞",
+      "icon": "assets/echoes/icon/6020068.webp"
+    },
+    "6030010": {
+      "id": "6030010",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/6030010.webp"
+    },
+    "6030020": {
+      "id": "6030020",
+      "name": "长离",
+      "icon": "assets/echoes/icon/6030020.webp"
+    },
+    "6030030": {
+      "id": "6030030",
+      "name": "卡卡罗",
+      "icon": "assets/echoes/icon/6030030.webp"
+    },
+    "6030040": {
+      "id": "6030040",
+      "name": "守岸人",
+      "icon": "assets/echoes/icon/6030040.webp"
+    },
+    "6030050": {
+      "id": "6030050",
+      "name": "椿",
+      "icon": "assets/echoes/icon/6030050.webp"
+    },
+    "6030060": {
+      "id": "6030060",
+      "name": "珂莱塔",
+      "icon": "assets/echoes/icon/6030060.webp"
+    },
+    "6030070": {
+      "id": "6030070",
+      "name": "洛可可",
+      "icon": "assets/echoes/icon/6030070.webp"
+    },
+    "6030080": {
+      "id": "6030080",
+      "name": "布兰特",
+      "icon": "assets/echoes/icon/6030080.webp"
+    },
+    "6030090": {
+      "id": "6030090",
+      "name": "坎特蕾拉",
+      "icon": "assets/echoes/icon/6030090.webp"
+    },
+    "6030100": {
+      "id": "6030100",
+      "name": "赞妮",
+      "icon": "assets/echoes/icon/6030100.webp"
+    },
+    "6030110": {
+      "id": "6030110",
+      "name": "卡提希娅",
+      "icon": "assets/echoes/icon/6030110.webp"
+    },
+    "6030120": {
+      "id": "6030120",
+      "name": "菲比",
+      "icon": "assets/echoes/icon/6030120.webp"
+    },
+    "60200401": {
+      "id": "60200401",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200401.webp"
+    },
+    "60200402": {
+      "id": "60200402",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200402.webp"
+    },
+    "60200403": {
+      "id": "60200403",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200403.webp"
+    },
+    "60200404": {
+      "id": "60200404",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200404.webp"
+    },
+    "60200405": {
+      "id": "60200405",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200405.webp"
+    },
+    "60200406": {
+      "id": "60200406",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200406.webp"
+    },
+    "60200407": {
+      "id": "60200407",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200407.webp"
+    },
+    "60200408": {
+      "id": "60200408",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200408.webp"
+    },
+    "60200409": {
+      "id": "60200409",
+      "name": "今汐",
+      "icon": "assets/echoes/icon/60200409.webp"
+    },
+    "60200501": {
+      "id": "60200501",
+      "name": "MonsterInfo_60200501_Name",
+      "icon": "assets/echoes/icon/60200501.webp"
+    },
+    "60200601": {
+      "id": "60200601",
+      "name": "dnt/绯雪召唤技能",
+      "icon": "assets/echoes/icon/60200601.webp"
+    },
+    "60200602": {
+      "id": "60200602",
+      "name": "dnt/爱弥斯召唤技能",
+      "icon": "assets/echoes/icon/60200602.webp"
+    },
+    "60200603": {
+      "id": "60200603",
+      "name": "dnt/卡提希娅召唤技能",
+      "icon": "assets/echoes/icon/60200603.webp"
+    },
+    "60200604": {
+      "id": "60200604",
+      "name": "dnt/奥古斯塔召唤技能",
+      "icon": "assets/echoes/icon/60200604.webp"
+    },
+    "60200605": {
+      "id": "60200605",
+      "name": "dnt/清霄召唤技能",
+      "icon": "assets/echoes/icon/60200605.webp"
+    },
+    "60200606": {
+      "id": "60200606",
+      "name": "dnt/景燃召唤技能",
+      "icon": "assets/echoes/icon/60200606.webp"
+    },
+    "60200607": {
+      "id": "60200607",
+      "name": "dnt/陆赫斯召唤技能",
+      "icon": "assets/echoes/icon/60200607.webp"
+    },
+    "60200608": {
+      "id": "60200608",
+      "name": "dnt/辛吉勒姆召唤技能",
+      "icon": "assets/echoes/icon/60200608.webp"
+    },
+    "60200609": {
+      "id": "60200609",
+      "name": "dnt/椿召唤技能",
+      "icon": "assets/echoes/icon/60200609.webp"
+    },
+    "60200610": {
+      "id": "60200610",
+      "name": "dnt/菲比召唤技能",
+      "icon": "assets/echoes/icon/60200610.webp"
+    },
+    "60200611": {
+      "id": "60200611",
+      "name": "dnt/达尼娅召唤技能",
+      "icon": "assets/echoes/icon/60200611.webp"
+    },
+    "60200612": {
+      "id": "60200612",
+      "name": "dnt/弗洛洛召唤技能",
+      "icon": "assets/echoes/icon/60200612.webp"
+    },
+    "60200613": {
+      "id": "60200613",
+      "name": "MonsterInfo_60200613_Name",
+      "icon": "assets/echoes/icon/60200613.webp"
+    },
+    "60200701": {
+      "id": "60200701",
+      "name": "共鸣回响·芬莱克",
+      "icon": "assets/echoes/icon/60200701.webp"
+    },
+    "60200702": {
+      "id": "60200702",
+      "name": "冰盈舞者",
+      "icon": "assets/echoes/icon/60200702.webp"
+    },
+    "60200703": {
+      "id": "60200703",
+      "name": "云海妖精",
+      "icon": "assets/echoes/icon/60200703.webp"
+    },
+    "60200704": {
+      "id": "60200704",
+      "name": "重工铁蹄",
+      "icon": "assets/echoes/icon/60200704.webp"
+    },
+    "60200705": {
+      "id": "60200705",
+      "name": "锯袭铁影",
+      "icon": "assets/echoes/icon/60200705.webp"
+    },
+    "60200706": {
+      "id": "60200706",
+      "name": "慈悲节使",
+      "icon": "assets/echoes/icon/60200706.webp"
+    },
+    "60200707": {
+      "id": "60200707",
+      "name": "辉萤军势",
+      "icon": "assets/echoes/icon/60200707.webp"
+    },
+    "60200708": {
+      "id": "60200708",
+      "name": "双极·星升辉铳",
+      "icon": "assets/echoes/icon/60200708.webp"
+    },
+    "60200709": {
+      "id": "60200709",
+      "name": "角鳄",
+      "icon": "assets/echoes/icon/60200709.webp"
+    },
+    "390070051": {
+      "id": "390070051",
+      "name": "先锋幼岩",
+      "icon": "assets/echoes/icon/390070051.webp"
+    },
+    "390070052": {
+      "id": "390070052",
+      "name": "裂变幼岩",
+      "icon": "assets/echoes/icon/390070052.webp"
+    },
+    "390070053": {
+      "id": "390070053",
+      "name": "惊蛰猎手",
+      "icon": "assets/echoes/icon/390070053.webp"
+    },
+    "390070064": {
+      "id": "390070064",
+      "name": "鸣泣战士",
+      "icon": "assets/echoes/icon/390070064.webp"
+    },
+    "390070065": {
+      "id": "390070065",
+      "name": "审判战士",
+      "icon": "assets/echoes/icon/390070065.webp"
+    },
+    "390070066": {
+      "id": "390070066",
+      "name": "咔嚓嚓",
+      "icon": "assets/echoes/icon/390070066.webp"
+    },
+    "390070067": {
+      "id": "390070067",
+      "name": "阿嗞嗞",
+      "icon": "assets/echoes/icon/390070067.webp"
+    },
+    "390070068": {
+      "id": "390070068",
+      "name": "呼咻咻",
+      "icon": "assets/echoes/icon/390070068.webp"
+    },
+    "390070069": {
+      "id": "390070069",
+      "name": "呜咔咔",
+      "icon": "assets/echoes/icon/390070069.webp"
+    },
+    "390070070": {
+      "id": "390070070",
+      "name": "破霜猎手",
+      "icon": "assets/echoes/icon/390070070.webp"
+    },
+    "390070071": {
+      "id": "390070071",
+      "name": "巡徊猎手",
+      "icon": "assets/echoes/icon/390070071.webp"
+    },
+    "390070074": {
+      "id": "390070074",
+      "name": "游弋蝶",
+      "icon": "assets/echoes/icon/390070074.webp"
+    },
+    "390070075": {
+      "id": "390070075",
+      "name": "碎獠猪",
+      "icon": "assets/echoes/icon/390070075.webp"
+    },
+    "390070076": {
+      "id": "390070076",
+      "name": "咕咕河豚",
+      "icon": "assets/echoes/icon/390070076.webp"
+    },
+    "390070077": {
+      "id": "390070077",
+      "name": "遁地鼠",
+      "icon": "assets/echoes/icon/390070077.webp"
+    },
+    "390070078": {
+      "id": "390070078",
+      "name": "绿熔蜥（稚形）",
+      "icon": "assets/echoes/icon/390070078.webp"
+    },
+    "390070079": {
+      "id": "390070079",
+      "name": "刺玫菇（稚形）",
+      "icon": "assets/echoes/icon/390070079.webp"
+    },
+    "390070100": {
+      "id": "390070100",
+      "name": "火鬃狼",
+      "icon": "assets/echoes/icon/390070100.webp"
+    },
+    "390070105": {
+      "id": "390070105",
+      "name": "寒霜陆龟",
+      "icon": "assets/echoes/icon/390070105.webp"
+    },
+    "390077004": {
+      "id": "390077004",
+      "name": "紫羽鹭",
+      "icon": "assets/echoes/icon/390077004.webp"
+    },
+    "390077005": {
+      "id": "390077005",
+      "name": "青羽鹭",
+      "icon": "assets/echoes/icon/390077005.webp"
+    },
+    "390077012": {
+      "id": "390077012",
+      "name": "热熔棱镜",
+      "icon": "assets/echoes/icon/390077012.webp"
+    },
+    "390077013": {
+      "id": "390077013",
+      "name": "冷凝棱镜",
+      "icon": "assets/echoes/icon/390077013.webp"
+    },
+    "390077016": {
+      "id": "390077016",
+      "name": "衍射棱镜",
+      "icon": "assets/echoes/icon/390077016.webp"
+    },
+    "390077017": {
+      "id": "390077017",
+      "name": "湮灭棱镜",
+      "icon": "assets/echoes/icon/390077017.webp"
+    },
+    "390077021": {
+      "id": "390077021",
+      "name": "坚岩斗士",
+      "icon": "assets/echoes/icon/390077021.webp"
+    },
+    "390077022": {
+      "id": "390077022",
+      "name": "奏谕乐师",
+      "icon": "assets/echoes/icon/390077022.webp"
+    },
+    "390077023": {
+      "id": "390077023",
+      "name": "振铎乐师",
+      "icon": "assets/echoes/icon/390077023.webp"
+    },
+    "390077024": {
+      "id": "390077024",
+      "name": "磐石守卫",
+      "icon": "assets/echoes/icon/390077024.webp"
+    },
+    "390077025": {
+      "id": "390077025",
+      "name": "冥渊守卫",
+      "icon": "assets/echoes/icon/390077025.webp"
+    },
+    "390077028": {
+      "id": "390077028",
+      "name": "绿熔蜥",
+      "icon": "assets/echoes/icon/390077028.webp"
+    },
+    "390077029": {
+      "id": "390077029",
+      "name": "刺玫菇",
+      "icon": "assets/echoes/icon/390077029.webp"
+    },
+    "390077033": {
+      "id": "390077033",
+      "name": "暗鬃狼",
+      "icon": "assets/echoes/icon/390077033.webp"
+    },
+    "390077038": {
+      "id": "390077038",
+      "name": "箭簇熊",
+      "icon": "assets/echoes/icon/390077038.webp"
+    },
+    "390080003": {
+      "id": "390080003",
+      "name": "云闪之鳞",
+      "icon": "assets/echoes/icon/390080003.webp"
+    },
+    "390080005": {
+      "id": "390080005",
+      "name": "鸣钟之龟",
+      "icon": "assets/echoes/icon/390080005.webp"
+    },
+    "390080007": {
+      "id": "390080007",
+      "name": "燎照之骑",
+      "icon": "assets/echoes/icon/390080007.webp"
+    },
+    "390180010": {
+      "id": "390180010",
+      "name": "异相·飞廉之猩",
+      "icon": "assets/echoes/icon/390180010.webp"
+    },
+    "391070076": {
+      "id": "391070076",
+      "name": "异相·咕咕河豚",
+      "icon": "assets/echoes/icon/391070076.webp"
+    },
+    "391070105": {
+      "id": "391070105",
+      "name": "异相·寒霜陆龟",
+      "icon": "assets/echoes/icon/391070105.webp"
+    },
+    "391077024": {
+      "id": "391077024",
+      "name": "异相·磐石守卫",
+      "icon": "assets/echoes/icon/391077024.webp"
+    },
+    "391080003": {
+      "id": "391080003",
+      "name": "异相·云闪之鳞",
+      "icon": "assets/echoes/icon/391080003.webp"
+    },
+    "391080007": {
+      "id": "391080007",
+      "name": "异相·燎照之骑",
+      "icon": "assets/echoes/icon/391080007.webp"
+    },
+    "391090203": {
+      "id": "391090203",
+      "name": "冠顶械隼",
+      "icon": "assets/echoes/icon/391090203.webp"
+    },
+    "391090204": {
+      "id": "391090204",
+      "name": "共鸣回响·冠顶苍隼",
+      "icon": "assets/echoes/icon/391090204.webp"
+    },
+    "391090205": {
+      "id": "391090205",
+      "name": "封庭械囿",
+      "icon": "assets/echoes/icon/391090205.webp"
+    }
+  },
+  "elements": {
+    "气动": "assets/elements/气动.webp",
+    "热熔": "assets/elements/热熔.webp",
+    "衍射": "assets/elements/衍射.webp",
+    "冷凝": "assets/elements/冷凝.webp",
+    "湮灭": "assets/elements/湮灭.webp",
+    "导电": "assets/elements/导电.webp"
+  }
+}

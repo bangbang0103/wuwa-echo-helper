@@ -1,0 +1,2594 @@
+{
+  "version": "1.0",
+  "count": 125,
+  "weapons": [
+    {
+      "id": "21010074",
+      "name": "纹秋",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "20.25%",
+      "passive_name": "锋芒所向",
+      "passive_desc": "造成普攻或重击伤害时，攻击提升4%/6.2%/8.4%/10.6%/12.8%，可叠加5/5/5/5/5层，持续7/7/7/7/7秒，每1/1/1/1/1秒可触发1/1/1/1/1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21020074",
+      "name": "飞景",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "白刃疾风",
+      "passive_desc": "施放共鸣技能时，自身普攻和重击伤害加成提升20%/31%/42%/53%/64%，可叠加1/1/1/1/1层，持续10/10/10/10/10秒。每1/1/1/1/1秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030074",
+      "name": "奔雷",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "锐不可当",
+      "passive_desc": "造成普攻或重击伤害时，自身共鸣技能伤害加成提升7%/11%/15%/19%/23%，可叠加3/3/3/3/3层，持续10/10/10/10/10秒。每1/1/1/1/1秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040074",
+      "name": "金掌",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "20.25%",
+      "passive_name": "破壁攻坚",
+      "passive_desc": "施放共鸣技能时，自身共鸣解放伤害加成提升18%/27%/36%/45%/54%，效果持续15/15/15/15/15秒。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050074",
+      "name": "清音",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "20.25%",
+      "passive_name": "刚柔并出",
+      "passive_desc": "施放共鸣解放时，自身攻击提升15%/23.25%/31.5%/39.75%/48%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 15.0,
+          "description": "攻击提升15%"
+        }
+      ]
+    },
+    {
+      "id": "21010024",
+      "name": "异响空灵",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "咏叹之音",
+      "passive_desc": "施放共鸣技能时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21020024",
+      "name": "行进序曲",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "咏叹之音",
+      "passive_desc": "施放共鸣技能时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030024",
+      "name": "华彩乐段",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "咏叹之音",
+      "passive_desc": "施放共鸣技能时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040024",
+      "name": "呼啸重音",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "咏叹之音",
+      "passive_desc": "施放共鸣技能时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050024",
+      "name": "奇幻变奏",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "咏叹之音",
+      "passive_desc": "施放共鸣技能时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010013",
+      "name": "暗夜长刃·玄明",
+      "rarity": 3,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "无归",
+      "passive_desc": "施放变奏技能时，攻击提升8%/10%/12%/14%/16%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21020013",
+      "name": "暗夜迅刀·黑闪",
+      "rarity": 3,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "无归",
+      "passive_desc": "施放变奏技能时，攻击提升8%/10%/12%/14%/16%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21030013",
+      "name": "暗夜佩枪·暗星",
+      "rarity": 3,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "无归",
+      "passive_desc": "施放变奏技能时，攻击提升8%/10%/12%/14%/16%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21040013",
+      "name": "暗夜臂铠·夜芒",
+      "rarity": 3,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "无归",
+      "passive_desc": "施放变奏技能时，攻击提升8%/10%/12%/14%/16%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21050013",
+      "name": "暗夜矩阵·暝光",
+      "rarity": 3,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "无归",
+      "passive_desc": "施放变奏技能时，攻击提升8%/10%/12%/14%/16%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21010012",
+      "name": "原初长刃·朴石",
+      "rarity": 2,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 14.85,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "启程",
+      "passive_desc": "攻击提升5%/6.25%/7.5%/8.75%/10%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 5.0,
+          "description": "攻击提升5%"
+        }
+      ]
+    },
+    {
+      "id": "21020012",
+      "name": "原初迅刀·鸣雨",
+      "rarity": 2,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 14.85,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "启程",
+      "passive_desc": "攻击提升5%/6.25%/7.5%/8.75%/10%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 5.0,
+          "description": "攻击提升5%"
+        }
+      ]
+    },
+    {
+      "id": "21030012",
+      "name": "原初佩枪·穿林",
+      "rarity": 2,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 14.85,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "启程",
+      "passive_desc": "攻击提升5%/6.25%/7.5%/8.75%/10%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 5.0,
+          "description": "攻击提升5%"
+        }
+      ]
+    },
+    {
+      "id": "21040012",
+      "name": "原初臂铠·磐岩",
+      "rarity": 2,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 14.85,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "启程",
+      "passive_desc": "攻击提升5%/6.25%/7.5%/8.75%/10%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 5.0,
+          "description": "攻击提升5%"
+        }
+      ]
+    },
+    {
+      "id": "21050012",
+      "name": "原初音感仪·听浪",
+      "rarity": 2,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 14.85,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "启程",
+      "passive_desc": "攻击提升5%/6.25%/7.5%/8.75%/10%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 5.0,
+          "description": "攻击提升5%"
+        }
+      ]
+    },
+    {
+      "id": "21010011",
+      "name": "教学长刃",
+      "rarity": 1,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 11.47,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "刻苦",
+      "passive_desc": "攻击提升4%/5%/6%/7%/8%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21020011",
+      "name": "教学迅刀",
+      "rarity": 1,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 11.47,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "刻苦",
+      "passive_desc": "攻击提升4%/5%/6%/7%/8%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21030011",
+      "name": "教学佩枪",
+      "rarity": 1,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 11.47,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "刻苦",
+      "passive_desc": "攻击提升4%/5%/6%/7%/8%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21040011",
+      "name": "教学臂铠",
+      "rarity": 1,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 11.47,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "刻苦",
+      "passive_desc": "攻击提升4%/5%/6%/7%/8%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21050011",
+      "name": "教学音感仪",
+      "rarity": 1,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 11.47,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "刻苦",
+      "passive_desc": "攻击提升4%/5%/6%/7%/8%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21010023",
+      "name": "源能长刃·测壹",
+      "rarity": 3,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "防御",
+      "sub_stat_value": "38.48%",
+      "passive_name": "急疗",
+      "passive_desc": "施放共鸣技能时，回复自身3%/3.75%/4.5%/5.25%/6%生命值，每12/12/12/12/12秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21020023",
+      "name": "源能迅刀·测贰",
+      "rarity": 3,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "复苏",
+      "passive_desc": "施放共鸣解放时，回复自身5%/6.25%/7.5%/8.75%/10%生命值，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030023",
+      "name": "源能佩枪·测叁",
+      "rarity": 3,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "迅生",
+      "passive_desc": "施放闪避反击时，回复自身1.6%/2%/2.4%/2.8%/3.2%生命值，每6/6/6/6/6秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040023",
+      "name": "源能臂铠·测肆",
+      "rarity": 3,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "40.50%",
+      "passive_name": "愈合",
+      "passive_desc": "造成普攻伤害时，回复自身0.5%/0.65%/0.8%/0.95%/1.1%生命值，每3/3/3/3/3秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050023",
+      "name": "源能音感仪·测五",
+      "rarity": 3,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "生命",
+      "sub_stat_value": "30.38%",
+      "passive_name": "扶助",
+      "passive_desc": "施放变奏技能时，回复自身5%/6.25%/7.5%/8.75%/10%生命值，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010034",
+      "name": "重破刃-41型",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "32.40%",
+      "passive_name": "兼收并蓄",
+      "passive_desc": "生命大于80%/80%/80%/80%/80%时，攻击提升12%/15%/18%/21%/24%。生命低于40%/50%/60%/70%/80%时，造成普攻或重击伤害时回复角色5%/6.25%/7.5%/8.75%/10%生命值，每8/8/8/8/8秒可触发1/1/1/1/1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020034",
+      "name": "瞬斩刀-18型",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "踔时之进",
+      "passive_desc": "生命低于40%/50%/60%/70%/80%时，重击伤害加成提升18%/22.5%/27%/31.5%/36%，造成重击伤害时回复当前角色5%/6.25%/7.5%/8.75%/10%生命值，每8/8/8/8/8秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030034",
+      "name": "穿击枪-26型",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "穷理洞彻",
+      "passive_desc": "角色没有受到伤害时，每5/5/5/5/5秒攻击提升6%/7.5%/9%/10.5%/12%，可叠加2/2/2/2/2层，持续8/8/8/8/8秒。受到伤害时，消耗1/1/1/1/1层状态，并回复角色5%/6.25%/7.5%/8.75%/10%生命。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 6.0,
+          "description": "攻击提升6%"
+        }
+      ]
+    },
+    {
+      "id": "21040034",
+      "name": "钢影拳-21丁型",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 387.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "38.88%",
+      "passive_name": "谋定入微",
+      "passive_desc": "闪避或冲刺时，攻击提升8%/10%/12%/14%/16%，闪避反击造成的伤害提升50%/62.5%/75%/87.5%/100%，持续8/8/8/8/8秒。施放闪避反击时，回复角色5%/6.25%/7.5%/8.75%/10%生命，每6/6/6/6/6秒可触发1/1/1/1/1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 50.0,
+          "description": "造成的伤害提升50%"
+        }
+      ]
+    },
+    {
+      "id": "21050034",
+      "name": "鸣动仪-25型",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "创制开先",
+      "passive_desc": "施放共鸣技能时，若角色生命低于60%/60%/60%/60%/60%，回复角色5%/6.25%/7.5%/8.75%/10%生命值，每8/8/8/8/8秒可触发1/1/1/1/1次；若角色生命高于60%/60%/60%/60%/60%，则攻击提升12%/15%/18%/21%/24%，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010044",
+      "name": "永夜长明",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "防御",
+      "sub_stat_value": "61.56%",
+      "passive_name": "枕戈待旦",
+      "passive_desc": "施放变奏技能时，自身攻击提升8%/10%/12%/14%/16%，防御提升15%/18.75%/22.5%/26.25%/30%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "def_pct",
+          "value_pct": 15.0,
+          "description": "防御提升15%"
+        }
+      ]
+    },
+    {
+      "id": "21020044",
+      "name": "不归孤军",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "一往无前",
+      "passive_desc": "施放变奏技能时，自身攻击提升15%/18.75%/22.5%/26.25%/30%。持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 15.0,
+          "description": "攻击提升15%"
+        }
+      ]
+    },
+    {
+      "id": "21030044",
+      "name": "无眠烈火",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "赤胆丹心",
+      "passive_desc": "施放变奏技能时，自身共鸣技能伤害加成提升20%/25%/30%/35%/40%。持续15/15/15/15/15秒。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040044",
+      "name": "袍泽之固",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "防御",
+      "sub_stat_value": "61.56%",
+      "passive_name": "无衣长歌",
+      "passive_desc": "施放变奏技能时，自身共鸣解放伤害加成提升20%/25%/30%/35%/40%，持续15/15/15/15/15秒。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050044",
+      "name": "今州守望",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "忠诚卫士",
+      "passive_desc": "施放变奏技能时，自身攻击提升8%/10%/12%/14%/16%，生命提升10%/12.5%/15%/17.5%/20%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 8.0,
+          "description": "攻击提升8%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "hp_pct",
+          "value_pct": 10.0,
+          "description": "生命提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21010043",
+      "name": "远行者长刃·辟路",
+      "rarity": 3,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "32.40%",
+      "passive_name": "远涉",
+      "passive_desc": "施放共鸣技能时，回复8/9/10/11/12点共鸣能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21020043",
+      "name": "远行者迅刀·旅迹",
+      "rarity": 3,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "32.40%",
+      "passive_name": "远涉",
+      "passive_desc": "施放共鸣技能时，回复8/9/10/11/12点共鸣能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030043",
+      "name": "远行者佩枪·洞察",
+      "rarity": 3,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "远涉",
+      "passive_desc": "施放共鸣技能时，回复8/9/10/11/12点共鸣能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040043",
+      "name": "远行者臂铠·破障",
+      "rarity": 3,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 325.0,
+      "sub_stat_label": "防御",
+      "sub_stat_value": "30.78%",
+      "passive_name": "远涉",
+      "passive_desc": "施放共鸣技能时，回复8/9/10/11/12点共鸣能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050043",
+      "name": "远行者矩阵·探幽",
+      "rarity": 3,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "32.40%",
+      "passive_name": "远涉",
+      "passive_desc": "施放共鸣技能时，回复8/9/10/11/12点共鸣能量，每20/20/20/20/20秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010053",
+      "name": "戍关长刃·定军",
+      "rarity": 3,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "合意",
+      "passive_desc": "普攻和重击伤害加成提升12%/15%/18%/21%/24%。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21020053",
+      "name": "戍关迅刀·镇海",
+      "rarity": 3,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "生命",
+      "sub_stat_value": "30.38%",
+      "passive_name": "共济",
+      "passive_desc": "共鸣技能伤害加成提升12%/15%/18%/21%/24%。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030053",
+      "name": "戍关佩枪·平云",
+      "rarity": 3,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "同心",
+      "passive_desc": "共鸣技能伤害加成提升12%/15%/18%/21%/24%。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040053",
+      "name": "戍关臂铠·拔山",
+      "rarity": 3,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 300.0,
+      "sub_stat_label": "防御",
+      "sub_stat_value": "38.48%",
+      "passive_name": "众力",
+      "passive_desc": "共鸣解放伤害加成提升12%/15%/18%/21%/24%。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050053",
+      "name": "戍关音感仪·留光",
+      "rarity": 3,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 24.3,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "相行",
+      "passive_desc": "普攻和重击伤害加成提升12%/15%/18%/21%/24%。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010064",
+      "name": "东落",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "潜能蕴蓄",
+      "passive_desc": "施放共鸣技能后12/12/12/12/12秒内，每2/2/2/2/2秒攻击提升3%/3.75%/4.5%/5.25%/6%，可叠加4/4/4/4/4层。每12/12/12/12/12秒可触发1/1/1/1/1次。当层数达到4/4/4/4/4层后，6/6/6/6/6秒内重置全部层数。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 3.0,
+          "description": "攻击提升3%"
+        }
+      ]
+    },
+    {
+      "id": "21020064",
+      "name": "西升",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "天时引动",
+      "passive_desc": "角色登场后获得6/6/6/6/6层【守誓】效果，每层使攻击提升2%/2.5%/3%/3.5%/4%，可叠加6/6/6/6/6层，每12/12/12/12/12秒可触发1/1/1/1/1次。每2/2/2/2/2秒该状态减少1/1/1/1/1层，击败目标时，额外获得6/6/6/6/6层【守誓】效果。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 2.0,
+          "description": "攻击提升2%"
+        }
+      ]
+    },
+    {
+      "id": "21030064",
+      "name": "飞逝",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "一息万变",
+      "passive_desc": "角色冲刺或闪避时，攻击提升4%/5%/6%/7%/8%，持续8/8/8/8/8秒，可叠加3/3/3/3/3层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21040064",
+      "name": "骇行",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "旋星相佑",
+      "passive_desc": "施放共鸣解放时，获得3/3/3/3/3层【铁甲】效果，每层使攻击和防御提升3%/3.5%/4%/4.5%/5%，可叠加3/3/3/3/3层，每次受到伤害时减少1/1/1/1/1层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "def_pct",
+          "value_pct": 3.0,
+          "description": "防御提升3%"
+        }
+      ]
+    },
+    {
+      "id": "21050064",
+      "name": "异度",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "生命",
+      "sub_stat_value": "30.38%",
+      "passive_name": "重光护持",
+      "passive_desc": "造成普攻或重击伤害时，治疗效果加成提升3%/3.75%/4.5%/5.25%/6%，持续8/8/8/8/8秒，可叠加3/3/3/3/3层，每0.6/0.6/0.6/0.6/0.6秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010015",
+      "name": "浩境粼光",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "扬波无止",
+      "passive_desc": "共鸣效率提升12.8%/16%/19.2%/22.4%/25.6%。施放共鸣技能时，共鸣解放伤害加成提升7%/8.75%/10.5%/12.25%/14%，可叠加3/3/3/3/3层，持续12/12/12/12/12秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "energy_regen",
+          "value_pct": 12.8,
+          "description": "共鸣效率提升12.8%"
+        }
+      ]
+    },
+    {
+      "id": "21020015",
+      "name": "千古洑流",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "流涡无垠",
+      "passive_desc": "共鸣效率提升12.8%/16%/19.2%/22.4%/25.6%。施放共鸣技能时，攻击提升6%/7.5%/9%/10.5%/12%，可叠加2/2/2/2/2层，持续10/10/10/10/10秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 6.0,
+          "description": "攻击提升6%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "energy_regen",
+          "value_pct": 12.8,
+          "description": "共鸣效率提升12.8%"
+        }
+      ]
+    },
+    {
+      "id": "21030015",
+      "name": "停驻之烟",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "削肉蚀骨",
+      "passive_desc": "共鸣效率提升12.8%/16%/19.2%/22.4%/25.6%。施放延奏技能后，入场角色攻击提升10%/12.5%/15%/17.5%/20%，可叠加1/1/1/1/1层，持续14/14/14/14/14秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "energy_regen",
+          "value_pct": 12.8,
+          "description": "共鸣效率提升12.8%"
+        }
+      ]
+    },
+    {
+      "id": "21040015",
+      "name": "擎渊怒涛",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 36.45,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "噬渊沦亡",
+      "passive_desc": "共鸣效率提升12.8%/16%/19.2%/22.4%/25.6%。造成共鸣技能伤害时，普攻伤害加成提升10%/12.5%/15%/17.5%/20%，持续8/8/8/8/8秒。造成普攻伤害时，共鸣技能伤害加成提升10%/12.5%/15%/17.5%/20%，持续8/8/8/8/8秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "energy_regen",
+          "value_pct": 12.8,
+          "description": "共鸣效率提升12.8%"
+        }
+      ]
+    },
+    {
+      "id": "21050015",
+      "name": "漪澜浮录",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 54.0,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "浮波万顷",
+      "passive_desc": "共鸣效率提升12.8%/16%/19.2%/22.4%/25.6%。造成普攻伤害时，普攻伤害加成提升3.2%/4%/4.8%/5.6%/6.4%，可叠加5/5/5/5/5层，持续8/8/8/8/8秒，每0.5/0.5/0.5/0.5/0.5秒可触发1/1/1/1/1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "energy_regen",
+          "value_pct": 12.8,
+          "description": "共鸣效率提升12.8%"
+        }
+      ]
+    },
+    {
+      "id": "21010016",
+      "name": "苍鳞千嶂",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "金戈铁马",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。每次施放变奏技能或共鸣解放时，自身重击伤害加成提升24%/30%/36%/42%/48%，可叠加2/2/2/2/2层，效果持续14/14/14/14/14秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050016",
+      "name": "掣傀之手",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "密电增幅",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。造成共鸣技能伤害时，自身攻击提升12%/15%/18%/21%/24%，可叠加2/2/2/2/2层，效果持续5/5/5/5/5秒。自身不在场时，该效果攻击额外提升12%/15%/18%/21%/24%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010026",
+      "name": "时和岁稔",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "承天之祐",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。施放变奏技能时，自身获得【岁蕴】，使共鸣技能伤害加成提升24%/30%/36%/42%/48%，持续12/12/12/12/12秒。施放共鸣技能时，自身获得【福泽】，使共鸣技能伤害加成提升24%/30%/36%/42%/48%，持续12/12/12/12/12秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020016",
+      "name": "赫奕流明",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "丹煌灼羽",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。造成伤害时获得1层【灼羽】，每0.5秒可获得1层。施放共鸣技能时额外获得5层。每层【灼羽】使共鸣技能伤害加成提升4%/5%/6%/7%/8%，可叠加14层。【灼羽】达到14层的12/12/12/12/12秒后，清空全部层数。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010063",
+      "name": "钧天正音",
+      "rarity": 3,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 30.38,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "轻拢慢捻",
+      "passive_desc": "施放变奏技能时，回复4/5/6/7/8点协奏能量；施放延奏技能时，回复4/5/6/7/8点共鸣能量。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21050026",
+      "name": "琼枝冰绡",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "72.00%",
+      "passive_name": "景外之景",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放共鸣技能时，获得效果：自身在场时普攻伤害加成提升12%/15%/18%/21%/24%。该效果可叠加3/3/3/3/3层，持续6/6/6/6/6秒。施放延奏技能时，若已累计3/3/3/3/3层效果，则移除全部层数，使自身不在场时普攻伤害加成提升52%/65%/78%/91%/104%，持续27/27/27/27/27秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21040016",
+      "name": "诸方玄枢",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "探源逐本",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。施放共鸣解放时，自身共鸣解放伤害加成提升48%/60%/72%/84%/96%，持续8/8/8/8/8秒；施放共鸣技能时，该效果延长5/5/5/5/5秒，最多可延长3/3/3/3/3次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050036",
+      "name": "星序协响",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "77.04%",
+      "passive_name": "群星迭律",
+      "passive_desc": "生命提升12%/15%/18%/21%/24%。施放共鸣解放时，回复自身8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。共鸣技能造成治疗时，使附近队伍中所有角色的攻击提升14%/17.5%/21%/24.5%/28%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "atk_pct",
+          "value_pct": 14.0,
+          "description": "攻击提升14%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "hp_pct",
+          "value_pct": 12.0,
+          "description": "生命提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010084",
+      "name": "凋亡频移",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "彼岸眼瞳",
+      "passive_desc": "施放共鸣技能时，获得6/7/8/9/10点共鸣能量，且攻击提升10%/12.5%/15%/17.5%/20%，持续16/16/16/16/16秒。该效果每20/20/20/20/20秒可触发1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21020084",
+      "name": "永续坍缩",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "彼岸眼瞳",
+      "passive_desc": "施放共鸣技能时，获得6/7/8/9/10点共鸣能量，且攻击提升10%/12.5%/15%/17.5%/20%，持续16/16/16/16/16秒。该效果每20/20/20/20/20秒可触发1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21030084",
+      "name": "悖论喷流",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "彼岸眼瞳",
+      "passive_desc": "施放共鸣技能时，获得6/7/8/9/10点共鸣能量，且攻击提升10%/12.5%/15%/17.5%/20%，持续16/16/16/16/16秒。该效果每20/20/20/20/20秒可触发1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21040084",
+      "name": "尘云旋臂",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "彼岸眼瞳",
+      "passive_desc": "施放共鸣技能时，获得6/7/8/9/10点共鸣能量，且攻击提升10%/12.5%/15%/17.5%/20%，持续16/16/16/16/16秒。该效果每20/20/20/20/20秒可触发1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21050084",
+      "name": "核熔星盘",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "彼岸眼瞳",
+      "passive_desc": "施放共鸣技能时，获得6/7/8/9/10点共鸣能量，且攻击提升10%/12.5%/15%/17.5%/20%，持续16/16/16/16/16秒。该效果每20/20/20/20/20秒可触发1次。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 10.0,
+          "description": "攻击提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21020017",
+      "name": "心之锚",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "喵呜！",
+      "passive_desc": "在场造成伤害时获得1/1/1/1/1层【凶猛】，每1/1/1/1/1秒可获得1/1/1/1/1层。【凶猛】：每1层使自身攻击提升2%/2.5%/3%/3.5%/4%，持续3/3/3/3/3秒，可叠加10/10/10/10/10层，角色离场时，清除所有层数。【凶猛】为10/10/10/10/10层时，自身暴击提升6%/7.5%/9%/10.5%/12%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "crit_rate",
+          "value_pct": 6.0,
+          "description": "暴击提升6%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 2.0,
+          "description": "攻击提升2%"
+        }
+      ]
+    },
+    {
+      "id": "21020026",
+      "name": "裁春",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "终始之外",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。造成普攻伤害时，自身普攻伤害加成提升10%/12.5%/15%/17.5%/20%，持续14/14/14/14/14秒，每秒可触发1次，可叠加3/3/3/3/3层；\n自身的协奏能量消耗时，自身普攻伤害加成提升40%/50%/60%/70%/80%，持续10/10/10/10/10秒，每秒可触发1次，若切换至其他角色则该效果提前结束。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050017",
+      "name": "渊海回声",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 337.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "51.84%",
+      "passive_name": "天星瞭望",
+      "passive_desc": "施放共鸣解放时，自身治疗效果加成提升16%/20%/24%/28%/32%，持续15/15/15/15/15秒。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21010094",
+      "name": "容赦的沉思录",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "修辞",
+      "passive_desc": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%/5%/6%/7%/8%，持续10/10/10/10/10秒，每秒可触发1次，可叠加4/4/4/4/4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21020094",
+      "name": "风流的寓言诗",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "修辞",
+      "passive_desc": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%/5%/6%/7%/8%，持续10/10/10/10/10秒，每秒可触发1次，可叠加4/4/4/4/4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21030094",
+      "name": "叙别的罗曼史",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "修辞",
+      "passive_desc": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%/5%/6%/7%/8%，持续10/10/10/10/10秒，每秒可触发1次，可叠加4/4/4/4/4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21040094",
+      "name": "酩酊的英雄志",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "修辞",
+      "passive_desc": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%/5%/6%/7%/8%，持续10/10/10/10/10秒，每秒可触发1次，可叠加4/4/4/4/4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21050094",
+      "name": "虚饰的华尔兹",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "修辞",
+      "passive_desc": "对带有【异常效应】的怪物造成伤害时，自身攻击提升4%/5%/6%/7%/8%，持续10/10/10/10/10秒，每秒可触发1次，可叠加4/4/4/4/4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 4.0,
+          "description": "攻击提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21040026",
+      "name": "悲喜剧",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "愚人欢歌",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放普攻或变奏技能时，自身重击伤害加成提升48%/60%/72%/84%/96%，持续3/3/3/3/3秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030016",
+      "name": "死与舞",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "72.00%",
+      "passive_name": "缄默悼词",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或共鸣解放时，自身共鸣技能伤害加成提升48%/60%/72%/84%/96%，持续5/5/5/5/5秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020036",
+      "name": "不灭航路",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "77.04%",
+      "passive_name": "欢笑海",
+      "passive_desc": "暴击提升8%/10%/12%/14%/16%。施放共鸣解放后，普攻伤害加成提高24%/30%/36%/42%/48%，持续10/10/10/10/10秒。造成普攻伤害时，普攻伤害加成提升24%/30%/36%/42%/48%，持续4/4/4/4/4秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "crit_rate",
+          "value_pct": 8.0,
+          "description": "暴击提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21050046",
+      "name": "和光回唱",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "衔枝者赞诗",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。对附加了【光噪效应】的目标造成伤害时，自身普攻、重击伤害加成提升14%/17.5%/21%/24.5%/28%，可以叠加3/3/3/3/3层，持续6/6/6/6/6秒。施放延奏技能时，使队伍中登场角色周围的目标受到【光噪效应】伤害加深30%/37.5%/45%/52.5%/60%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 30.0,
+          "description": "伤害加深30%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050027",
+      "name": "大海的馈赠",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 18.23,
+      "sub_stat_label": null,
+      "sub_stat_value": null,
+      "passive_name": "渔获",
+      "passive_desc": "对带有【光噪效应】的敌人造成伤害时获得效果：自身衍射伤害提升6%/7%/8%/9%/10%，每1秒可获得1层，持续6秒，可叠加4层。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 6.0,
+          "description": "伤害提升6%"
+        }
+      ]
+    },
+    {
+      "id": "21050056",
+      "name": "海的呢喃",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "72.00%",
+      "passive_name": "在海中",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或普攻后10/10/10/10/10秒内，施放声骸技能时，获得1/1/1/1/1层【柔软的梦】，同名声骸只可触发一次，最多可叠加2/2/2/2/2层，持续10/10/10/10/10秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10秒内最多生效1次，若切换至其他角色则该效果提前结束。\n第1/1/1/1/1层：普攻伤害加成提升40%/50%/60%/70%/80%；\n第2/2/2/2/2层：无视目标12%/15%/18%/21%/24%湮灭属性抗性。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020046",
+      "name": "血誓盟约",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "38.88%",
+      "passive_name": "和鸣谐振",
+      "passive_desc": "造成治疗时，自身共鸣技能伤害提升10%/14%/18%/22%/26%，持续6/6/6/6/6秒。漂泊者·气动施放共鸣技能·缥缈无相时，附近队伍中登场角色气动伤害加深10%/14%/18%/22%/26%，持续30/30/30/30/30秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "气动伤害加深",
+          "value_pct": 10.0,
+          "description": "气动伤害加深10%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "all_dmg_deepen",
+          "value_pct": 10.0,
+          "description": "伤害加深10%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "all_dmg_bonus",
+          "value_pct": 10.0,
+          "description": "伤害提升10%"
+        }
+      ]
+    },
+    {
+      "id": "21040036",
+      "name": "焰光裁定",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "破暗者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放普攻时，获得以下效果：自身造成伤害无视目标8%/10%/12%/14%/16%防御，同时自身直接造成的【光噪效应】伤害加深50%/62.5%/75%/87.5%/100%，持续6/6/6/6/6秒。重复获得时刷新持续时间。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 50.0,
+          "description": "伤害加深50%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030026",
+      "name": "林间的咏叹调",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "长夏咏颂",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。为目标添加【风蚀效应】后，自身气动伤害加成提升24%/30%/36%/42%/48%，持续10/10/10/10/10秒。攻击命中带有【风蚀效应】的敌人时，降低对方10%/11.5%/13%/14.5%/16%的气动抗性，持续20/20/20/20/20秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020056",
+      "name": "不屈命定之冠",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "生命",
+      "sub_stat_value": "72.23%",
+      "passive_name": "自由骑士之舞",
+      "passive_desc": "生命提升12%/15%/18%/21%/24%。施放变奏技能或普攻后15/15/15/15/15秒内，自身造成伤害无视目标8%/10%/12%/14%/16%防御，当目标的风蚀效应不少于1层时，对目标造成的伤害加深20%/25%/30%/35%/40%。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 20.0,
+          "description": "伤害加深20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "hp_pct",
+          "value_pct": 12.0,
+          "description": "生命提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010036",
+      "name": "焰痕",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "闪耀星火",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或共鸣解放时，共鸣解放伤害提升24%/30%/36%/42%/48%，持续6/6/6/6/6秒；造成重击伤害时，该效果延长4/4/4/4/4秒，最多可延长1/1/1/1/1次。成功延长效果时，使队伍中的角色热熔伤害加成提升24%/30%/36%/42%/48%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 24.0,
+          "description": "伤害提升24%"
+        }
+      ]
+    },
+    {
+      "id": "21050066",
+      "name": "幽冥的忘忧章",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "安魂曲",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。造成声骸技能伤害后12/12/12/12/12秒内，共鸣技能伤害加成提升32%/40%/48%/56%/64%，声骸技能伤害加深32%/40%/48%/56%/64%，且造成伤害时无视目标8%/10%/12%/14%/16%防御。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "声骸技能伤害加深",
+          "value_pct": 32.0,
+          "description": "声骸技能伤害加深32%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 32.0,
+          "description": "伤害加深32%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21040046",
+      "name": "万物持存的注释",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "昼月缀界",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。 施放变奏技能或共鸣解放时，共鸣解放伤害提升20%/25%/30%/35%/40%，持续15/15/15/15/15秒。 自身获得护盾时：共鸣解放伤害无视目标7.2%/8.4%/9.6%/10.8%/12.0%防御，每0.5/0.5/0.5/0.5/0.5秒可生效1次，可叠加5/5/5/5/5层，持续7/7/7/7/7秒；施放变奏技能时，无视目标防御的效果视为满层，持续3/3/3/3/3秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 20.0,
+          "description": "伤害提升20%"
+        }
+      ]
+    },
+    {
+      "id": "21010046",
+      "name": "驭冕铸雷之权",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 675.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "12.15%",
+      "passive_name": "炽烈权霆",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或共鸣技能时，重击伤害提升20%/25%/30%/35%/40%，持续15/15/15/15/15秒；自身获得护盾时，重击伤害无视目标7.2%/8.4%/9.6%/10.8%/12%防御，每0.5秒可生效1次，可叠加5/5/5/5/5层，持续7/7/7/7/7秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 20.0,
+          "description": "伤害提升20%"
+        }
+      ]
+    },
+    {
+      "id": "21010104",
+      "name": "金穹",
+      "rarity": 4,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "40.50%",
+      "passive_name": "狩潮之誓",
+      "passive_desc": "施放共鸣解放时，攻击提升7.2%/11.1%/15.1%/19%/23%，重击伤害加成提升10.8%/16.7%/22.6%/28.6%/34.5%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 7.2,
+          "description": "攻击提升7.2%"
+        }
+      ]
+    },
+    {
+      "id": "21020104",
+      "name": "翼锋",
+      "rarity": 4,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "20.25%",
+      "passive_name": "狩潮之誓",
+      "passive_desc": "施放共鸣解放时，攻击提升7.2%/11.1%/15.1%/19%/23%，共鸣解放伤害加成提升10.8%/16.7%/22.6%/28.6%/34.5%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 7.2,
+          "description": "攻击提升7.2%"
+        }
+      ]
+    },
+    {
+      "id": "21030104",
+      "name": "阳焰",
+      "rarity": 4,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "20.25%",
+      "passive_name": "狩潮之誓",
+      "passive_desc": "造成普攻或重击伤害时，攻击和重击伤害加成提升2.2%/3.4%/4.7%/5.9%/7.2%，可叠加4/4/4/4层，持续7/7/7/7/7秒，每1/1/1/1/1秒可触发1/1/1/1/1次。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21040104",
+      "name": "凌空",
+      "rarity": 4,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "40.50%",
+      "passive_name": "狩潮之誓",
+      "passive_desc": "施放共鸣解放时，攻击提升7.2%/11.1%/15.1%/19%/23%，共鸣解放伤害加成提升10.8%/16.7%/22.6%/28.6%/34.5%，持续15/15/15/15/15秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 7.2,
+          "description": "攻击提升7.2%"
+        }
+      ]
+    },
+    {
+      "id": "21050104",
+      "name": "曜光",
+      "rarity": 4,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "40.50%",
+      "passive_name": "狩潮之誓",
+      "passive_desc": "施放共鸣技能时，攻击和普攻伤害加成提升9%/13.9%/18.9%/23.8%/28.8%，持续10/10/10/10/10秒。",
+      "provided_buffs": []
+    },
+    {
+      "id": "21030036",
+      "name": "光影双生",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "复归于火",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。造成声骸技能伤害时，重击伤害加深24%/30%/36%/42%/48%，持续6/6/6/6/6秒；造成重击伤害时，声骸技能伤害加深24%/30%/36%/42%/48%，持续6/6/6/6/6秒；单次攻击最多享受24%/30%/36%/42%/48%伤害加深。同时拥有两种效果时，造成伤害时无视目标8%/10%/12%/14%/16%防御。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "重击伤害加深",
+          "value_pct": 24.0,
+          "description": "重击伤害加深24%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "声骸技能伤害加深",
+          "value_pct": 24.0,
+          "description": "声骸技能伤害加深24%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 24.0,
+          "description": "伤害加深24%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020066",
+      "name": "裁竹",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "人定",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或普攻后10/10/10/10/10秒内，施放声骸技能时，获得1层【解竹】，重击伤害加成提升30/37.5/45/52.5/60%，同名声骸只可触发一次，最多可叠加2层，持续12/12/12/12/12秒，叠加至2层后施放声骸技能不刷新持续时间。该效果10/10/10/10/10秒内最多生效1次，若切换至其他角色则该效果提前结束。\n施放变奏技能时，队伍中的角色声骸技能伤害加成提升20%/25%/30%/35%/40%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010056",
+      "name": "昙切",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "命弦",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或附加【异常效应】时，自身共鸣解放伤害加成提升8%/10%/12%/14%/16%，可叠加3/3/3/3/3层，持续15/15/15/15/15秒。\n该效果叠加至满层时，队伍中的角色附加【异常效应】时，该角色全属性伤害加成提升24%/30%/36%/42%/48%，持续15/15/15/15/15秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 24.0,
+          "description": "全属性伤害加成提升24%"
+        }
+      ]
+    },
+    {
+      "id": "21030046",
+      "name": "溢彩荧辉",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "考勤豁免协议",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或普攻伤害命中时，使自身普攻伤害加成提升36%/45%/54%/63%/72%，持续4/4/4/4/4秒。每次自身施放普攻技能期间为目标附加【震谐·偏移】或【集谐·偏移】时，使队伍中的角色造成的伤害提升8%/10%/12%/14%/16%，最多叠加3/3/3/3/3层，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 8.0,
+          "description": "造成的伤害提升8%"
+        }
+      ]
+    },
+    {
+      "id": "21010066",
+      "name": "宙算仪轨",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "77.04%",
+      "passive_name": "定解",
+      "passive_desc": "防御提升16%/20%/24%/28%/32%。施放共鸣技能时，回复自身8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1/1/1/1/1次。造成治疗时，使附近队伍中所有角色的暴击伤害提升20%/25%/30%/35%/40%，持续4/4/4/4/4秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "crit_dmg",
+          "value_pct": 20.0,
+          "description": "暴击伤害提升20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "def_pct",
+          "value_pct": 16.0,
+          "description": "防御提升16%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "all_dmg_bonus",
+          "value_pct": 20.0,
+          "description": "伤害提升20%"
+        }
+      ]
+    },
+    {
+      "id": "21010045",
+      "name": "源能机锋",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "拓界者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。对处于【集谐·干涉】状态的敌人造成伤害后，共鸣解放伤害加成提升24%/27%/30%/33%/36%，持续3/3/3/3/3秒，重复触发时刷新持续时间。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020045",
+      "name": "镭射切变",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "38.88%",
+      "passive_name": "先觉者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。对处于【集谐·干涉】状态的敌人造成伤害后，共鸣技能伤害加成提升24%/27%/30%/33%/36%，持续3/3/3/3/3秒，重复触发时刷新持续时间。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030045",
+      "name": "相位涟漪",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "洞见者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。队伍中的角色施放【谐度破坏技】后，自身全属性伤害加成提升20%/22.5%/25%/27.5%/30%，持续14/14/14/14/14秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 20.0,
+          "description": "全属性伤害加成提升20%"
+        }
+      ]
+    },
+    {
+      "id": "21040045",
+      "name": "脉冲协臂",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "攻关者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。对处于【集谐·干涉】状态的敌人造成伤害后，普攻伤害加成提升6%/6.7%/7.5%/8.2%/9%，持续3/3/3/3/3秒，可叠加4/4/4/4/4层，每0.5/0.5/0.5/0.5/0.5秒触发1/1/1/1/1次，重复触发时刷新持续时间。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050045",
+      "name": "玻色星仪",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 525.0,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "38.88%",
+      "passive_name": "观测者",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。队伍中的角色施放【谐度破坏技】后，自身攻击提升12%/13.5%/15%/16.5%/18%，普攻伤害加成提升12%/13.5%/15%/16.5%/18%，持续14/14/14/14/14秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020076",
+      "name": "永远的启明星",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "逐星",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。附加震谐·偏移或聚爆效应时，共鸣解放伤害无视目标32%/40%/48%/56%/64%防御，共鸣解放伤害无视目标10%/15%/20%/25%/30%热熔抗性，持续8/8/8/8/8秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21040056",
+      "name": "白昼之脊",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "缝合晨昏",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。造成普攻伤害后，衍射伤害加成提升20%/25%/30%/35%/40%，持续4/4/4/4/4秒。每次为敌方怪物附加【集谐·偏移】后，普攻伤害加深20%/25%/30%/35%/40%，且普攻伤害能无视目标10%/12.5%/15%/17.5%/20%防御，持续6/6/6/6/6秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "普攻伤害加深",
+          "value_pct": 20.0,
+          "description": "普攻伤害加深20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 20.0,
+          "description": "伤害加深20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21040066",
+      "name": "昭日译注",
+      "rarity": 5,
+      "weapon_type": "臂铠",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "近日点",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能或声骸技能时，声骸技能伤害加深32%/40%/48%/56%/64%，持续15/15/15/15/15秒。造成声骸技能伤害时，气动伤害无视目标10%/12.5%/15%/17.5%/20%防御，持续6/6/6/6/6秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "声骸技能伤害加深",
+          "value_pct": 32.0,
+          "description": "声骸技能伤害加深32%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 32.0,
+          "description": "伤害加深32%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050076",
+      "name": "赝作的矮星",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "寂静",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。附加聚爆效应或集谐·偏移后，共鸣解放伤害加成提升36%/45%/54%/63%/72%，持续5/5/5/5/5秒。该效果生效期间，队伍中的角色附加聚爆效应或集谐·偏移后，该角色攻击提升24%/30%/36%/42%/48%，持续15/15/15/15/15秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 24.0,
+          "description": "攻击提升24%"
+        }
+      ]
+    },
+    {
+      "id": "21020086",
+      "name": "灼霜",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "再无我",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。自身附加霜渐效应后，冷凝伤害加深28%/35%/42%/49%/56%，且共鸣解放伤害无视目标10%/12.5%/15%/17.5%/20%的防御，且自身为队伍中登场角色时，一定范围内的目标受到霜渐效应伤害加深20%/25%/30%/35%/40%，持续6/6/6/6/6秒，每0.1/0.1/0.1/0.1/0.1秒可触发1/1/1/1/1次。同名效果之间取最高值。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "冷凝伤害加深",
+          "value_pct": 28.0,
+          "description": "冷凝伤害加深28%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 28.0,
+          "description": "伤害加深28%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 20.0,
+          "description": "伤害加深20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030056",
+      "name": "蜃影",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "48.60%",
+      "passive_name": "沉梦",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放共鸣技能时，自身衍射伤害加成提升20%/25%/30%/35%/40%，最多叠加2/2/2/2/2层，持续14/14/14/14/14秒。每次为敌方怪物附加【骇破·偏移】后，重击伤害加深30%/37.5%/45%/52.5%/60%，且重击伤害能无视目标10/12.5/15/17.5/20%防御，持续14/14/14/14/14秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "重击伤害加深",
+          "value_pct": 30.0,
+          "description": "重击伤害加深30%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 30.0,
+          "description": "伤害加深30%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030066",
+      "name": "碎骨",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击伤害",
+      "sub_stat_value": "72.00%",
+      "passive_name": "独醒",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。施放变奏技能时，自身普攻伤害加成提升24%/30%/36%/42%/48%，持续14/14/14/14/14秒。附加【骇破·偏移】时，自身普攻伤害加成提升12%/15%/18%/21%/24%，持续14/14/14/14/14秒，队伍中的角色攻击提升24%/30%/36%/42%/48%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 24.0,
+          "description": "攻击提升24%"
+        }
+      ]
+    },
+    {
+      "id": "21050086",
+      "name": "存帧",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "光殉",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。附加霜渐效应后，自身冷凝伤害加成提升30%/37.5%/45%/52.5%/60%，持续12/12/12/12/12秒；队伍中的角色攻击提升24%/30%/36%/42%/48%，持续30/30/30/30/30秒，同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 24.0,
+          "description": "攻击提升24%"
+        }
+      ]
+    },
+    {
+      "id": "21020096",
+      "name": "天之苍苍",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "千仞无枝",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。附加虚湮效应后，重击伤害加深36%/45%/54%/63%/72%，重击伤害无视目标12%/15%/18%/21%/24%防御，持续8/8/8/8/8秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "重击伤害加深",
+          "value_pct": 36.0,
+          "description": "重击伤害加深36%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 36.0,
+          "description": "伤害加深36%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21050096",
+      "name": "栖霞饮露",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "77.04%",
+      "passive_name": "簪春",
+      "passive_desc": "生命提升12%/15%/18%/21%/24%。施放共鸣解放时，回复自身8/10/12/14/16点协奏能量，每20秒可触发1次。每次附加霜渐效应时，获得【染雪色】，持续6秒；每次造成治疗时，获得【生漪】，持续6秒。若自身为队伍中登场角色时附加过霜渐效应且造成过治疗，则下次施放延奏技能时获得6秒的【染雪色】与【生漪】。自身同时持有【染雪色】和【生漪】时，附近队伍中所有角色攻击提升20%/25%/30%/35%/40%。同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "atk_pct",
+          "value_pct": 20.0,
+          "description": "攻击提升20%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "team",
+          "stat": "hp_pct",
+          "value_pct": 12.0,
+          "description": "生命提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21010076",
+      "name": "千般渡",
+      "rarity": 5,
+      "weapon_type": "长刃",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "生命",
+      "sub_stat_value": "72.23%",
+      "passive_name": "召鬼呼星",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。自身为登场角色施放变奏技能或获得护盾时，获得1层【承天】和1层【载物】，每0.5秒可通过获得护盾触发1次，可叠加6/6/6/6/6层，持续7/7/7/7/7秒。\n若切换至其他角色【承天】和【载物】提前结束。\n承天：暴击伤害提升4%/5%/6%/7%/8%，最多提升24%/30%/36%/42%/48%。【承天】达到6/6/6/6/6层时，重击伤害的暴击提升12%/15%/18%/21%/24%。\n载物：施放重击时，消耗最多2/2/2/2/2层【载物】，每消耗1/1/1/1/1层【载物】，重击伤害无视目标15%/17.5%/20%/22.5%/25%防御，最多无视目标30%/35%/40%/45%/50%防御，持续2/2/2/2/2秒。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "crit_dmg",
+          "value_pct": 4.0,
+          "description": "暴击伤害提升4%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "crit_rate",
+          "value_pct": 12.0,
+          "description": "暴击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 4.0,
+          "description": "伤害提升4%"
+        }
+      ]
+    },
+    {
+      "id": "21020106",
+      "name": "云琅",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 500.0,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "36.00%",
+      "passive_name": "却邪",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。附加集谐偏移后，获得气动伤害加成提升11.2%/14%/16.8%/19.6%/22.4%，持续2/2/2/2/2秒，最多叠加5/5/5/5/5层，该效果每0.5/0.5/0.5/0.5/0.5秒可触发1次。达到上限后，获得下列效果：\n·该气动伤害加成提升效果持续时间延长至30/30/30/30/30秒。\n·效果持续期间，气动伤害无视目标10%/12.5%/15%/17.5%/20%的防御。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21020107",
+      "name": "沉冥",
+      "rarity": 5,
+      "weapon_type": "迅刀",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "囚雷困雨",
+      "passive_desc": "攻击提升12%/15%/18%/21%/24%。未拥有并获得同奏时，导电伤害提升30%/37.5%/45%/52.5%/60%，持续30/30/30/30/30秒。\n未拥有并获得同奏时，队伍中角色获得【羁念】效果并移除【怅念】，导电伤害加成提升24%/30%/36%/42%/48%，持续30/30/30/30/30秒。同名效果之间不可叠加。\n自身的协奏能量消耗，且消耗值低于100/100/100/100/100点时，获得【怅念】效果并移除队伍中角色的【羁念】，自身导电伤害额外提升40%/50%/60%/70%/80%，持续14/14/14/14/14秒， 切换至其他角色时，该效果提前结束。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 12.0,
+          "description": "攻击提升12%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 30.0,
+          "description": "伤害提升30%"
+        }
+      ]
+    },
+    {
+      "id": "21050116",
+      "name": "玉阙玄华",
+      "rarity": 5,
+      "weapon_type": "音感仪",
+      "base_atk_lv90": 587.5,
+      "sub_stat_label": "暴击",
+      "sub_stat_value": "24.30%",
+      "passive_name": "百巧琢锋",
+      "passive_desc": "全属性伤害加成提升12%/15%/18%/21%/24%。附加电磁效应后或响应同奏时，共鸣技能伤害加深36%/45%/54%/63%/72%，共鸣技能伤害无视目标10%/13.5%/17%/20.5%/24%导电伤害抗性，且自身为队伍中登场角色时，一定范围内的目标受到电磁效应伤害加深30%/37.5%/45%/52.5%/60%，持续30/30/30/30/30秒，每0.1/0.1/0.1/0.1/0.1秒可触发1/1/1/1/1次。同名效果之间取最高值。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "共鸣技能伤害加深",
+          "value_pct": 36.0,
+          "description": "共鸣技能伤害加深36%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 36.0,
+          "description": "伤害加深36%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_deepen",
+          "value_pct": 30.0,
+          "description": "伤害加深30%"
+        },
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "all_dmg_bonus",
+          "value_pct": 12.0,
+          "description": "全属性伤害加成提升12%"
+        }
+      ]
+    },
+    {
+      "id": "21030076",
+      "name": "安魂",
+      "rarity": 5,
+      "weapon_type": "佩枪",
+      "base_atk_lv90": 412.5,
+      "sub_stat_label": "共鸣效率",
+      "sub_stat_value": "77.04%",
+      "passive_name": "幻梦安魂语",
+      "passive_desc": "生命值提升12%/15%/18%/21%/24%。施放共鸣解放时，回复8/10/12/14/16点协奏能量，每20/20/20/20/20秒可触发1次。重击造成治疗时，队伍中的角色获得【落梦归魂】状态，持续30/30/30/30/30秒。【落梦归魂】持续期间，若该角色获得同奏或响应同奏，该角色攻击提升16%/20%/24%/28%/32%，持续30/30/30/30/30秒，【落梦归魂】持续时间结束时移除该效果。重击造成治疗时，队伍中的登场角色获得24%/30%/36%/42%/48%声骸技能伤害加成，持续30/30/30/30/30秒。同名效果之间不可叠加。",
+      "provided_buffs": [
+        {
+          "source": "weapon_passive",
+          "target": "self",
+          "stat": "atk_pct",
+          "value_pct": 16.0,
+          "description": "攻击提升16%"
+        }
+      ]
+    }
+  ]
+}

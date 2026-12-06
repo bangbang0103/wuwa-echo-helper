@@ -1,0 +1,78 @@
+{
+  "id": "jinhsi",
+  "name": "今汐",
+  "recommended_sonata_sets": [
+    "浮星祛暗"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "spectro_dmg",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.7,
+    "liberation_dmg": 0.0,
+    "energy_regen": 0.35,
+    "atk_flat": 0.25,
+    "basic_dmg": 0.0,
+    "heavy_dmg": 0.0,
+    "skill_dmg": 0.5,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "skill_dmg": 0.55
+    },
+    "2": {},
+    "3": {
+      "atk_pct": 0.65
+    },
+    "4": {},
+    "5": {
+      "liberation_dmg": 0.1
+    },
+    "6": {
+      "skill_dmg": 0.65,
+      "crit_rate": 1.05
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "all_dmg_bonus",
+      "value_pct": 20.0,
+      "description": "施放共鸣技能惊龙破空时每消耗一层【惊蛰】使该技能伤害提升20%，最多4层（合计80%），仅作用于惊龙破空"
+    },
+    {
+      "source": "sequence_3",
+      "min_sequence": 3,
+      "target": "self",
+      "stat": "atk_pct",
+      "value_pct": 25.0,
+      "description": "施放变奏技能蟠龙清辉后获得【谪仙】，每层使攻击提升25%，可叠加2层（满层50%），持续20秒"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "all_dmg_bonus",
+      "value_pct": 20.0,
+      "description": "施放共鸣解放移岁诛邪或共鸣技能惊龙破空时，附近队伍中所有角色全属性伤害加成提升20%，持续20秒"
+    }
+  ]
+}

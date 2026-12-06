@@ -1,0 +1,87 @@
+{
+  "id": "camellya",
+  "name": "椿",
+  "recommended_sonata_sets": [
+    "沉日劫明"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "havoc_dmg",
+      "atk_pct"
+    ],
+    "1": [
+      "atk_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.7,
+    "liberation_dmg": 0.0,
+    "energy_regen": 0.35,
+    "atk_flat": 0.25,
+    "basic_dmg": 0.5,
+    "heavy_dmg": 0.1,
+    "skill_dmg": 0.0,
+    "hp_pct": 0.0,
+    "def_pct": 0.0,
+    "hp_flat": 0.0,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "crit_dmg": 0.9,
+      "crit_rate": 1.05
+    },
+    "2": {
+      "basic_dmg": 0.55
+    },
+    "3": {
+      "atk_pct": 0.6
+    },
+    "4": {},
+    "5": {},
+    "6": {
+      "basic_dmg": 0.6,
+      "crit_dmg": 0.95
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "crit_dmg",
+      "value_pct": 28.0,
+      "description": "施放变奏技能八千春秋时，椿的暴击伤害提升28%，持续18秒，每25秒可触发1次"
+    },
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "all_dmg_bonus",
+      "value_pct": 28.0,
+      "description": "施放变奏技能八千春秋期间造成的伤害提升28%（同一次八千春秋增益窗口内的输出提升）"
+    },
+    {
+      "source": "sequence_3",
+      "min_sequence": 3,
+      "target": "self",
+      "stat": "atk_pct",
+      "value_pct": 58.0,
+      "description": "含苞状态期间，椿的攻击提升58%"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "basic_dmg",
+      "value_pct": 25.0,
+      "description": "施放变奏技能八千春秋后，队伍中的角色普攻伤害加成提升25%，持续30秒"
+    }
+  ]
+}

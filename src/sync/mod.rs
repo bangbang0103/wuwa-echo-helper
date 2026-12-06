@@ -1,0 +1,360 @@
+//! Browse-to-Sync passive state machine (PRD §4) & ordered screenshot replay debugger.
+
+use std::collections::HashMap;
+use std::path::{Path, PathBuf};
+
+use anyhow::Result;
+use serde::{Deserialize, Serialize};
+
+use crate::db::GameDatabase;
+use crate::ocr::EchoOcrEngine;
+use crate::storage::{compute_echo_fingerprint, LocalArchive};
+use crate::types::{DetectionResponse, ScreenType};
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct SyncActionResult {
+    pub screen_type: ScreenType,
+    pub active_character_id: Option<String>,
+    pub action: String,
+    pub detail: String,
+    pub mutated_db: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ReplayFrameReport {
+    pub frame_index: usize,
+    pub image_file: String,
+    pub pipeline_used: String,
+    pub elapsed_ms: u64,
+    pub sync_result: SyncActionResult,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ReplaySummary {
+    pub total_frames: usize,
+    pub mutated_frames: usize,
+    pub frames: Vec<ReplayFrameReport>,
+    pub final_roster_count: usize,
+}
+
+/// Stateful passive Browse-to-Sync controller.
+/// Tracks the currently viewed character across CharacterProfile -> ResonanceChain -> Weapon -> EchoDetail
+/// and automatically persists updates into `LocalArchive` while deduplicating identical consecutive frames.
+pub struct SyncStateMachine {
+    active_character_id: Option<String>,
+    last_frame_key: Option<String>,
+    /// Tracks next auto-assigned slot (1..=5) per character when slot index is not explicitly detected.
+    next_slot_by_char: HashMap<String, u8>,
+    /// Maps `(character_id, fingerprint) -> slot_index` so revisiting the same echo updates the same slot.
+    seen_echo_slot: HashMap<(String, String), u8>,
+}
+
+impl Default for SyncStateMachine {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
+impl SyncStateMachine {
+    pub fn new() -> Self {
+        Self {
+            active_character_id: None,
+            last_frame_key: None,
+            next_slot_by_char: HashMap::new(),
+            seen_echo_slot: HashMap::new(),
+        }
+    }
+
+    pub fn active_character(&self) -> Option<&str> {
+        self.active_character_id.as_deref()
+    }
+
+    pub fn set_active_character(&mut self, character_id: impl Into<String>) {
+        self.active_character_id = Some(character_id.into());
+    }
+
+    fn resolve_char_id(&self, db: &GameDatabase, det: &DetectionResponse) -> Option<String> {
+        det.character_id
+            .clone()
+            .or_else(|| {
+                det.character_name
+                    .as_deref()
+                    .and_then(|n| db.find_character(n).map(|c| c.id.clone()))
+            })
+            .or_else(|| self.active_character_id.clone())
+    }
+
+    fn allocate_slot(&mut self, char_id: &str, cost: Option<u8>, fp: &str) -> u8 {
+        let key = (char_id.to_string(), fp.to_string());
+        if let Some(&slot) = self.seen_echo_slot.get(&key) {
+            return slot;
+        }
+        // Heuristic: 4C echoes typically occupy slot 1; otherwise round-robin 1..=5
+        let slot = if cost == Some(4) && !self.seen_echo_slot.values().any(|&s| s == 1) {
+            1
+        } else {
+            let entry = self.next_slot_by_char.entry(char_id.to_string()).or_insert(1);
+            let s = *entry;
+            *entry = if *entry >= 5 { 1 } else { *entry + 1 };
+            s
+        };
+        self.seen_echo_slot.insert(key, slot);
+        slot
+    }
+
+    pub fn process_detection(
+        &mut self,
+        db: &GameDatabase,
+        archive: &LocalArchive,
+        det: &DetectionResponse,
+    ) -> Result<SyncActionResult> {
+        match det.screen_type {
+            ScreenType::CharacterProfile => {
+                if let Some(cid) = self.resolve_char_id(db, det) {
+                    self.active_character_id = Some(cid.clone());
+                    Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: Some(cid.clone()),
+                        action: "SET_ACTIVE_CHARACTER".into(),
+                        detail: format!("切换当前浏览角色上下文 -> {}", cid),
+                        mutated_db: false,
+                    })
+                } else {
+                    Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: self.active_character_id.clone(),
+                        action: "IGNORE_UNKNOWN_PROFILE".into(),
+                        detail: "角色属性页未识别出角色名".into(),
+                        mutated_db: false,
+                    })
+                }
+            }
+            ScreenType::ResonanceChainPage => {
+                let Some(rc) = &det.resonance_chain else {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: self.active_character_id.clone(),
+                        action: "SKIP_NO_CHAIN_DATA".into(),
+                        detail: "未检测到共鸣链节点数据".into(),
+                        mutated_db: false,
+                    });
+                };
+                let Some(cid) = self.resolve_char_id(db, det) else {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: None,
+                        action: "SKIP_NO_ACTIVE_CHARACTER".into(),
+                        detail: format!(
+                            "检测到 S{} 共鸣链，但当前无绑定角色上下文（请先浏览角色属性页）",
+                            rc.activated_nodes
+                        ),
+                        mutated_db: false,
+                    });
+                };
+                let frame_key = format!("chain:{}:S{}", cid, rc.activated_nodes);
+                if self.last_frame_key.as_deref() == Some(&frame_key) {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: Some(cid),
+                        action: "DEDUP_SKIP".into(),
+                        detail: "与上一帧共鸣链一致，跳过重复写入".into(),
+                        mutated_db: false,
+                    });
+                }
+                archive.upsert_character_sequence(&cid, rc.activated_nodes)?;
+                self.last_frame_key = Some(frame_key);
+                Ok(SyncActionResult {
+                    screen_type: det.screen_type,
+                    active_character_id: Some(cid.clone()),
+                    action: "UPSERT_SEQUENCE".into(),
+                    detail: format!("同步 {} 共鸣链 -> S{}", cid, rc.activated_nodes),
+                    mutated_db: true,
+                })
+            }
+            ScreenType::WeaponPage => {
+                let Some(wp) = &det.weapon_info else {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: self.active_character_id.clone(),
+                        action: "SKIP_NO_WEAPON_DATA".into(),
+                        detail: "未识别出武器信息".into(),
+                        mutated_db: false,
+                    });
+                };
+                let Some(cid) = self.resolve_char_id(db, det) else {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: None,
+                        action: "SKIP_NO_ACTIVE_CHARACTER".into(),
+                        detail: format!("识别到武器「{}」，但当前无绑定角色上下文", wp.weapon_name),
+                        mutated_db: false,
+                    });
+                };
+                let rank = wp.refinement_rank.unwrap_or(1);
+                let frame_key = format!("weapon:{}:{}:R{}", cid, wp.weapon_name, rank);
+                if self.last_frame_key.as_deref() == Some(&frame_key) {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: Some(cid),
+                        action: "DEDUP_SKIP".into(),
+                        detail: "与上一帧武器一致，跳过重复写入".into(),
+                        mutated_db: false,
+                    });
+                }
+                archive.upsert_character_weapon(
+                    &cid,
+                    wp.weapon_id.as_deref(),
+                    &wp.weapon_name,
+                    wp.level_text.as_deref(),
+                    rank,
+                )?;
+                self.last_frame_key = Some(frame_key);
+                Ok(SyncActionResult {
+                    screen_type: det.screen_type,
+                    active_character_id: Some(cid.clone()),
+                    action: "UPSERT_WEAPON".into(),
+                    detail: format!("同步 {} 武器 -> {} ({}阶)", cid, wp.weapon_name, rank),
+                    mutated_db: true,
+                })
+            }
+            ScreenType::EchoDetail => {
+                let Some(cid) = self.resolve_char_id(db, det) else {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: None,
+                        action: "EPHEMERAL_SCORE_ONLY".into(),
+                        detail: "未识别装配角色，仅实时评分不入库".into(),
+                        mutated_db: false,
+                    });
+                };
+                self.active_character_id = Some(cid.clone());
+                let fp = compute_echo_fingerprint(det);
+                let frame_key = format!("echo:{}:{}", cid, fp);
+                if self.last_frame_key.as_deref() == Some(&frame_key) {
+                    return Ok(SyncActionResult {
+                        screen_type: det.screen_type,
+                        active_character_id: Some(cid),
+                        action: "DEDUP_SKIP".into(),
+                        detail: "同一声骸帧去重跳过".into(),
+                        mutated_db: false,
+                    });
+                }
+                let slot = self.allocate_slot(&cid, det.cost, &fp);
+                archive.sync_equipped_echo(&cid, slot, det)?;
+                self.last_frame_key = Some(frame_key);
+                Ok(SyncActionResult {
+                    screen_type: det.screen_type,
+                    active_character_id: Some(cid.clone()),
+                    action: "SYNC_EQUIPPED_ECHO".into(),
+                    detail: format!(
+                        "同步 {} #{} 号位声骸 -> {} ({}C, {}条副词条)",
+                        cid,
+                        slot,
+                        det.echo_name.as_deref().unwrap_or("未知"),
+                        det.cost.unwrap_or(0),
+                        det.substats.len()
+                    ),
+                    mutated_db: true,
+                })
+            }
+            ScreenType::BackpackEcho => Ok(SyncActionResult {
+                screen_type: det.screen_type,
+                active_character_id: self.active_character_id.clone(),
+                action: "BACKPACK_EPHEMERAL_SCORE".into(),
+                detail: format!(
+                    "背包浏览（阅后即焚，不污染已装备槽位）：{} ({}C)",
+                    det.echo_name.as_deref().unwrap_or("未知"),
+                    det.cost.unwrap_or(0)
+                ),
+                mutated_db: false,
+            }),
+            ScreenType::EchoEnhance => Ok(SyncActionResult {
+                screen_type: det.screen_type,
+                active_character_id: self.active_character_id.clone(),
+                action: "ENHANCE_LIVE_COMPANION".into(),
+                detail: format!(
+                    "强化陪跑实时评估：{} (+{}, {}条副词条)",
+                    det.echo_name.as_deref().unwrap_or("未知"),
+                    det.level.unwrap_or(0),
+                    det.substats.len()
+                ),
+                mutated_db: false,
+            }),
+            ScreenType::EchoOverview | ScreenType::Unknown => Ok(SyncActionResult {
+                screen_type: det.screen_type,
+                active_character_id: self.active_character_id.clone(),
+                action: "IGNORE_NON_SYNC_PAGE".into(),
+                detail: format!("非入库页面 ({:?})，静默忽略", det.screen_type),
+                mutated_db: false,
+            }),
+        }
+    }
+}
+
+/// Ordered screenshot replay debugger (M5 Debug Tool).
+/// Feeds a sorted list of screenshot paths through OCR -> `SyncStateMachine` -> `LocalArchive`
+/// and returns a full frame-by-frame audit report.
+pub fn replay_screenshot_sequence(
+    engine: &mut EchoOcrEngine,
+    db: &GameDatabase,
+    archive: &LocalArchive,
+    image_paths: &[PathBuf],
+    initial_character: Option<&str>,
+) -> Result<ReplaySummary> {
+    let mut sm = SyncStateMachine::new();
+    if let Some(ch_q) = initial_character {
+        if let Some(ch) = db.find_character(ch_q) {
+            sm.set_active_character(ch.id.clone());
+        }
+    }
+
+    let mut frames = Vec::with_capacity(image_paths.len());
+    let mut mutated_frames = 0usize;
+
+    for (idx, path) in image_paths.iter().enumerate() {
+        let det = engine.detect_image_file(path)?;
+        let sync_res = sm.process_detection(db, archive, &det)?;
+        if sync_res.mutated_db {
+            mutated_frames += 1;
+        }
+        let fname = path
+            .file_name()
+            .and_then(|s| s.to_str())
+            .unwrap_or("unknown.png")
+            .to_string();
+        frames.push(ReplayFrameReport {
+            frame_index: idx + 1,
+            image_file: fname,
+            pipeline_used: det.pipeline_used,
+            elapsed_ms: det.timing.total_ms,
+            sync_result: sync_res,
+        });
+    }
+
+    let final_roster_count = archive.list_character_roster()?.len();
+    Ok(ReplaySummary {
+        total_frames: frames.len(),
+        mutated_frames,
+        frames,
+        final_roster_count,
+    })
+}
+
+/// Helper to collect sorted PNG/JPG/WebP paths from a directory for replay debugging.
+pub fn collect_sorted_images(dir: &Path) -> Result<Vec<PathBuf>> {
+    let mut paths: Vec<PathBuf> = std::fs::read_dir(dir)?
+        .flatten()
+        .map(|e| e.path())
+        .filter(|p| {
+            matches!(
+                p.extension().and_then(|s| s.to_str()).map(|s| s.to_ascii_lowercase()).as_deref(),
+                Some("png" | "jpg" | "jpeg" | "webp")
+            )
+        })
+        .collect();
+    paths.sort();
+    Ok(paths)
+}

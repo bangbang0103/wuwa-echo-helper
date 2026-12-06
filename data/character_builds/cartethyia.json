@@ -1,0 +1,92 @@
+{
+  "id": "cartethyia",
+  "name": "卡提希娅",
+  "recommended_sonata_sets": [
+    "流云逝尽之空",
+    "愿戴荣光之旅"
+  ],
+  "recommended_main_stats": {
+    "4": [
+      "crit_rate",
+      "crit_dmg"
+    ],
+    "3": [
+      "aero_dmg",
+      "hp_pct"
+    ],
+    "1": [
+      "hp_pct"
+    ]
+  },
+  "default_weights": {
+    "crit_rate": 1.0,
+    "crit_dmg": 1.0,
+    "atk_pct": 0.0,
+    "liberation_dmg": 0.0,
+    "energy_regen": 0.35,
+    "atk_flat": 0.0,
+    "basic_dmg": 0.15,
+    "heavy_dmg": 0.1,
+    "skill_dmg": 0.1,
+    "hp_pct": 0.7,
+    "def_pct": 0.0,
+    "hp_flat": 0.25,
+    "def_flat": 0.0
+  },
+  "sequence_weight_overrides": {
+    "1": {
+      "crit_dmg": 0.9,
+      "hp_pct": 0.75
+    },
+    "2": {
+      "basic_dmg": 0.25,
+      "heavy_dmg": 0.15
+    },
+    "3": {
+      "hp_pct": 0.78
+    },
+    "4": {},
+    "5": {
+      "hp_pct": 0.8
+    },
+    "6": {
+      "crit_dmg": 0.95,
+      "hp_pct": 0.85,
+      "skill_dmg": 0.15
+    }
+  },
+  "provided_buffs": [
+    {
+      "source": "outro",
+      "min_sequence": 0,
+      "target": "next_character",
+      "stat": "气动伤害加深",
+      "value_pct": 17.5,
+      "description": "队伍中除【卡提希娅】、【芙露德莉斯】以外的登场角色对拥有【异常效应】的目标造成的气动伤害加深17.5%，持续20秒"
+    },
+    {
+      "source": "sequence_1",
+      "min_sequence": 1,
+      "target": "self",
+      "stat": "crit_dmg",
+      "value_pct": 25.0,
+      "description": "【芙露德莉斯】每积攒30/60/90/120点【决意】时暴击伤害提升25%，最多叠加4层（满层100%），持续15秒，施放共鸣解放·看潮怒风哮之刃后清除"
+    },
+    {
+      "source": "sequence_4",
+      "min_sequence": 4,
+      "target": "team",
+      "stat": "all_dmg_bonus",
+      "value_pct": 20.0,
+      "description": "队伍中的角色为目标附加【虚湮效应】、【聚爆效应】、【光噪效应】、【电磁效应】、【霜渐效应】或【风蚀效应】后，队伍中所有角色全属性伤害加成提升20%，持续20秒"
+    },
+    {
+      "source": "sequence_6",
+      "min_sequence": 6,
+      "target": "self",
+      "stat": "all_dmg_bonus",
+      "value_pct": 40.0,
+      "description": "目标受到【芙露德莉斯】的伤害提升40%（仅作用于芙露德莉斯来源的伤害）"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>鸣潮「飞讯」动效 - 常态（无提示点）</title>
+  <style>
+    :root {
+      --bg-deep: #0b0e14;
+      --bg-panel: #121722;
+      --gold-bright: #fff3c4;
+      --gold-main: #e6c373;
+      --gold-deep: #9e7b36;
+      --ring-speed: 1; /* 速度倍率，越小越慢 */
+      --icon-scale: 1;
+      --glow-opacity: 0.55;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      background:
+        radial-gradient(circle at 50% 42%, rgba(230, 195, 115, 0.08), transparent 48%),
+        radial-gradient(circle at 20% 80%, rgba(74, 108, 158, 0.08), transparent 45%),
+        var(--bg-deep);
+      color: #e6e8ee;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    .stage {
+      position: relative;
+      width: 240px;
+      height: 240px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: scale(var(--icon-scale));
+      transition: transform 0.25s ease;
+    }
+
+    /* 外围柔和金色氛围光晕 */
+    .ambient-glow {
+      position: absolute;
+      width: 152px;
+      height: 152px;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle,
+        rgba(230, 195, 115, 0.24) 0%,
+        rgba(230, 195, 115, 0.08) 48%,
+        transparent 72%
+      );
+      opacity: var(--glow-opacity);
+      animation: breathe 4.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    /* 多层交叠旋转金线 SVG */
+    .golden-rings {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      filter: drop-shadow(0 0 6px rgba(230, 195, 115, 0.45));
+    }
+
+    .orbit-layer {
+      transform-origin: 120px 120px;
+    }
+
+    .orbit-1 {
+      animation: spinCW calc(13s / var(--ring-speed)) linear infinite;
+    }
+
+    .orbit-2 {
+      animation: spinCCW calc(17s / var(--ring-speed)) linear infinite;
+    }
+
+    .orbit-3 {
+      animation: spinCW calc(21s / var(--ring-speed)) linear infinite;
+    }
+
+    .orbit-4 {
+      animation: spinCCW calc(15.5s / var(--ring-speed)) linear infinite;
+    }
+
+    /* 中心圆形按钮本体（无右上角提示点） */
+    .feixun-core {
+      position: relative;
+      z-index: 2;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 35% 28%, rgba(255, 243, 196, 0.14), transparent 55%),
+        linear-gradient(145deg, rgba(30, 36, 48, 0.92), rgba(13, 16, 23, 0.96));
+      border: 1.2px solid rgba(230, 195, 115, 0.42);
+      box-shadow:
+        inset 0 0 18px rgba(230, 195, 115, 0.12),
+        0 8px 24px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(8px);
+    }
+
+    .feixun-glyph {
+      width: 46px;
+      height: 46px;
+      filter: drop-shadow(0 0 6px rgba(230, 195, 115, 0.35));
+    }
+
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(0.96); opacity: calc(var(--glow-opacity) * 0.78); }
+      50%      { transform: scale(1.06); opacity: var(--glow-opacity); }
+    }
+
+    /* 轻量调试面板 */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      background: rgba(18, 23, 34, 0.85);
+      border: 1px solid rgba(230, 195, 115, 0.2);
+      font-size: 13px;
+      color: #c5cad6;
+    }
+
+    .control-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .control-item input[type="range"] {
+      accent-color: var(--gold-main);
+      width: 96px;
+    }
+
+    .badge {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: rgba(230, 195, 115, 0.85);
+    }
+  </style>
+</head>
+<body>
+  <div class="badge">FEIXUN MOTION · 常态环绕（无右上角提示点）</div>
+
+  <div class="stage" aria-label="鸣潮飞讯常态动效">
+    <div class="ambient-glow"></div>
+
+    <!-- 多层交叠旋转金线 -->
+    <svg class="golden-rings" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="goldArcA" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FFF5D1" stop-opacity="0.95" />
+          <stop offset="45%" stop-color="#E6C373" stop-opacity="0.72" />
+          <stop offset="100%" stop-color="#9E7B36" stop-opacity="0.05" />
+        </linearGradient>
+        <linearGradient id="goldArcB" x1="100%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#FFE9A3" stop-opacity="0.88" />
+          <stop offset="55%" stop-color="#D7B05E" stop-opacity="0.45" />
+          <stop offset="100%" stop-color="#9E7B36" stop-opacity="0.02" />
+        </linearGradient>
+      </defs>
+
+      <!-- 外层极细基准圆环 -->
+      <circle cx="120" cy="120" r="64" stroke="rgba(230, 195, 115, 0.16)" stroke-width="0.8" />
+
+      <!-- 交叠椭圆弧线层 1 -->
+      <g class="orbit-layer orbit-1">
+        <ellipse cx="120" cy="120" rx="68" ry="60" stroke="url(#goldArcA)" stroke-width="1.6"
+                 stroke-linecap="round" stroke-dasharray="155 260" />
+        <ellipse cx="120" cy="120" rx="68" ry="60" stroke="url(#goldArcB)" stroke-width="1.0"
+                 stroke-linecap="round" stroke-dasharray="78 337" stroke-dashoffset="-215" />
+      </g>
+
+      <!-- 交叠椭圆弧线层 2（反向交错） -->
+      <g class="orbit-layer orbit-2">
+        <ellipse cx="120" cy="120" rx="61" ry="70" stroke="url(#goldArcB)" stroke-width="1.35"
+                 stroke-linecap="round" stroke-dasharray="132 285" stroke-dashoffset="40" />
+        <ellipse cx="120" cy="120" rx="61" ry="70" stroke="url(#goldArcA)" stroke-width="0.9"
+                 stroke-linecap="round" stroke-dasharray="62 355" stroke-dashoffset="-180" />
+      </g>
+
+      <!-- 交叠弧线层 3（微偏心流光） -->
+      <g class="orbit-layer orbit-3">
+        <path d="M 55 120 A 65 57 25 0 1 182 104" stroke="url(#goldArcA)" stroke-width="1.2"
+              stroke-linecap="round" opacity="0.82" />
+        <path d="M 185 126 A 66 58 25 0 1 68 152" stroke="url(#goldArcB)" stroke-width="0.95"
+              stroke-linecap="round" opacity="0.65" />
+      </g>
+
+      <!-- 交叠弧线层 4（内侧贴近核心的柔和金丝） -->
+      <g class="orbit-layer orbit-4">
+        <ellipse cx="120" cy="120" rx="55" ry="61" stroke="url(#goldArcA)" stroke-width="1.0"
+                 stroke-linecap="round" stroke-dasharray="110 265" opacity="0.7" />
+      </g>
+    </svg>
+
+    <!-- 中心图标本体 -->
+    <div class="feixun-core">
+      <svg class="feixun-glyph" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- 简约飞讯通讯信标图标 -->
+        <path d="M14 21.5C14 17.9 16.9 15 20.5 15H43.5C47.1 15 50 17.9 50 21.5V37.5C50 41.1 47.1 44 43.5 44H29.5L20 51V44H20.5C16.9 44 14 41.1 14 37.5V21.5Z"
+              stroke="#E6C373" stroke-width="2.2" stroke-linejoin="round" fill="rgba(230, 195, 115, 0.08)" />
+        <path d="M23 26.5H41" stroke="#FFF3C4" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M23 33.5H34.5" stroke="#E6C373" stroke-width="2.2" stroke-linecap="round" />
+      </svg>
+    </div>
+  </div>
+
+  <div class="controls">
+    <label class="control-item">
+      转速倍率
+      <input id="speedRange" type="range" min="0.4" max="2.0" step="0.1" value="1.0" />
+      <span id="speedVal">1.0x</span>
+    </label>
+    <label class="control-item">
+      光晕强度
+      <input id="glowRange" type="range" min="0.1" max="1.0" step="0.05" value="0.55" />
+      <span id="glowVal">0.55</span>
+    </label>
+    <label class="control-item">
+      缩放
+      <input id="scaleRange" type="range" min="0.6" max="1.5" step="0.05" value="1.0" />
+      <span id="scaleVal">1.0x</span>
+    </label>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    const speedRange = document.getElementById("speedRange");
+    const glowRange = document.getElementById("glowRange");
+    const scaleRange = document.getElementById("scaleRange");
+
+    speedRange.addEventListener("input", (e) => {
+      root.style.setProperty("--ring-speed", e.target.value);
+      document.getElementById("speedVal").textContent = Number(e.target.value).toFixed(1) + "x";
+    });
+    glowRange.addEventListener("input", (e) => {
+      root.style.setProperty("--glow-opacity", e.target.value);
+      document.getElementById("glowVal").textContent = Number(e.target.value).toFixed(2);
+    });
+    scaleRange.addEventListener("input", (e) => {
+      root.style.setProperty("--icon-scale", e.target.value);
+      document.getElementById("scaleVal").textContent = Number(e.target.value).toFixed(2) + "x";
+    });
+  </script>
+</body>
+</html>

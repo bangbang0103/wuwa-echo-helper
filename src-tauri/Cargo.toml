@@ -1,0 +1,47 @@
+[package]
+name = "wuwa-echo-helper"
+version = "0.2.0"
+edition = "2021"
+description = "Wuthering Waves passive Echo OCR (ROI + SVTR primary, DBNet fallback), dynamic weight scorer, SQLite archive, and Tauri v2 desktop assistant"
+
+[lib]
+name = "wuwa_echo_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wuwa-echo-helper"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+ab_glyph = "0.2"
+anyhow = "1.0"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+ort = { version = "2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-20"] }
+raw-window-handle = "0.6"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+toml = "0.8"
+ureq = { version = "2", features = ["json"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Security_Cryptography",
+    "Win32_System_Console",
+    "Win32_UI_Shell",
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

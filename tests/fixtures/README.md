@@ -71,39 +71,12 @@ tests/fixtures/<同名>.expected.json
 
 ## 4. 如何在本地跑测试
 
-集成测试位于 `rust/src/engine.rs`（`mod integration_tests`），当前会读取仓库根目录下的：
-
-```
-public/assets/aistudio/_____2026-12-05_185049_e7eccc6e.png   # 16:9 基准样本
-public/assets/aistudio/_____2026-12-05_185038_fabfa6cc.png   # 备用样本
-```
-
-并自动合成 21:9 / 32:9 变体。**这些图片不入库**，缺失时测试会自动跳过（不报错）。
-
-推荐做法：把采集到的样本放进本目录，再建立软链接供测试读取（Windows 可用目录联接或直接复制）：
+集成测试样本目录为 `tests/test_png/`（已包含实拍样本），或将自定义无损 PNG 放入 `tests/fixtures/` 后通过 CLI 或 `--replay` 验证：
 
 ```bash
-mkdir -p public/assets/aistudio
-ln -sf "$PWD/tests/fixtures/character_echo__2560x1440__16-9__hdr-off__4c-atk-pct-5sub.png" \
-       public/assets/aistudio/_____2026-12-05_185049_e7eccc6e.png
-ln -sf "$PWD/tests/fixtures/<另一张样本>.png" \
-       public/assets/aistudio/_____2026-12-05_185038_fabfa6cc.png
-```
-
-然后运行：
-
-```bash
-cd rust
-cargo test                     # 单元测试 + 集成测试（样本缺失则自动跳过）
-cargo test -- --nocapture      # 打印识别日志与 correction_logs
-```
-
-单张图快速人工核对（输出完整 JSON，含 `timing`、`anchors`、`correctionLogs`）：
-
-```bash
-cd rust
-cargo run --release -- --models ../models/ppocrv4 \
-  ../tests/fixtures/character_echo__2560x1440__16-9__hdr-off__4c-atk-pct-5sub.png
+cargo test --manifest-path src-tauri/Cargo.toml  # 单元测试 + 集成测试
+cargo run --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper -- --replay tests/test_png --replay-dhash
+cargo run --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper -- tests/fixtures/character_echo__2560x1440__16-9__hdr-off__4c-atk-pct-5sub.png
 ```
 
 ## 5. 隐私与体积提示

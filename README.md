@@ -1,12 +1,20 @@
-# WuWa Echo Helper —— 鸣潮声骸一键打分（纯屏幕识别）
+# WuWa Echo Helper 鸣潮声骸助手
 
-基于 **纯外部屏幕识别（ROI 裁剪 + OCR + 字典纠错）** 的鸣潮（Wuthering Waves）声骸即时打分引擎。零内存读取、零 DLL 注入、零键鼠模拟：只截屏、只算数。
+面向《鸣潮》玩家的轻量级桌面端声骸评分与练度管理助手，基于 **Tauri v2 + React + Rust** 构建。全程零内存读取、零 DLL 注入、零渲染 Hook、零键鼠模拟。
 
-- 识别当前角色、声骸名称、COST、等级、合鸣套装、主词条与 1–5 条副词条精确数值
-- 依据角色权重表做加权归一化打分（0–100）、单条档位标尺、未满级止损与期望提示
-- 数据全部外置为可人工编辑的 JSON，支持按角色精细覆写，不必重新编译
+- **双轨数据架构**：首次启动通过库街区官方手机号短信验证码小窗口同步全账号角色、共鸣链、武器、已装备声骸、双模态状态与游戏内头像；日常刷本与强化由外部视觉识别捕获声骸详情卡片与未装备背包声骸。
+- **三端形态**：桌面悬浮球（游戏内头像与新声骸入库通知）、游戏内微浮层（单件即时评分、8/4 格档位标尺、Buff 勾选与止损提示）、主面板（角色墙与二级战力计算、配队战力、声骸背包与一键清理、历史消息）。
+- **外置数据配置**：角色权重、推荐配队与循环模型外置在 `data/` 下，支持按角色精细覆写，无需重新编译。
 
-设计细节见 [`docs/design.md`](docs/design.md)，产品需求见 [`docs/prd.md`](docs/prd.md)，需求拆分与演进路线见 [`docs/roadmap.md`](docs/roadmap.md)，数据来源与抓取方案见 [`docs/data_sources.md`](docs/data_sources.md)。
+文档导航：
+
+- 产品需求与页面形态：[docs/prd.md](docs/prd.md)
+- 库街区认证与同步规范：[docs/kurobbs_sync.md](docs/kurobbs_sync.md)
+- 视觉设计规范：[docs/visual-design.md](docs/visual-design.md)
+- 技术架构与评分设计：[docs/design.md](docs/design.md)
+- 交付路线图：[docs/roadmap.md](docs/roadmap.md)
+- 游戏数据源与抓取指南：[docs/data_sources.md](docs/data_sources.md)
+- 悬浮球动效参考：[docs/fx_reference/](docs/fx_reference/)
 
 ---
 
@@ -14,44 +22,41 @@
 
 ```text
 wuwa-echo-helper/
-├── Cargo.toml                  # 单包 Rust 配置（lib + CLI + GPUI 桌面端）
-├── src/
-│   ├── lib.rs                  # 核心库入口
-│   ├── main.rs                 # CLI 工具（wuwa-echo-scorer）：识别、动态打分、入库、跨角色推荐
-│   ├── bin/wuwa-echo-ui.rs     # GPUI 双窗口桌面端入口（Dashboard + HUD 微浮层）
-│   ├── types.rs                # 公共数据结构
-│   ├── db.rs                   # 加载 data/*.json 并合并 data/character_builds/*.json 覆写
-│   ├── assets.rs               # 本地 WebP 图片资源索引（支持前缀剥离与模糊容错）
-│   ├── ocr/                    # ROI+SVTR 主方案 / DBNet 兜底 / 共鸣链金光探针 / 武器页识别
-│   ├── scorer/                 # 单声骸静态权重评分 + Lv.10 技能段队伍战力计算 + 跨角色推荐
-│   ├── storage/                # SQLite 本地档案库（槽位强绑定覆写、fingerprint、状态机与回放调试）
-│   ├── export/                 # 纯 Rust 离线 1280x760 练度长图 PNG 渲染器
-│   └── ui/                     # 纯 Rust GPUI 界面（HUD 微浮层 + 角色练度 / 声骸背包 / 配队总评 / 同步记录）
-├── assets/                     # 全量游戏图片资源（由 scripts/fetch_assets.py 拉取）
-│   ├── characters/             #   avatar/（方形头像）、avatar_circle/（圆形头像）、portrait/（立绘）
-│   ├── weapons/                #   icon/（武器图标）、art/（武器大图）
-│   ├── echoes/icon/            #   声骸头像
-│   ├── elements/               #   属性图标
-│   └── manifest.json           #   资源索引清单
-├── config/
-│   └── roi_presets.toml        # 声骸详情/背包/强化页比例 ROI 裁剪配置
-├── data/                       # 仓库内维护的结构化文件数据库（Rust 运行时直接加载）
-│   ├── characters.json         # 65 名角色（含伤害占比、目标效率、转模规则、延奏与共鸣链）
-│   ├── weapons.json            # 125 把武器
-│   ├── echoes.json             # 319 个声骸
-│   ├── sonata_sets.json        # 37 套合鸣套装
-│   ├── substat_tiers.json      # 13 种副词条离散档位+概率、1C/3C/4C 满级主词条
-│   ├── character_builds/       # 热门角色精细覆写（见 §3）
-│   └── raw/                    # 抓取阶段落盘的原始快照
-├── docs/                       # PRD、设计文档、Roadmap、数据源与 Markdown 参考资料
-├── models/ppocrv4/             # PP-OCRv4 ONNX 模型与字典
-├── scripts/
-│   ├── fetch_wuwa_data.py      # 从 encore.moe API 拉取全量游戏数据
-│   ├── build_db.py             # 生成 data/*.json 结构化数据库
-│   └── fetch_assets.py         # 并发拉取全量角色/武器/声骸/属性图片资源到 assets/
-├── tests/                      # 本地测试截图与说明
-├── .gitignore
-└── README.md
+├── package.json                # React、Vite 与 Tauri CLI 命令
+├── index.html                  # 前端 HTML 入口
+├── vite.config.ts              # Vite 开发服务器与构建配置
+├── tsconfig.json               # TypeScript 配置
+├── src/                        # React 前端
+│   ├── main.tsx                # Dashboard、HUD、悬浮球窗口入口
+│   ├── windows/                # 三类窗口组件
+│   ├── pages/                   # 主面板视图
+│   ├── components/             # 共用组件与动效
+│   ├── api.ts                  # Tauri 命令调用
+│   └── types.ts                # 前端数据类型
+├── src-tauri/                  # Tauri v2 与 Rust 后端
+│   ├── Cargo.toml              # 单包 Rust 配置
+│   ├── build.rs                # Tauri 构建脚本
+│   ├── tauri.conf.json         # 应用、前端与打包配置
+│   ├── capabilities/           # 窗口权限配置
+│   ├── icons/                  # 应用与托盘图标
+│   └── src/
+│       ├── lib.rs              # 核心库入口
+│       ├── main.rs             # 无参数启动 Tauri，带参数运行 CLI
+│       ├── capture/            # Win32 截屏与输入触发
+│       ├── kurobbs/            # 库街区同步与凭证管理
+│       ├── ocr/                # ROI、SVTR 与 DBNet 识别
+│       ├── scorer/             # 声骸评分与队伍战力计算
+│       ├── storage/            # SQLite 本地档案
+│       ├── sync/               # 浏览同步状态机
+│       ├── export/             # 离线练度长图渲染
+│       └── ui/                 # Tauri 命令、窗口与共享状态
+├── assets/                     # 游戏图片资源
+├── config/roi_presets.toml     # 比例 ROI 裁剪配置
+├── data/                       # 结构化游戏数据与本地档案
+├── docs/                       # 产品、设计与研究文档
+├── models/ppocrv4/             # PP-OCRv4 模型与字典
+├── scripts/                    # 数据脚本与目录检查
+└── tests/                      # 测试截图与说明
 ```
 
 ---
@@ -67,7 +72,7 @@ wuwa-echo-helper/
 ```
 
 1. **界面判定**：依据少量稳定文本锚点（`共鸣效率`、`声骸`、`合鸣` 等）与画面比例判断当前处于"角色声骸页"还是"背包页"。
-2. **比例化 ROI**：按客户区宽高比例切出角色名、声骸名、COST、等级、主词条、副主词条、5 行副词条、套装名子图。**禁止写死像素坐标**，21:9 / 32:9 超宽屏与裁边卡片同样成立。
+2. **比例化 ROI**：按客户区宽高比例切出声骸名、COST、等级、主词条、副主词条、5 行副词条与套装名子图（不依赖自动识别游戏内当前角色，目标角色由主面板全局顶栏或 CLI `--character` 指定）。禁止写死像素坐标，21:9 / 32:9 超宽屏与裁边卡片同样成立。
 3. **SVTR 直接识别**：ROI 已是单行文本，直接按 48px 高缩放后送 PP-OCRv4 SVTR 识别，**跳过 DBNet 检测**，按长宽比排序做 mini-batch 批推理以摊薄 GEMM 开销。
 4. **纠错**：识别结果进入 `parser.rs`——是否含 `%` 决定百分比/固定值，数值吸附到 `substat_tiers.json` 的离散档位白名单，名称与 `echoes.json` / `sonata_sets.json` / `characters.json` 做模糊匹配纠错。
 
@@ -91,7 +96,7 @@ wuwa-echo-helper/
 
 `layout.rs` 的语义归组不依赖坐标常量，只依赖**文本框之间的相对几何与文本语义**，因此同一套逻辑可同时覆盖 16:9 / 21:9 / 32:9 与任意分辨率。`DetectionResponse` 会同时返回 `timing`（decode/det/rec/layout）、`anchors` 与 `correctionLogs`，便于定位是"检测漏框"还是"解析错位"。
 
-> `src/ocr/engine.rs` 已同时实现 **纯 ROI + SVTR 主路径** 与 **DBNet 懒加载兜底路径**：默认 `--mode auto` 优先走纯 ROI + SVTR，若 ROI 未命中或解析不足则自动回退 DBNet + SVTR；也可通过 `--mode roi` 强制纯 ROI（完全不加载 DBNet 模型）或 `--mode dbnet` 强制全图兜底。
+> `src-tauri/src/ocr/engine.rs` 已同时实现 **纯 ROI + SVTR 主路径** 与 **DBNet 懒加载兜底路径**：默认 `--mode auto` 优先走纯 ROI + SVTR，若 ROI 未命中或解析不足则自动回退 DBNet + SVTR；也可通过 `--mode roi` 强制纯 ROI（完全不加载 DBNet 模型）或 `--mode dbnet` 强制全图兜底。
 
 ---
 
@@ -139,7 +144,7 @@ python3 -c "import json, glob; [json.load(open(f)) for f in glob.glob('data/char
 
 ### 3.5 打分公式（实现基准）
 
-对每条已解锁副词条 `i`：`单条得分 = W_i × 实际值_i / Max_i`，5 条累加后除以"该角色理论最高 5 项权重之和"再 ×100 得 0–100 分。主词条不命中推荐集合时先触发降级门控并限制评级上限。完整推导、档位概率与止损期望见 `docs/design.md` §5–§6。
+对每条已解锁副词条 `i`：`单条得分 = W_i × 实际值_i / Max_i`，5 条累加后除以该角色理论最高 5 项权重之和再乘 100 得 0–100 分。主词条不命中推荐集合时先触发降级门控并限制评级上限。完整推导、档位概率与止损期望见 [docs/design.md](docs/design.md) 第 4–5 节。
 
 ---
 
@@ -153,33 +158,53 @@ python3 -c "import json, glob; [json.load(open(f)) for f in glob.glob('data/char
 - **Linux**：自动加载 `models/ppocrv4/libonnxruntime.so`
 
 ```bash
-cargo build --release
+# 安装前端与 Tauri CLI 依赖
+npm ci
+
+# 启动 Tauri 开发版
+npm run tauri dev
+
+# 构建前端、Release 可执行文件与安装包
+npm run tauri build
+
+# 仅构建 Rust Release 可执行文件
+cargo build --release --manifest-path src-tauri/Cargo.toml
 ```
 
 ### 4.2 单图识别与一键打分
 
 ```bash
 # 默认模式（ROI + SVTR 主方案，不足自动回退 DBNet），输出人类可读中文评分报告
-cargo run --release --bin wuwa-echo-scorer -- tests/fixtures/your_shot.png
+cargo run --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper -- tests/fixtures/your_shot.png
 
 # 指定角色与命座（例如绯雪 6 命），并强制纯 ROI + SVTR 模式 + 导出 ROI 裁剪调试图
-cargo run --release --bin wuwa-echo-scorer -- \
+cargo run --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper -- \
   --mode roi --character feixue --sequence 6 --debug-crops debug_crops \
   tests/fixtures/your_shot.png
 
 # 输出完整 JSON（含识别框、纠错日志、耗时拆解、各词条档位得分、角色加成词条）
-cargo run --release --bin wuwa-echo-scorer -- --json tests/fixtures/your_shot.png
+cargo run --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper -- --json tests/fixtures/your_shot.png
 ```
 
 ### 4.3 常驻模式（供后续悬浮窗 / 前端调用）
 
 ```bash
-./target/release/wuwa-echo-scorer --serve-stdio
+./src-tauri/target/release/wuwa-echo-helper --serve-stdio
 # stderr 打印就绪信号，stdout 为纯 JSON-Lines
 # 请求示例：{"imagePath": "/abs/path/shot.png", "character": "feixue", "sequence": 0}
 ```
 
-### 4.4 参数一览
+### 4.4 桌面端启动与序列回放调试
+
+```bash
+# 1. 启动 Tauri 桌面端（主面板、HUD 微浮层与悬浮球；首次启动通过库街区官方短信登录小窗口同步）
+npm run tauri dev
+
+# 2. 序列截图回放调试（开启 dHash 锚点去重）
+cargo run --release --manifest-path src-tauri/Cargo.toml -- --replay tests/test_png --replay-dhash
+```
+
+### 4.5 参数一览
 
 | 参数 | 说明 |
 | :--- | :--- |
@@ -193,16 +218,17 @@ cargo run --release --bin wuwa-echo-scorer -- --json tests/fixtures/your_shot.pn
 | `--json` | 以 JSON 格式输出完整识别与打分结果 |
 | `--serve-stdio` | JSON-Lines 常驻模式（stdin 请求 / stdout 响应） |
 
-### 4.5 单元测试
+### 4.6 单元测试
 
 ```bash
-cargo test
+cargo test --manifest-path src-tauri/Cargo.toml
+python scripts/check_tauri_layout.py
 ```
 
 ---
 
 ## 5. 合规与边界
 
-- 只读画面 + 独立顶置无焦点悬浮窗，不读游戏内存、不注入、不 Hook 图形 API、不模拟键鼠（详见 `docs/design.md` §2.2）。
+- 只读画面 + 独立顶置无焦点悬浮窗 + 独立 HTTPS 库街区请求，不读游戏内存、不注入、不 Hook 图形 API、不模拟键鼠（详见 [docs/design.md](docs/design.md) 第 1 节）。
 - 建议游戏运行在**无边框窗口化**模式；独占全屏会导致 WGC/DXGI 截屏黑屏或悬浮窗无法置顶。
 - 第三方辅助工具在服务条款层面仍有理论风险，本项目仅做画面分析与数值计算，不提供任何自动化操作。

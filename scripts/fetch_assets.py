@@ -9,7 +9,7 @@
   - assets/weapons/art/{id}.webp                    # 武器大图 (732)
   - assets/echoes/icon/{id}.webp                    # 声骸头像
   - assets/elements/{name}.webp                     # 属性图标
-  - assets/manifest.json                            # 供 Rust / GPUI 快速索引的清单
+  - assets/manifest.json
 
 默认跳过本地已存在且非空的文件（断点续传）；传 --refresh 可强制重下。
 """

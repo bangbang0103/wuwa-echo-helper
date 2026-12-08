@@ -1,22 +1,39 @@
 # 构建产物
 /target/
-target/
 **/target/
+/dist/
+*.tsbuildinfo
+/src-tauri/gen/
+/node_modules/
 
 # macOS / OS
 .DS_Store
 **/.DS_Store
 
-# 多 Agent 交接目录（本地协作状态，不入库）
+# 本地 Agent、设计评审与临时参考材料
 .agent-handoff/
+.agents/
+.codex/
+.impeccable/
+.pi/
+skills-lock.json
+tmp-reference/
 
 # 运行时产物（OCR 调试裁剪图 / 导出练度长图 / 本地 SQLite 数据库）
 debug_crops/
 exports/
+logs/
 *.db
 *.db-shm
 *.db-wal
 *.sqlite
+data/kurobbs_cred.bin
+/data/avatars/
+
+# 本地 ONNX Runtime 动态库
+models/ppocrv4/*.dll
+models/ppocrv4/*.so
+models/ppocrv4/*.dylib
 
 # Python 缓存
 __pycache__/

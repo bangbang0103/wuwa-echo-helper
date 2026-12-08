@@ -18,7 +18,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "heavy_atk"
         }
       ]
     },
@@ -74,7 +75,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 15.0,
-          "description": "攻击提升15%"
+          "description": "攻击提升15%",
+          "condition": "resonance_liberation"
         }
       ]
     },
@@ -154,7 +156,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         }
       ]
     },
@@ -174,7 +177,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         }
       ]
     },
@@ -194,7 +198,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         }
       ]
     },
@@ -214,7 +219,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         }
       ]
     },
@@ -234,7 +240,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         }
       ]
     },
@@ -254,7 +261,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 5.0,
-          "description": "攻击提升5%"
+          "description": "攻击提升5%",
+          "condition": "always"
         }
       ]
     },
@@ -274,7 +282,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 5.0,
-          "description": "攻击提升5%"
+          "description": "攻击提升5%",
+          "condition": "always"
         }
       ]
     },
@@ -294,7 +303,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 5.0,
-          "description": "攻击提升5%"
+          "description": "攻击提升5%",
+          "condition": "always"
         }
       ]
     },
@@ -314,7 +324,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 5.0,
-          "description": "攻击提升5%"
+          "description": "攻击提升5%",
+          "condition": "always"
         }
       ]
     },
@@ -334,7 +345,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 5.0,
-          "description": "攻击提升5%"
+          "description": "攻击提升5%",
+          "condition": "always"
         }
       ]
     },
@@ -354,7 +366,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -374,7 +387,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -394,7 +408,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -414,7 +429,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -434,7 +450,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -514,7 +531,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "heavy_atk"
         }
       ]
     },
@@ -546,7 +564,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 6.0,
-          "description": "攻击提升6%"
+          "description": "攻击提升6%",
+          "condition": "always"
         }
       ]
     },
@@ -566,14 +585,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 50.0,
-          "description": "造成的伤害提升50%"
+          "description": "造成的伤害提升50%",
+          "condition": "always"
         }
       ]
     },
@@ -593,7 +614,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -613,14 +635,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "def_pct",
           "value_pct": 15.0,
-          "description": "防御提升15%"
+          "description": "防御提升15%",
+          "condition": "intro"
         }
       ]
     },
@@ -640,7 +664,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 15.0,
-          "description": "攻击提升15%"
+          "description": "攻击提升15%",
+          "condition": "intro"
         }
       ]
     },
@@ -684,14 +709,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 8.0,
-          "description": "攻击提升8%"
+          "description": "攻击提升8%",
+          "condition": "intro"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "hp_pct",
           "value_pct": 10.0,
-          "description": "生命提升10%"
+          "description": "生命提升10%",
+          "condition": "intro"
         }
       ]
     },
@@ -831,7 +858,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 3.0,
-          "description": "攻击提升3%"
+          "description": "攻击提升3%",
+          "condition": "always"
         }
       ]
     },
@@ -851,7 +879,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 2.0,
-          "description": "攻击提升2%"
+          "description": "攻击提升2%",
+          "condition": "always"
         }
       ]
     },
@@ -871,7 +900,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -891,7 +921,8 @@
           "target": "self",
           "stat": "def_pct",
           "value_pct": 3.0,
-          "description": "防御提升3%"
+          "description": "防御提升3%",
+          "condition": "resonance_liberation"
         }
       ]
     },
@@ -923,7 +954,8 @@
           "target": "self",
           "stat": "energy_regen",
           "value_pct": 12.8,
-          "description": "共鸣效率提升12.8%"
+          "description": "共鸣效率提升12.8%",
+          "condition": "always"
         }
       ]
     },
@@ -943,14 +975,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 6.0,
-          "description": "攻击提升6%"
+          "description": "攻击提升6%",
+          "condition": "resonance_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "energy_regen",
           "value_pct": 12.8,
-          "description": "共鸣效率提升12.8%"
+          "description": "共鸣效率提升12.8%",
+          "condition": "always"
         }
       ]
     },
@@ -970,14 +1004,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "outro"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "energy_regen",
           "value_pct": 12.8,
-          "description": "共鸣效率提升12.8%"
+          "description": "共鸣效率提升12.8%",
+          "condition": "always"
         }
       ]
     },
@@ -997,7 +1033,8 @@
           "target": "self",
           "stat": "energy_regen",
           "value_pct": 12.8,
-          "description": "共鸣效率提升12.8%"
+          "description": "共鸣效率提升12.8%",
+          "condition": "always"
         }
       ]
     },
@@ -1017,7 +1054,8 @@
           "target": "self",
           "stat": "energy_regen",
           "value_pct": 12.8,
-          "description": "共鸣效率提升12.8%"
+          "description": "共鸣效率提升12.8%",
+          "condition": "always"
         }
       ]
     },
@@ -1037,7 +1075,8 @@
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1057,14 +1096,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "resonance_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1084,7 +1125,8 @@
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1104,7 +1146,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1136,7 +1179,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1156,7 +1200,8 @@
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1176,14 +1221,16 @@
           "target": "team",
           "stat": "atk_pct",
           "value_pct": 14.0,
-          "description": "攻击提升14%"
+          "description": "攻击提升14%",
+          "condition": "heal"
         },
         {
           "source": "weapon_passive",
           "target": "team",
           "stat": "hp_pct",
           "value_pct": 12.0,
-          "description": "生命提升12%"
+          "description": "生命提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1203,7 +1250,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -1223,7 +1271,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -1243,7 +1292,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -1263,7 +1313,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -1283,7 +1334,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 10.0,
-          "description": "攻击提升10%"
+          "description": "攻击提升10%",
+          "condition": "resonance_skill"
         }
       ]
     },
@@ -1303,14 +1355,16 @@
           "target": "self",
           "stat": "crit_rate",
           "value_pct": 6.0,
-          "description": "暴击提升6%"
+          "description": "暴击提升6%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 2.0,
-          "description": "攻击提升2%"
+          "description": "攻击提升2%",
+          "condition": "always"
         }
       ]
     },
@@ -1330,7 +1384,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1362,7 +1417,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -1382,7 +1438,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -1402,7 +1459,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -1422,7 +1480,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -1442,7 +1501,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 4.0,
-          "description": "攻击提升4%"
+          "description": "攻击提升4%",
+          "condition": "always"
         }
       ]
     },
@@ -1462,7 +1522,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1482,7 +1543,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1502,7 +1564,8 @@
           "target": "self",
           "stat": "crit_rate",
           "value_pct": 8.0,
-          "description": "暴击提升8%"
+          "description": "暴击提升8%",
+          "condition": "always"
         }
       ]
     },
@@ -1522,14 +1585,16 @@
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 30.0,
-          "description": "伤害加深30%"
+          "description": "伤害加深30%",
+          "condition": "spectro_frazzle"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1549,7 +1614,8 @@
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 6.0,
-          "description": "伤害提升6%"
+          "description": "伤害提升6%",
+          "condition": "spectro_frazzle"
         }
       ]
     },
@@ -1569,7 +1635,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1586,24 +1653,27 @@
       "provided_buffs": [
         {
           "source": "weapon_passive",
-          "target": "team",
+          "target": "self",
           "stat": "气动伤害加深",
           "value_pct": 10.0,
-          "description": "气动伤害加深10%"
+          "description": "气动伤害加深10%",
+          "condition": "heal"
         },
         {
           "source": "weapon_passive",
-          "target": "team",
+          "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 10.0,
-          "description": "伤害加深10%"
+          "description": "伤害加深10%",
+          "condition": "heal"
         },
         {
           "source": "weapon_passive",
-          "target": "team",
+          "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 10.0,
-          "description": "伤害提升10%"
+          "description": "伤害提升10%",
+          "condition": "heal"
         }
       ]
     },
@@ -1623,14 +1693,16 @@
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 50.0,
-          "description": "伤害加深50%"
+          "description": "伤害加深50%",
+          "condition": "spectro_frazzle"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1650,7 +1722,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1670,14 +1743,16 @@
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 20.0,
-          "description": "伤害加深20%"
+          "description": "伤害加深20%",
+          "condition": "aero_erosion"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "hp_pct",
           "value_pct": 12.0,
-          "description": "生命提升12%"
+          "description": "生命提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1697,14 +1772,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 24.0,
-          "description": "伤害提升24%"
+          "description": "伤害提升24%",
+          "condition": "heavy_atk"
         }
       ]
     },
@@ -1724,21 +1801,24 @@
           "target": "self",
           "stat": "声骸技能伤害加深",
           "value_pct": 32.0,
-          "description": "声骸技能伤害加深32%"
+          "description": "声骸技能伤害加深32%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 32.0,
-          "description": "伤害加深32%"
+          "description": "伤害加深32%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1758,14 +1838,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 20.0,
-          "description": "伤害提升20%"
+          "description": "伤害提升20%",
+          "condition": "shield"
         }
       ]
     },
@@ -1785,14 +1867,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 20.0,
-          "description": "伤害提升20%"
+          "description": "伤害提升20%",
+          "condition": "shield"
         }
       ]
     },
@@ -1812,7 +1896,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 7.2,
-          "description": "攻击提升7.2%"
+          "description": "攻击提升7.2%",
+          "condition": "heavy_atk"
         }
       ]
     },
@@ -1832,7 +1917,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 7.2,
-          "description": "攻击提升7.2%"
+          "description": "攻击提升7.2%",
+          "condition": "resonance_liberation"
         }
       ]
     },
@@ -1864,7 +1950,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 7.2,
-          "description": "攻击提升7.2%"
+          "description": "攻击提升7.2%",
+          "condition": "resonance_liberation"
         }
       ]
     },
@@ -1896,28 +1983,32 @@
           "target": "self",
           "stat": "重击伤害加深",
           "value_pct": 24.0,
-          "description": "重击伤害加深24%"
+          "description": "重击伤害加深24%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "声骸技能伤害加深",
           "value_pct": 24.0,
-          "description": "声骸技能伤害加深24%"
+          "description": "声骸技能伤害加深24%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 24.0,
-          "description": "伤害加深24%"
+          "description": "伤害加深24%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1937,7 +2028,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -1957,14 +2049,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 24.0,
-          "description": "全属性伤害加成提升24%"
+          "description": "全属性伤害加成提升24%",
+          "condition": "resonance_liberation"
         }
       ]
     },
@@ -1984,14 +2078,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 8.0,
-          "description": "造成的伤害提升8%"
+          "description": "造成的伤害提升8%",
+          "condition": "basic_atk"
         }
       ]
     },
@@ -2011,21 +2107,24 @@
           "target": "team",
           "stat": "crit_dmg",
           "value_pct": 20.0,
-          "description": "暴击伤害提升20%"
+          "description": "暴击伤害提升20%",
+          "condition": "heal"
         },
         {
           "source": "weapon_passive",
           "target": "team",
           "stat": "def_pct",
           "value_pct": 16.0,
-          "description": "防御提升16%"
+          "description": "防御提升16%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "team",
           "stat": "all_dmg_bonus",
           "value_pct": 20.0,
-          "description": "伤害提升20%"
+          "description": "伤害提升20%",
+          "condition": "heal"
         }
       ]
     },
@@ -2045,7 +2144,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2065,7 +2165,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2085,14 +2186,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 20.0,
-          "description": "全属性伤害加成提升20%"
+          "description": "全属性伤害加成提升20%",
+          "condition": "always"
         }
       ]
     },
@@ -2112,7 +2215,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2132,7 +2236,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2152,7 +2257,8 @@
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2172,21 +2278,24 @@
           "target": "self",
           "stat": "普攻伤害加深",
           "value_pct": 20.0,
-          "description": "普攻伤害加深20%"
+          "description": "普攻伤害加深20%",
+          "condition": "basic_atk"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 20.0,
-          "description": "伤害加深20%"
+          "description": "伤害加深20%",
+          "condition": "basic_atk"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2206,21 +2315,24 @@
           "target": "self",
           "stat": "声骸技能伤害加深",
           "value_pct": 32.0,
-          "description": "声骸技能伤害加深32%"
+          "description": "声骸技能伤害加深32%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 32.0,
-          "description": "伤害加深32%"
+          "description": "伤害加深32%",
+          "condition": "echo_skill"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2240,14 +2352,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 24.0,
-          "description": "攻击提升24%"
+          "description": "攻击提升24%",
+          "condition": "always"
         }
       ]
     },
@@ -2267,28 +2381,32 @@
           "target": "self",
           "stat": "冷凝伤害加深",
           "value_pct": 28.0,
-          "description": "冷凝伤害加深28%"
+          "description": "冷凝伤害加深28%",
+          "condition": "glacio_chafe"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 28.0,
-          "description": "伤害加深28%"
+          "description": "伤害加深28%",
+          "condition": "glacio_chafe"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 20.0,
-          "description": "伤害加深20%"
+          "description": "伤害加深20%",
+          "condition": "glacio_chafe"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2308,21 +2426,24 @@
           "target": "self",
           "stat": "重击伤害加深",
           "value_pct": 30.0,
-          "description": "重击伤害加深30%"
+          "description": "重击伤害加深30%",
+          "condition": "heavy_atk"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 30.0,
-          "description": "伤害加深30%"
+          "description": "伤害加深30%",
+          "condition": "heavy_atk"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2342,14 +2463,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 24.0,
-          "description": "攻击提升24%"
+          "description": "攻击提升24%",
+          "condition": "always"
         }
       ]
     },
@@ -2369,14 +2492,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 24.0,
-          "description": "攻击提升24%"
+          "description": "攻击提升24%",
+          "condition": "always"
         }
       ]
     },
@@ -2396,21 +2521,24 @@
           "target": "self",
           "stat": "重击伤害加深",
           "value_pct": 36.0,
-          "description": "重击伤害加深36%"
+          "description": "重击伤害加深36%",
+          "condition": "havoc_bane"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 36.0,
-          "description": "伤害加深36%"
+          "description": "伤害加深36%",
+          "condition": "havoc_bane"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2430,14 +2558,16 @@
           "target": "team",
           "stat": "atk_pct",
           "value_pct": 20.0,
-          "description": "攻击提升20%"
+          "description": "攻击提升20%",
+          "condition": "glacio_chafe"
         },
         {
           "source": "weapon_passive",
           "target": "team",
           "stat": "hp_pct",
           "value_pct": 12.0,
-          "description": "生命提升12%"
+          "description": "生命提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2457,28 +2587,32 @@
           "target": "self",
           "stat": "crit_dmg",
           "value_pct": 4.0,
-          "description": "暴击伤害提升4%"
+          "description": "暴击伤害提升4%",
+          "condition": "shield"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "crit_rate",
           "value_pct": 12.0,
-          "description": "暴击提升12%"
+          "description": "暴击提升12%",
+          "condition": "shield"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 4.0,
-          "description": "伤害提升4%"
+          "description": "伤害提升4%",
+          "condition": "shield"
         }
       ]
     },
@@ -2498,7 +2632,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2518,14 +2653,16 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 12.0,
-          "description": "攻击提升12%"
+          "description": "攻击提升12%",
+          "condition": "always"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 30.0,
-          "description": "伤害提升30%"
+          "description": "伤害提升30%",
+          "condition": "always"
         }
       ]
     },
@@ -2545,28 +2682,32 @@
           "target": "self",
           "stat": "共鸣技能伤害加深",
           "value_pct": 36.0,
-          "description": "共鸣技能伤害加深36%"
+          "description": "共鸣技能伤害加深36%",
+          "condition": "electro_flare"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 36.0,
-          "description": "伤害加深36%"
+          "description": "伤害加深36%",
+          "condition": "electro_flare"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_deepen",
           "value_pct": 30.0,
-          "description": "伤害加深30%"
+          "description": "伤害加深30%",
+          "condition": "electro_flare"
         },
         {
           "source": "weapon_passive",
           "target": "self",
           "stat": "all_dmg_bonus",
           "value_pct": 12.0,
-          "description": "全属性伤害加成提升12%"
+          "description": "全属性伤害加成提升12%",
+          "condition": "always"
         }
       ]
     },
@@ -2586,7 +2727,8 @@
           "target": "self",
           "stat": "atk_pct",
           "value_pct": 16.0,
-          "description": "攻击提升16%"
+          "description": "攻击提升16%",
+          "condition": "heal"
         }
       ]
     }

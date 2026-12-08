@@ -2,7 +2,7 @@
 
 本目录存放**按角色单独覆写**的推荐配置（合鸣套装、主词条、副词条权重、共鸣链权重修正、可提供加成词条），供 Rust `scorer-core` 在加载 `data/characters.json` 后**合并覆写**，实现"全局默认 + 高频热门角色精调"的双层权重体系。
 
-- 文件名约定：`<character_id>.json`，`character_id` 必须与 `data/characters.json` 中该角色的 `id` 字段完全一致（例如 `feixue`、`jinhsi`）。
+- 文件名约定：`<character_id>.json`，`character_id` 必须与 `data/characters.json` 中该角色的 `id` 字段完全一致（例如 `feixue`、`jinhsi`）。对于**双模态拆分角色**，按单一模态独立建档为 `<base_id>__<mode_id>.json`（如 `1109__frost_chafe.json`、`1109__echo_skill.json`），所有权重、套装、主词条与 Buff 仅描述该单一模态，查看与计算时严格二选一互斥生效。
 - 该目录**只允许**包含角色覆写 JSON 与本说明文件；新增角色请直接新增 `<id>.json`，无需改动任何脚本。
 - 所有文件必须为**合法 UTF-8 JSON**，禁止注释、禁止尾随逗号。
 
@@ -55,13 +55,13 @@
 | `name` | string | ✅ | 中文角色名，仅用于日志与 UI 展示。 |
 | `recommended_sonata_sets` | string[] | ✅ | 推荐合鸣套装名，**必须存在于 `data/sonata_sets.json` 的 `name` 字段**。数组首项为主推方案，后续为可行替代方案（如过渡 2+2 或副 C 方案）。 |
 | `recommended_main_stats` | object | ✅ | 按 COST 等级给出推荐主词条 key。见 §2.1。 |
-| `default_weights` | object | ✅ | 0 命状态下 13 种副词条的权重 `W_i`，取值 `0.0–1.3`，参与 `docs/design.md §6.2` 的加权归一化打分。写全 13 个 key。 |
+| `default_weights` | object | ✅ | 0 命状态下 13 种副词条的权重 `W_i`，取值 `0.0–1.3`，参与 `docs/design.md §5.2` 的加权归一化打分。写全 13 个 key。 |
 | `sequence_weight_overrides` | object | ✅ | key 为字符串 `"1"`–`"6"`，**必须包含全部 6 个 key**（无修正写 `{}`）。语义见 §2.2。 |
 | `provided_buffs` | object[] | ✅ | 该角色可提供的自身 / 下位登场角色 / 全队加成词条，可为空数组 `[]`。语义见 §2.3。 |
 
 ### 2.1 `recommended_main_stats` 合法 key
 
-key 固定为 `"4"` / `"3"` / `"1"` 三个 COST 等级，value 为数组；**主词条合法性门控**（`docs/design.md §6.1`）只认这些 key，未命中即触发"主词条错误"降级标记，因此必须严格使用 `data/substat_tiers.json` → `main_stats_lv25` 中出现的 key：
+key 固定为 `"4"` / `"3"` / `"1"` 三个 COST 等级，value 为数组；**主词条合法性门控**（`docs/design.md §5.2`）只认这些 key，未命中即触发"主词条错误"降级标记，因此必须严格使用 `data/substat_tiers.json` → `main_stats_lv25` 中出现的 key：
 
 - **4-C**：`crit_rate`、`crit_dmg`、`healing_bonus`、`hp_pct`、`atk_pct`、`def_pct`
 - **3-C**：`glacio_dmg`、`fusion_dmg`、`electro_dmg`、`aero_dmg`、`spectro_dmg`、`havoc_dmg`、`energy_regen`、`hp_pct`、`atk_pct`、`def_pct`
@@ -162,4 +162,4 @@ PY
 | `cartethyia.json` | 卡提希娅 | 气动 | 主 C / 生命 / 风蚀 | 流云逝尽之空 |
 | `verina.json` | 维里奈 | 衍射 | 治疗辅助 / 攻击 | 隐世回光 |
 
-> 打分公式、权重取值范围与未满级止损逻辑的完整定义见 [`docs/design.md`](../../docs/design.md) §6；数据结构与数据来源见 [`docs/data_sources.md`](../../docs/data_sources.md)。
+> 打分公式、权重取值范围与未满级止损逻辑的完整定义见 [`docs/design.md`](../../docs/design.md) §5；数据结构与数据来源见 [`docs/data_sources.md`](../../docs/data_sources.md)。

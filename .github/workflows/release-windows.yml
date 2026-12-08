@@ -1,0 +1,60 @@
+name: Release Windows Binaries
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build Tauri frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup Rust stable
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            src-tauri/target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
+
+      - name: Run unit tests
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+
+      - name: Build release binary
+        run: cargo build --release --manifest-path src-tauri/Cargo.toml --bin wuwa-echo-helper
+
+      - name: Package release archive
+        shell: pwsh
+        run: |
+          $dist = "release/wuwa-echo-helper-windows-x64"
+          New-Item -ItemType Directory -Force -Path $dist | Out-Null
+          Copy-Item "src-tauri/target/release/wuwa-echo-helper.exe" "$dist/"
+          Copy-Item "README.md" "$dist/"
+          Copy-Item -Recurse "config" "$dist/config"
+          Copy-Item -Recurse "data" "$dist/data"
+          Copy-Item -Recurse "assets" "$dist/assets"
+          Compress-Archive -Path "$dist/*" -DestinationPath "release/wuwa-echo-helper-windows-x64.zip" -Force
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wuwa-echo-helper-windows-x64
+          path: release/wuwa-echo-helper-windows-x64.zip
